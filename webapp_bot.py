@@ -6,7 +6,7 @@ from datetime import datetime
 
 st.set_page_config(page_title="Dashboard Trading v10", page_icon="🔒", layout="wide")
 
-# Legge la password dai Secrets di Streamlit (oppure usa "set2026" se non impostata)
+# Legge la password dai Secrets di Streamlit
 PASSWORD_SEGRETA = st.secrets.get("PASSWORD", "set2026")
 FILE_MEMORIA = "stato_bot.json"
 VALUTE = ['BTC/USDT', 'XRP/USDT', 'XLM/USD', 'DOGE/USDT', 'SOL/USDT', 'PAXG/USD', 'SUI/USD', 'AVAX/USDT', 'LTC/USDT']
@@ -64,7 +64,7 @@ exchange = get_exchange()
 
 st.title("📈 Sala Controllo Trading Bot v10")
 ultimo_agg = stato.get('ultimo_aggiornamento', 'In attesa del primo ciclo GitHub')
-st.caption(f"Memoria Permanente GitHub (JSON) | Ultimo battito motore: **{ultimo_agg}**")
+st.caption(f"Memoria Permanente GitHub (JSON) | Ultimo battito motore (UTC): **{ultimo_agg}**")
 
 if st.button("🔄 Aggiorna Dati", type="primary"):
     st.rerun()
@@ -75,7 +75,7 @@ valore_monete = 0.0
 dati_tabella = []
 
 for symbol in VALUTE:
-    dati = stato['monete'].get(symbol, {'riferimento': None, 'livello': 0, 'qta': 0.0, 'spesa': 0.0})
+    dati = stato['monete'].get(symbol, {'riferimento': None, 'livello': 0, 'qta': 0.0, 'spesa': 0.0, 'in_caccia': False, 'conferme': 0})
     nome = symbol.split('/')[0]
     try:
         ticker = exchange.fetch_ticker(symbol)
@@ -89,7 +89,24 @@ for symbol in VALUTE:
     if dati['livello'] > 0:
         valore_monete += dati['qta'] * prezzo
 
-    stato_etichetta = "⚪ IN ATTESA (-0.6%)" if dati['livello'] == 0 else f"🟢 POS {dati['livello']}/3 ({dati['spesa']:.0f}$)"
+    # Etichetta intelligente che distingue attesa, caccia e posizione aperta
+    in_caccia = dati.get('in_caccia', False)
+    conferme = dati.get('conferme', 0)
+    estremo = dati.get('estremo')
+
+    if dati['livello'] == 0:
+        if in_caccia:
+            min_str = f" | Min: {estremo:.4f}$" if estremo else ""
+            stato_etichetta = f"🎯 CACCIA BUY ({conferme}/2){min_str}"
+        else:
+            stato_etichetta = "⚪ IN ATTESA (-0.6%)"
+    else:
+        if in_caccia:
+            max_str = f" | Max: {estremo:.4f}$" if estremo else ""
+            stato_etichetta = f"🎯 CACCIA SELL [{dati['livello']}/3] ({conferme}/2){max_str}"
+        else:
+            stato_etichetta = f"🟢 POS {dati['livello']}/3 ({dati['spesa']:.0f}$)"
+
     dati_tabella.append({
         "Moneta": nome,
         "Prezzo Live ($)": f"{prezzo:.4f}",
