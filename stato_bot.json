@@ -1,0 +1,102 @@
+{
+  "attivo": true,
+  "saldo_iniziale": 180.0,
+  "saldo_dollari": 180.0,
+  "op_chiuse": 0,
+  "profitti_moneta": {
+    "BTC": 0.0,
+    "XRP": 0.0,
+    "XLM": 0.0,
+    "DOGE": 0.0,
+    "SOL": 0.0,
+    "PAXG": 0.0,
+    "SUI": 0.0,
+    "AVAX": 0.0,
+    "LTC": 0.0
+  },
+  "diario": [],
+  "monete": {
+    "BTC/USDT": {
+      "riferimento": 46652.6,
+      "livello": 0,
+      "qta": 0.0,
+      "spesa": 0.0,
+      "in_caccia": false,
+      "estremo": null,
+      "conferme": 0
+    },
+    "XRP/USDT": {
+      "riferimento": 0.78394,
+      "livello": 0,
+      "qta": 0.0,
+      "spesa": 0.0,
+      "in_caccia": false,
+      "estremo": null,
+      "conferme": 0
+    },
+    "XLM/USD": {
+      "riferimento": 0.11705,
+      "livello": 0,
+      "qta": 0.0,
+      "spesa": 0.0,
+      "in_caccia": false,
+      "estremo": null,
+      "conferme": 0
+    },
+    "DOGE/USDT": {
+      "riferimento": 0.04921,
+      "livello": 0,
+      "qta": 0.0,
+      "spesa": 0.0,
+      "in_caccia": false,
+      "estremo": null,
+      "conferme": 0
+    },
+    "SOL/USDT": {
+      "riferimento": 60.05,
+      "livello": 0,
+      "qta": 0.0,
+      "spesa": 0.0,
+      "in_caccia": false,
+      "estremo": null,
+      "conferme": 0
+    },
+    "PAXG/USD": {
+      "riferimento": 3630.87,
+      "livello": 0,
+      "qta": 0.0,
+      "spesa": 0.0,
+      "in_caccia": false,
+      "estremo": null,
+      "conferme": 0
+    },
+    "SUI/USD": {
+      "riferimento": 0.5898,
+      "livello": 0,
+      "qta": 0.0,
+      "spesa": 0.0,
+      "in_caccia": false,
+      "estremo": null,
+      "conferme": 0
+    },
+    "AVAX/USDT": {
+      "riferimento": 6.035,
+      "livello": 0,
+      "qta": 0.0,
+      "spesa": 0.0,
+      "in_caccia": false,
+      "estremo": null,
+      "conferme": 0
+    },
+    "LTC/USDT": {
+      "riferimento": 43.83765,
+      "livello": 0,
+      "qta": 0.0,
+      "spesa": 0.0,
+      "in_caccia": false,
+      "estremo": null,
+      "conferme": 0
+    }
+  },
+  "ultimo_aggiornamento": "2026-12-20 21:35:05"
+}
