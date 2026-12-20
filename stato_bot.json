@@ -1,7 +1,7 @@
 {
   "attivo": true,
   "saldo_iniziale": 180.0,
-  "saldo_dollari": 180.0,
+  "saldo_dollari": 150.0,
   "op_chiuse": 0,
   "profitti_moneta": {
     "BTC": 0.0,
@@ -14,7 +14,13 @@
     "AVAX": 0.0,
     "LTC": 0.0
   },
-  "diario": [],
+  "diario": [
+    "[2026-12-20 23:44:30] \ud83d\udcc9 1\u00b0 ACQUISTO LTC: Spesi 6.00$ a 43.3844$ | Cassa: 150.00$",
+    "[2026-12-20 23:44:29] \ud83d\udcc9 1\u00b0 ACQUISTO AVAX: Spesi 6.00$ a 5.9690$ | Cassa: 156.00$",
+    "[2026-12-20 23:44:26] \ud83d\udcc9 1\u00b0 ACQUISTO SOL: Spesi 6.00$ a 59.3000$ | Cassa: 162.00$",
+    "[2026-12-20 23:44:25] \ud83d\udcc9 1\u00b0 ACQUISTO DOGE: Spesi 6.00$ a 0.0487$ | Cassa: 168.00$",
+    "[2026-12-20 23:44:23] \ud83d\udcc9 1\u00b0 ACQUISTO XRP: Spesi 6.00$ a 0.7759$ | Cassa: 174.00$"
+  ],
   "monete": {
     "BTC/USDT": {
       "riferimento": 46652.6,
@@ -23,16 +29,16 @@
       "spesa": 0.0,
       "in_caccia": true,
       "estremo": 46204.2,
-      "conferme": 0
+      "conferme": 1
     },
     "XRP/USDT": {
-      "riferimento": 0.78394,
-      "livello": 0,
-      "qta": 0.0,
-      "spesa": 0.0,
-      "in_caccia": true,
+      "riferimento": 0.77592,
+      "livello": 1,
+      "qta": 7.725023198267862,
+      "spesa": 6.0,
+      "in_caccia": false,
       "estremo": 0.77359,
-      "conferme": 0
+      "conferme": 2
     },
     "XLM/USD": {
       "riferimento": 0.11705,
@@ -44,22 +50,22 @@
       "conferme": 0
     },
     "DOGE/USDT": {
-      "riferimento": 0.04921,
-      "livello": 0,
-      "qta": 0.0,
-      "spesa": 0.0,
-      "in_caccia": true,
+      "riferimento": 0.04869,
+      "livello": 1,
+      "qta": 123.10536044362293,
+      "spesa": 6.0,
+      "in_caccia": false,
       "estremo": 0.04848,
-      "conferme": 0
+      "conferme": 2
     },
     "SOL/USDT": {
-      "riferimento": 60.05,
-      "livello": 0,
-      "qta": 0.0,
-      "spesa": 0.0,
-      "in_caccia": true,
+      "riferimento": 59.3,
+      "livello": 1,
+      "qta": 0.10107925801011805,
+      "spesa": 6.0,
+      "in_caccia": false,
       "estremo": 58.92,
-      "conferme": 0
+      "conferme": 4
     },
     "PAXG/USD": {
       "riferimento": 3630.87,
@@ -80,23 +86,23 @@
       "conferme": 0
     },
     "AVAX/USDT": {
-      "riferimento": 6.035,
-      "livello": 0,
-      "qta": 0.0,
-      "spesa": 0.0,
-      "in_caccia": true,
+      "riferimento": 5.969,
+      "livello": 1,
+      "qta": 1.004188306248953,
+      "spesa": 6.0,
+      "in_caccia": false,
       "estremo": 5.922,
-      "conferme": 0
+      "conferme": 5
     },
     "LTC/USDT": {
-      "riferimento": 43.83765,
-      "livello": 0,
-      "qta": 0.0,
-      "spesa": 0.0,
-      "in_caccia": true,
+      "riferimento": 43.38438,
+      "livello": 1,
+      "qta": 0.13816032406133266,
+      "spesa": 6.0,
+      "in_caccia": false,
       "estremo": 43.13228,
-      "conferme": 0
+      "conferme": 3
     }
   },
-  "ultimo_aggiornamento": "2026-12-20 23:04:13"
+  "ultimo_aggiornamento": "2026-12-20 23:44:30"
 }
