@@ -6,7 +6,7 @@ from datetime import datetime
 st.set_page_config(page_title="Dashboard Trading v10", page_icon="🔒", layout="wide")
 
 # --- 1. SCHERMATA DI SICUREZZA CON PASSWORD ---
-PASSWORD_SEGRETA = "djos2026"  # <-- Cambia questa parola con la tua password!
+PASSWORD_SEGRETA = "sergio2026"  # <-- Metti qui la tua password segreta!
 
 if 'autenticato' not in st.session_state:
     st.session_state.autenticato = False
@@ -23,16 +23,17 @@ if not st.session_state.autenticato:
     st.stop()
 
 # =========================================================
-# DA QUI IN POI INIZIA LA TUA WEB APP v10 (8 MONETE, 3 LIVELLI)
+# DA QUI IN POI INIZIA LA TUA WEB APP v10 (SERVER CLOUD USA/UE)
 # =========================================================
 
+# Usiamo Kraken perché funziona senza blocchi geografici anche sui server Cloud USA!
 @st.cache_resource
 def get_exchange():
-    return ccxt.binance({'enableRateLimit': True})
+    return ccxt.kraken({'enableRateLimit': True})
 
 exchange = get_exchange()
 
-VALUTE = ['BTC/USDT', 'XRP/USDT', 'XLM/USDT', 'DOGE/USDT', 'SOL/USDT', 'PAXG/USDT', 'SUI/USDT', 'AVAX/USDT']
+VALUTE = ['BTC/USDT', 'XRP/USDT', 'XLM/USD', 'DOGE/USDT', 'SOL/USDT', 'PAXG/USD', 'SUI/USD', 'AVAX/USDT']
 IMPORTO_STEP = 6.0          # 6$ per ciascuno dei 3 livelli (Max 18$ a moneta)
 MAX_LIVELLI = 3             # 3 livelli di acquisto (1/3, 2/3, 3/3)
 SOGLIA_MEDIATA = -2.00      # Scatta il livello successivo se scende a -2.0% dal prezzo medio
@@ -63,7 +64,7 @@ def aggiungi_log(msg):
 
 # --- INTESTAZIONE E PULSANTI ---
 st.title("📈 Sala Controllo Trading Bot v10")
-st.caption("Cloud Privato | 8 Criptovalute | 3 Livelli di Sicurezza (6$ x 3) | Prezzi Reali")
+st.caption("Cloud Privato | 8 Criptovalute | 3 Livelli di Sicurezza (6$ x 3) | Prezzi Reali (Kraken)")
 
 col_btn1, col_btn2 = st.columns(2)
 with col_btn1:
@@ -82,20 +83,20 @@ for symbol, dati in st.session_state.monete.items():
     nome = symbol.split('/')[0]
     try:
         ticker = exchange.fetch_ticker(symbol)
-        prezzo = ticker['last']
+        prezzo = float(ticker['last'])
     except Exception:
-        prezzo = dati['riferimento'] if dati['riferimento'] else 0.0
+        prezzo = float(dati['riferimento']) if dati['riferimento'] else 0.0
 
     if dati['riferimento'] is None and prezzo > 0:
         dati['riferimento'] = prezzo
 
-    rif = dati['riferimento']
-    var = ((prezzo - rif) / rif) * 100 if rif else 0.0
+    rif = float(dati['riferimento']) if dati['riferimento'] is not None else 0.0
+    var = ((prezzo - rif) / rif) * 100 if rif > 0 else 0.0
 
     if dati['livello'] > 0:
         valore_monete += dati['qta'] * prezzo
 
-    if st.session_state.avviato and prezzo > 0:
+    if st.session_state.avviato and prezzo > 0 and rif > 0:
         # FASE 1: FUORI DAL MERCATO -> CERCHIAMO 1° ACQUISTO
         if dati['livello'] == 0:
             if not dati['in_caccia']:
@@ -127,7 +128,6 @@ for symbol, dati in st.session_state.monete.items():
 
         # FASE 2: DENTRO IL MERCATO -> LIVELLI 2/3, 3/3 O VENDITA
         else:
-            # Controllo Acquisti di Sicurezza (2/3 e 3/3)
             if dati['livello'] < MAX_LIVELLI and var <= SOGLIA_MEDIATA and st.session_state.saldo_dollari >= IMPORTO_STEP:
                 qta_extra = (IMPORTO_STEP * (1 - COMM)) / prezzo
                 tot_qta = dati['qta'] + qta_extra
@@ -140,7 +140,6 @@ for symbol, dati in st.session_state.monete.items():
                 dati['in_caccia'] = False
                 aggiungi_log(f"🛡️ {dati['livello']}° ACQUISTO {nome}: Mediato a {prezzo:.4f}$ (Nuovo P.Medio: {nuovo_pm:.4f}$)")
             
-            # Controllo Vendita Trailing
             elif not dati['in_caccia']:
                 if var >= SOGLIA_ATT:
                     dati['in_caccia'] = True
