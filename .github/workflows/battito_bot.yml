@@ -1,0 +1,36 @@
+name: Battito Bot 369
+
+on:
+  schedule:
+    # Su GitHub Actions il minimo garantito è ogni 5 minuti (gratis 24/7)
+    - cron: '*/5 * * * *'
+  workflow_dispatch: # Ti permette di avviarlo a mano con un click quando vuoi
+
+permissions:
+  contents: write # Permette al bot di salvare stato_bot.json dentro GitHub
+
+jobs:
+  esegui-bot:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Scarica codice
+        uses: actions/checkout@v4
+
+      - name: Imposta Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Installa ccxt
+        run: pip install ccxt
+
+      - name: Esegui ciclo bot
+        run: python motore_bot.py
+
+      - name: Salva stato_bot.json su GitHub
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "Bot 369"
+          git add stato_bot.json
+          git diff --quiet && git diff --staged --quiet || git commit -m "Aggiornamento automatico stato_bot"
+          git push
