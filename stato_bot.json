@@ -48,8 +48,8 @@
       "livello": 0,
       "qta": 0.0,
       "spesa": 0.0,
-      "in_caccia": false,
-      "estremo": null,
+      "in_caccia": true,
+      "estremo": 0.04865,
       "conferme": 0
     },
     "SOL/USDT": {
@@ -57,8 +57,8 @@
       "livello": 0,
       "qta": 0.0,
       "spesa": 0.0,
-      "in_caccia": false,
-      "estremo": null,
+      "in_caccia": true,
+      "estremo": 59.59,
       "conferme": 0
     },
     "PAXG/USD": {
@@ -75,8 +75,8 @@
       "livello": 0,
       "qta": 0.0,
       "spesa": 0.0,
-      "in_caccia": false,
-      "estremo": null,
+      "in_caccia": true,
+      "estremo": 0.5843,
       "conferme": 0
     },
     "AVAX/USDT": {
@@ -84,8 +84,8 @@
       "livello": 0,
       "qta": 0.0,
       "spesa": 0.0,
-      "in_caccia": false,
-      "estremo": null,
+      "in_caccia": true,
+      "estremo": 5.993,
       "conferme": 0
     },
     "LTC/USDT": {
@@ -93,10 +93,10 @@
       "livello": 0,
       "qta": 0.0,
       "spesa": 0.0,
-      "in_caccia": false,
-      "estremo": null,
+      "in_caccia": true,
+      "estremo": 43.53882,
       "conferme": 0
     }
   },
-  "ultimo_aggiornamento": "2026-12-20 21:35:05"
+  "ultimo_aggiornamento": "2026-12-20 22:21:14"
 }
