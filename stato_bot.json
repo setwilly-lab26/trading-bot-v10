@@ -1,7 +1,7 @@
 {
   "attivo": true,
   "saldo_iniziale": 180.0,
-  "saldo_dollari": 54.0,
+  "saldo_dollari": 48.0,
   "op_chiuse": 0,
   "profitti_moneta": {
     "BTC": 0.0,
@@ -15,6 +15,7 @@
     "LTC": 0.0
   },
   "diario": [
+    "[2026-12-21 19:56:06] \ud83d\udee1\ufe0f 2\u00b0 ACQUISTO DOGE: Mediato a 0.0474$ (Nuovo P.Medio: 0.0481$)",
     "[2026-12-21 17:39:02] \ud83d\udee1\ufe0f 3\u00b0 ACQUISTO SOL: Mediato a 57.3200$ (Nuovo P.Medio: 58.1548$)",
     "[2026-12-21 16:57:41] \ud83d\udee1\ufe0f 3\u00b0 ACQUISTO SUI: Mediato a 0.5636$ (Nuovo P.Medio: 0.5729$)",
     "[2026-12-21 16:57:35] \ud83d\udee1\ufe0f 2\u00b0 ACQUISTO BTC: Mediato a 44974.5000$ (Nuovo P.Medio: 45434.8394$)",
@@ -66,10 +67,10 @@
       "conferme": 3
     },
     "DOGE/USDT": {
-      "riferimento": 0.04869,
-      "livello": 1,
-      "qta": 123.10536044362293,
-      "spesa": 6.0,
+      "riferimento": 0.0480620033284793,
+      "livello": 2,
+      "qta": 249.42780512223197,
+      "spesa": 12.0,
       "in_caccia": false,
       "estremo": 0.04848,
       "conferme": 2
@@ -120,5 +121,5 @@
       "conferme": 3
     }
   },
-  "ultimo_aggiornamento": "2026-12-21 19:13:02"
+  "ultimo_aggiornamento": "2026-12-21 19:56:11"
 }
