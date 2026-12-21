@@ -28,8 +28,8 @@
       "qta": 0.0,
       "spesa": 0.0,
       "in_caccia": true,
-      "estremo": 46204.2,
-      "conferme": 1
+      "estremo": 46081.2,
+      "conferme": 0
     },
     "XRP/USDT": {
       "riferimento": 0.77592,
@@ -46,7 +46,7 @@
       "qta": 0.0,
       "spesa": 0.0,
       "in_caccia": true,
-      "estremo": 0.115085,
+      "estremo": 0.11454,
       "conferme": 0
     },
     "DOGE/USDT": {
@@ -82,7 +82,7 @@
       "qta": 0.0,
       "spesa": 0.0,
       "in_caccia": true,
-      "estremo": 0.5817,
+      "estremo": 0.5808,
       "conferme": 0
     },
     "AVAX/USDT": {
@@ -104,5 +104,5 @@
       "conferme": 3
     }
   },
-  "ultimo_aggiornamento": "2026-12-21 00:29:35"
+  "ultimo_aggiornamento": "2026-12-21 01:57:54"
 }
