@@ -1,7 +1,7 @@
 {
   "attivo": true,
   "saldo_iniziale": 180.0,
-  "saldo_dollari": 72.0,
+  "saldo_dollari": 60.0,
   "op_chiuse": 0,
   "profitti_moneta": {
     "BTC": 0.0,
@@ -15,6 +15,8 @@
     "LTC": 0.0
   },
   "diario": [
+    "[2026-12-21 16:57:41] \ud83d\udee1\ufe0f 3\u00b0 ACQUISTO SUI: Mediato a 0.5636$ (Nuovo P.Medio: 0.5729$)",
+    "[2026-12-21 16:57:35] \ud83d\udee1\ufe0f 2\u00b0 ACQUISTO BTC: Mediato a 44974.5000$ (Nuovo P.Medio: 45434.8394$)",
     "[2026-12-21 14:28:56] \ud83d\udee1\ufe0f 3\u00b0 ACQUISTO XLM: Mediato a 0.1112$ (Nuovo P.Medio: 0.1128$)",
     "[2026-12-21 14:28:55] \ud83d\udee1\ufe0f 3\u00b0 ACQUISTO XRP: Mediato a 0.7512$ (Nuovo P.Medio: 0.7620$)",
     "[2026-12-21 13:37:24] \ud83d\udee1\ufe0f 3\u00b0 ACQUISTO AVAX: Mediato a 5.7690$ (Nuovo P.Medio: 5.8471$)",
@@ -36,10 +38,10 @@
   ],
   "monete": {
     "BTC/USDT": {
-      "riferimento": 45904.7,
-      "livello": 1,
-      "qta": 0.00013057486488311654,
-      "spesa": 6.0,
+      "riferimento": 45434.839438507384,
+      "livello": 2,
+      "qta": 0.0002638503876793677,
+      "spesa": 12.0,
       "in_caccia": false,
       "estremo": 45603.8,
       "conferme": 4
@@ -90,10 +92,10 @@
       "conferme": 1
     },
     "SUI/USD": {
-      "riferimento": 0.5776866464733882,
-      "livello": 2,
-      "qta": 20.75173465265869,
-      "spesa": 12.0,
+      "riferimento": 0.5729135035913667,
+      "livello": 3,
+      "qta": 31.386936923772957,
+      "spesa": 18.0,
       "in_caccia": false,
       "estremo": 0.5808,
       "conferme": 3
@@ -117,5 +119,5 @@
       "conferme": 3
     }
   },
-  "ultimo_aggiornamento": "2026-12-21 16:10:33"
+  "ultimo_aggiornamento": "2026-12-21 16:57:43"
 }
