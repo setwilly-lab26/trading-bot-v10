@@ -1,7 +1,7 @@
 {
   "attivo": true,
   "saldo_iniziale": 180.0,
-  "saldo_dollari": 108.0,
+  "saldo_dollari": 90.0,
   "op_chiuse": 0,
   "profitti_moneta": {
     "BTC": 0.0,
@@ -15,6 +15,9 @@
     "LTC": 0.0
   },
   "diario": [
+    "[2026-12-21 10:54:26] \ud83d\udee1\ufe0f 3\u00b0 ACQUISTO LTC: Mediato a 41.5028$ (Nuovo P.Medio: 42.1787$)",
+    "[2026-12-21 10:54:24] \ud83d\udee1\ufe0f 2\u00b0 ACQUISTO SUI: Mediato a 0.5717$ (Nuovo P.Medio: 0.5777$)",
+    "[2026-12-21 10:54:19] \ud83d\udee1\ufe0f 2\u00b0 ACQUISTO XRP: Mediato a 0.7591$ (Nuovo P.Medio: 0.7674$)",
     "[2026-12-21 09:04:16] \ud83d\udee1\ufe0f 2\u00b0 ACQUISTO LTC: Mediato a 41.6989$ (Nuovo P.Medio: 42.5249$)",
     "[2026-12-21 09:04:15] \ud83d\udee1\ufe0f 2\u00b0 ACQUISTO AVAX: Mediato a 5.8070$ (Nuovo P.Medio: 5.8869$)",
     "[2026-12-21 09:04:12] \ud83d\udee1\ufe0f 2\u00b0 ACQUISTO SOL: Mediato a 57.8800$ (Nuovo P.Medio: 58.5814$)",
@@ -39,10 +42,10 @@
       "conferme": 4
     },
     "XRP/USDT": {
-      "riferimento": 0.77592,
-      "livello": 1,
-      "qta": 7.725023198267862,
-      "spesa": 6.0,
+      "riferimento": 0.7674382874936485,
+      "livello": 2,
+      "qta": 15.62079999833109,
+      "spesa": 12.0,
       "in_caccia": false,
       "estremo": 0.77359,
       "conferme": 2
@@ -84,10 +87,10 @@
       "conferme": 0
     },
     "SUI/USD": {
-      "riferimento": 0.5838,
-      "livello": 1,
-      "qta": 10.267214799588901,
-      "spesa": 6.0,
+      "riferimento": 0.5776866464733882,
+      "livello": 2,
+      "qta": 20.75173465265869,
+      "spesa": 12.0,
       "in_caccia": false,
       "estremo": 0.5808,
       "conferme": 3
@@ -102,14 +105,14 @@
       "conferme": 5
     },
     "LTC/USDT": {
-      "riferimento": 42.52494551648691,
-      "livello": 2,
-      "qta": 0.2819051230848081,
-      "spesa": 12.0,
+      "riferimento": 42.17868172690736,
+      "livello": 3,
+      "qta": 0.42632911375531707,
+      "spesa": 18.0,
       "in_caccia": false,
       "estremo": 43.13228,
       "conferme": 3
     }
   },
-  "ultimo_aggiornamento": "2026-12-21 10:00:51"
+  "ultimo_aggiornamento": "2026-12-21 10:54:26"
 }
