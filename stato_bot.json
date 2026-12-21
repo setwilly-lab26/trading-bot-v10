@@ -1,7 +1,7 @@
 {
   "attivo": true,
   "saldo_iniziale": 180.0,
-  "saldo_dollari": 42.0,
+  "saldo_dollari": 36.0,
   "op_chiuse": 0,
   "profitti_moneta": {
     "BTC": 0.0,
@@ -15,6 +15,7 @@
     "LTC": 0.0
   },
   "diario": [
+    "[2026-12-21 23:52:04] \ud83d\udcc9 1\u00b0 ACQUISTO PAXG: Spesi 6.00$ a 3605.5200$ | Cassa: 36.00$",
     "[2026-12-21 20:32:52] \ud83d\udee1\ufe0f 3\u00b0 ACQUISTO DOGE: Mediato a 0.0471$ (Nuovo P.Medio: 0.0477$)",
     "[2026-12-21 19:56:06] \ud83d\udee1\ufe0f 2\u00b0 ACQUISTO DOGE: Mediato a 0.0474$ (Nuovo P.Medio: 0.0481$)",
     "[2026-12-21 17:39:02] \ud83d\udee1\ufe0f 3\u00b0 ACQUISTO SOL: Mediato a 57.3200$ (Nuovo P.Medio: 58.1548$)",
@@ -86,13 +87,13 @@
       "conferme": 4
     },
     "PAXG/USD": {
-      "riferimento": 3630.87,
-      "livello": 0,
-      "qta": 0.0,
-      "spesa": 0.0,
-      "in_caccia": true,
+      "riferimento": 3605.52,
+      "livello": 1,
+      "qta": 0.0016624509086068029,
+      "spesa": 6.0,
+      "in_caccia": false,
       "estremo": 3590.87,
-      "conferme": 1
+      "conferme": 2
     },
     "SUI/USD": {
       "riferimento": 0.5729135035913667,
@@ -122,5 +123,5 @@
       "conferme": 3
     }
   },
-  "ultimo_aggiornamento": "2026-12-21 23:15:21"
+  "ultimo_aggiornamento": "2026-12-21 23:52:07"
 }
