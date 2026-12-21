@@ -1,7 +1,7 @@
 {
   "attivo": true,
   "saldo_iniziale": 180.0,
-  "saldo_dollari": 90.0,
+  "saldo_dollari": 84.0,
   "op_chiuse": 0,
   "profitti_moneta": {
     "BTC": 0.0,
@@ -15,6 +15,7 @@
     "LTC": 0.0
   },
   "diario": [
+    "[2026-12-21 13:37:24] \ud83d\udee1\ufe0f 3\u00b0 ACQUISTO AVAX: Mediato a 5.7690$ (Nuovo P.Medio: 5.8471$)",
     "[2026-12-21 10:54:26] \ud83d\udee1\ufe0f 3\u00b0 ACQUISTO LTC: Mediato a 41.5028$ (Nuovo P.Medio: 42.1787$)",
     "[2026-12-21 10:54:24] \ud83d\udee1\ufe0f 2\u00b0 ACQUISTO SUI: Mediato a 0.5717$ (Nuovo P.Medio: 0.5777$)",
     "[2026-12-21 10:54:19] \ud83d\udee1\ufe0f 2\u00b0 ACQUISTO XRP: Mediato a 0.7591$ (Nuovo P.Medio: 0.7674$)",
@@ -96,10 +97,10 @@
       "conferme": 3
     },
     "AVAX/USDT": {
-      "riferimento": 5.886885699728261,
-      "livello": 2,
-      "qta": 2.0363908204559444,
-      "spesa": 12.0,
+      "riferimento": 5.847058773348848,
+      "livello": 3,
+      "qta": 3.075392380518347,
+      "spesa": 18.0,
       "in_caccia": false,
       "estremo": 5.922,
       "conferme": 5
@@ -114,5 +115,5 @@
       "conferme": 3
     }
   },
-  "ultimo_aggiornamento": "2026-12-21 12:27:12"
+  "ultimo_aggiornamento": "2026-12-21 13:37:25"
 }
