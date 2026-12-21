@@ -28,7 +28,7 @@
       "qta": 0.0,
       "spesa": 0.0,
       "in_caccia": true,
-      "estremo": 46081.2,
+      "estremo": 45720.4,
       "conferme": 0
     },
     "XRP/USDT": {
@@ -46,7 +46,7 @@
       "qta": 0.0,
       "spesa": 0.0,
       "in_caccia": true,
-      "estremo": 0.11454,
+      "estremo": 0.114428,
       "conferme": 0
     },
     "DOGE/USDT": {
@@ -104,5 +104,5 @@
       "conferme": 3
     }
   },
-  "ultimo_aggiornamento": "2026-12-21 01:57:54"
+  "ultimo_aggiornamento": "2026-12-21 02:51:35"
 }
