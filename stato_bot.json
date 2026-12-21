@@ -1,7 +1,7 @@
 {
   "attivo": true,
   "saldo_iniziale": 180.0,
-  "saldo_dollari": 138.0,
+  "saldo_dollari": 132.0,
   "op_chiuse": 0,
   "profitti_moneta": {
     "BTC": 0.0,
@@ -15,6 +15,7 @@
     "LTC": 0.0
   },
   "diario": [
+    "[2026-12-21 06:43:38] \ud83d\udcc9 1\u00b0 ACQUISTO BTC: Spesi 6.00$ a 45904.7000$ | Cassa: 132.00$",
     "[2026-12-21 03:42:50] \ud83d\udcc9 1\u00b0 ACQUISTO SUI: Spesi 6.00$ a 0.5838$ | Cassa: 138.00$",
     "[2026-12-21 03:42:46] \ud83d\udcc9 1\u00b0 ACQUISTO XLM: Spesi 6.00$ a 0.1151$ | Cassa: 144.00$",
     "[2026-12-20 23:44:30] \ud83d\udcc9 1\u00b0 ACQUISTO LTC: Spesi 6.00$ a 43.3844$ | Cassa: 150.00$",
@@ -25,13 +26,13 @@
   ],
   "monete": {
     "BTC/USDT": {
-      "riferimento": 46652.6,
-      "livello": 0,
-      "qta": 0.0,
-      "spesa": 0.0,
-      "in_caccia": true,
+      "riferimento": 45904.7,
+      "livello": 1,
+      "qta": 0.00013057486488311654,
+      "spesa": 6.0,
+      "in_caccia": false,
       "estremo": 45603.8,
-      "conferme": 0
+      "conferme": 4
     },
     "XRP/USDT": {
       "riferimento": 0.77592,
@@ -106,5 +107,5 @@
       "conferme": 3
     }
   },
-  "ultimo_aggiornamento": "2026-12-21 05:43:49"
+  "ultimo_aggiornamento": "2026-12-21 06:43:46"
 }
