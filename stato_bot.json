@@ -1,7 +1,7 @@
 {
   "attivo": true,
   "saldo_iniziale": 180.0,
-  "saldo_dollari": 132.0,
+  "saldo_dollari": 108.0,
   "op_chiuse": 0,
   "profitti_moneta": {
     "BTC": 0.0,
@@ -15,6 +15,10 @@
     "LTC": 0.0
   },
   "diario": [
+    "[2026-12-21 09:04:16] \ud83d\udee1\ufe0f 2\u00b0 ACQUISTO LTC: Mediato a 41.6989$ (Nuovo P.Medio: 42.5249$)",
+    "[2026-12-21 09:04:15] \ud83d\udee1\ufe0f 2\u00b0 ACQUISTO AVAX: Mediato a 5.8070$ (Nuovo P.Medio: 5.8869$)",
+    "[2026-12-21 09:04:12] \ud83d\udee1\ufe0f 2\u00b0 ACQUISTO SOL: Mediato a 57.8800$ (Nuovo P.Medio: 58.5814$)",
+    "[2026-12-21 09:04:10] \ud83d\udee1\ufe0f 2\u00b0 ACQUISTO XLM: Mediato a 0.1121$ (Nuovo P.Medio: 0.1136$)",
     "[2026-12-21 06:43:38] \ud83d\udcc9 1\u00b0 ACQUISTO BTC: Spesi 6.00$ a 45904.7000$ | Cassa: 132.00$",
     "[2026-12-21 03:42:50] \ud83d\udcc9 1\u00b0 ACQUISTO SUI: Spesi 6.00$ a 0.5838$ | Cassa: 138.00$",
     "[2026-12-21 03:42:46] \ud83d\udcc9 1\u00b0 ACQUISTO XLM: Spesi 6.00$ a 0.1151$ | Cassa: 144.00$",
@@ -44,10 +48,10 @@
       "conferme": 2
     },
     "XLM/USD": {
-      "riferimento": 0.115073,
-      "livello": 1,
-      "qta": 52.0886741459769,
-      "spesa": 6.0,
+      "riferimento": 0.11357166463012035,
+      "livello": 2,
+      "qta": 105.55449758566506,
+      "spesa": 12.0,
       "in_caccia": false,
       "estremo": 0.114428,
       "conferme": 3
@@ -62,10 +66,10 @@
       "conferme": 2
     },
     "SOL/USDT": {
-      "riferimento": 59.3,
-      "livello": 1,
-      "qta": 0.10107925801011805,
-      "spesa": 6.0,
+      "riferimento": 58.581396142686465,
+      "livello": 2,
+      "qta": 0.20463834577791348,
+      "spesa": 12.0,
       "in_caccia": false,
       "estremo": 58.92,
       "conferme": 4
@@ -89,23 +93,23 @@
       "conferme": 3
     },
     "AVAX/USDT": {
-      "riferimento": 5.969,
-      "livello": 1,
-      "qta": 1.004188306248953,
-      "spesa": 6.0,
+      "riferimento": 5.886885699728261,
+      "livello": 2,
+      "qta": 2.0363908204559444,
+      "spesa": 12.0,
       "in_caccia": false,
       "estremo": 5.922,
       "conferme": 5
     },
     "LTC/USDT": {
-      "riferimento": 43.38438,
-      "livello": 1,
-      "qta": 0.13816032406133266,
-      "spesa": 6.0,
+      "riferimento": 42.52494551648691,
+      "livello": 2,
+      "qta": 0.2819051230848081,
+      "spesa": 12.0,
       "in_caccia": false,
       "estremo": 43.13228,
       "conferme": 3
     }
   },
-  "ultimo_aggiornamento": "2026-12-21 08:06:34"
+  "ultimo_aggiornamento": "2026-12-21 09:04:16"
 }
