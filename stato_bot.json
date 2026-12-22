@@ -16,6 +16,13 @@
     "LTC": 0.0
   },
   "diario": [
+    "[2026-12-22 22:25:51] \u2b06\ufe0f AVAX: Riferimento aggiornato al rialzo a 5.5690\u20ac",
+    "[2026-12-22 22:25:50] \u2b06\ufe0f SUI: Riferimento aggiornato al rialzo a 0.5536\u20ac",
+    "[2026-12-22 22:25:48] \u2b06\ufe0f SOL: Riferimento aggiornato al rialzo a 58.0000\u20ac",
+    "[2026-12-22 22:25:47] \u2b06\ufe0f DOGE: Riferimento aggiornato al rialzo a 0.0490\u20ac",
+    "[2026-12-22 22:25:46] \u2b06\ufe0f XLM: Riferimento aggiornato al rialzo a 0.1101\u20ac",
+    "[2026-12-22 22:25:45] \u2b06\ufe0f XRP: Riferimento aggiornato al rialzo a 0.7445\u20ac",
+    "[2026-12-22 22:25:44] \u2b06\ufe0f BTC: Riferimento aggiornato al rialzo a 45840.6000\u20ac",
     "[2026-12-22 21:47:52] \u2b06\ufe0f SUI: Riferimento aggiornato al rialzo a 0.5400\u20ac",
     "[2026-12-22 21:47:50] \u2b06\ufe0f SOL: Riferimento aggiornato al rialzo a 56.8400\u20ac",
     "[2026-12-22 21:47:47] \u2b06\ufe0f XRP: Riferimento aggiornato al rialzo a 0.7290\u20ac",
@@ -36,7 +43,7 @@
   ],
   "monete": {
     "BTC/EUR": {
-      "riferimento": 44200.0,
+      "riferimento": 45840.6,
       "livello": 0,
       "qta": 0.0,
       "spesa": 0.0,
@@ -46,7 +53,7 @@
       "conferme": 0
     },
     "XRP/EUR": {
-      "riferimento": 0.72896,
+      "riferimento": 0.74453,
       "livello": 0,
       "qta": 0.0,
       "spesa": 0.0,
@@ -56,7 +63,7 @@
       "conferme": 0
     },
     "XLM/EUR": {
-      "riferimento": 0.106944,
+      "riferimento": 0.110091,
       "livello": 0,
       "qta": 0.0,
       "spesa": 0.0,
@@ -66,7 +73,7 @@
       "conferme": 0
     },
     "DOGE/EUR": {
-      "riferimento": 0.0473035,
+      "riferimento": 0.0489508,
       "livello": 0,
       "qta": 0.0,
       "spesa": 0.0,
@@ -76,7 +83,7 @@
       "conferme": 0
     },
     "SOL/EUR": {
-      "riferimento": 56.84,
+      "riferimento": 58.0,
       "livello": 0,
       "qta": 0.0,
       "spesa": 0.0,
@@ -96,7 +103,7 @@
       "conferme": 0
     },
     "SUI/EUR": {
-      "riferimento": 0.54,
+      "riferimento": 0.5536,
       "livello": 0,
       "qta": 0.0,
       "spesa": 0.0,
@@ -106,7 +113,7 @@
       "conferme": 0
     },
     "AVAX/EUR": {
-      "riferimento": 5.38,
+      "riferimento": 5.569,
       "livello": 0,
       "qta": 0.0,
       "spesa": 0.0,
@@ -126,5 +133,5 @@
       "conferme": 0
     }
   },
-  "ultimo_aggiornamento": "2026-12-22 21:47:54"
+  "ultimo_aggiornamento": "2026-12-22 22:25:52"
 }
