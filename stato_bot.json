@@ -1,10 +1,11 @@
 {
   "attivo": true,
+  "valuta": "EUR",
   "saldo_iniziale": 180.0,
-  "saldo_dollari": 42.02484418990055,
-  "op_chiuse": 1,
+  "saldo_euro": 180.0,
+  "op_chiuse": 0,
   "profitti_moneta": {
-    "BTC": 0.02484418990055204,
+    "BTC": 0.0,
     "XRP": 0.0,
     "XLM": 0.0,
     "DOGE": 0.0,
@@ -14,116 +15,98 @@
     "AVAX": 0.0,
     "LTC": 0.0
   },
-  "diario": [
-    "[2026-12-22 08:56:56] \ud83d\udcc9 1\u00b0 ACQUISTO BTC: Spesi 6.00$ a 45598.3000$ | Cassa: 42.02$",
-    "[2026-12-22 05:13:01] \ud83d\udcc8 VENDITA BTC [2/3]: Incassati 12.02$ (Profitto: +0.02$) | CASSA: 48.02$",
-    "[2026-12-21 23:52:04] \ud83d\udcc9 1\u00b0 ACQUISTO PAXG: Spesi 6.00$ a 3605.5200$ | Cassa: 36.00$",
-    "[2026-12-21 20:32:52] \ud83d\udee1\ufe0f 3\u00b0 ACQUISTO DOGE: Mediato a 0.0471$ (Nuovo P.Medio: 0.0477$)",
-    "[2026-12-21 19:56:06] \ud83d\udee1\ufe0f 2\u00b0 ACQUISTO DOGE: Mediato a 0.0474$ (Nuovo P.Medio: 0.0481$)",
-    "[2026-12-21 17:39:02] \ud83d\udee1\ufe0f 3\u00b0 ACQUISTO SOL: Mediato a 57.3200$ (Nuovo P.Medio: 58.1548$)",
-    "[2026-12-21 16:57:41] \ud83d\udee1\ufe0f 3\u00b0 ACQUISTO SUI: Mediato a 0.5636$ (Nuovo P.Medio: 0.5729$)",
-    "[2026-12-21 16:57:35] \ud83d\udee1\ufe0f 2\u00b0 ACQUISTO BTC: Mediato a 44974.5000$ (Nuovo P.Medio: 45434.8394$)",
-    "[2026-12-21 14:28:56] \ud83d\udee1\ufe0f 3\u00b0 ACQUISTO XLM: Mediato a 0.1112$ (Nuovo P.Medio: 0.1128$)",
-    "[2026-12-21 14:28:55] \ud83d\udee1\ufe0f 3\u00b0 ACQUISTO XRP: Mediato a 0.7512$ (Nuovo P.Medio: 0.7620$)",
-    "[2026-12-21 13:37:24] \ud83d\udee1\ufe0f 3\u00b0 ACQUISTO AVAX: Mediato a 5.7690$ (Nuovo P.Medio: 5.8471$)",
-    "[2026-12-21 10:54:26] \ud83d\udee1\ufe0f 3\u00b0 ACQUISTO LTC: Mediato a 41.5028$ (Nuovo P.Medio: 42.1787$)",
-    "[2026-12-21 10:54:24] \ud83d\udee1\ufe0f 2\u00b0 ACQUISTO SUI: Mediato a 0.5717$ (Nuovo P.Medio: 0.5777$)",
-    "[2026-12-21 10:54:19] \ud83d\udee1\ufe0f 2\u00b0 ACQUISTO XRP: Mediato a 0.7591$ (Nuovo P.Medio: 0.7674$)",
-    "[2026-12-21 09:04:16] \ud83d\udee1\ufe0f 2\u00b0 ACQUISTO LTC: Mediato a 41.6989$ (Nuovo P.Medio: 42.5249$)",
-    "[2026-12-21 09:04:15] \ud83d\udee1\ufe0f 2\u00b0 ACQUISTO AVAX: Mediato a 5.8070$ (Nuovo P.Medio: 5.8869$)",
-    "[2026-12-21 09:04:12] \ud83d\udee1\ufe0f 2\u00b0 ACQUISTO SOL: Mediato a 57.8800$ (Nuovo P.Medio: 58.5814$)",
-    "[2026-12-21 09:04:10] \ud83d\udee1\ufe0f 2\u00b0 ACQUISTO XLM: Mediato a 0.1121$ (Nuovo P.Medio: 0.1136$)",
-    "[2026-12-21 06:43:38] \ud83d\udcc9 1\u00b0 ACQUISTO BTC: Spesi 6.00$ a 45904.7000$ | Cassa: 132.00$",
-    "[2026-12-21 03:42:50] \ud83d\udcc9 1\u00b0 ACQUISTO SUI: Spesi 6.00$ a 0.5838$ | Cassa: 138.00$",
-    "[2026-12-21 03:42:46] \ud83d\udcc9 1\u00b0 ACQUISTO XLM: Spesi 6.00$ a 0.1151$ | Cassa: 144.00$",
-    "[2026-12-20 23:44:30] \ud83d\udcc9 1\u00b0 ACQUISTO LTC: Spesi 6.00$ a 43.3844$ | Cassa: 150.00$",
-    "[2026-12-20 23:44:29] \ud83d\udcc9 1\u00b0 ACQUISTO AVAX: Spesi 6.00$ a 5.9690$ | Cassa: 156.00$",
-    "[2026-12-20 23:44:26] \ud83d\udcc9 1\u00b0 ACQUISTO SOL: Spesi 6.00$ a 59.3000$ | Cassa: 162.00$",
-    "[2026-12-20 23:44:25] \ud83d\udcc9 1\u00b0 ACQUISTO DOGE: Spesi 6.00$ a 0.0487$ | Cassa: 168.00$",
-    "[2026-12-20 23:44:23] \ud83d\udcc9 1\u00b0 ACQUISTO XRP: Spesi 6.00$ a 0.7759$ | Cassa: 174.00$"
-  ],
+  "diario": [],
   "monete": {
-    "BTC/USDT": {
-      "riferimento": 45598.3,
-      "livello": 1,
-      "qta": 0.00013145226905389014,
-      "spesa": 6.0,
+    "BTC/EUR": {
+      "riferimento": 42096.5,
+      "livello": 0,
+      "qta": 0.0,
+      "spesa": 0.0,
       "in_caccia": false,
-      "estremo": 44821.7,
-      "conferme": 11
+      "estremo": null,
+      "ultimo_check": null,
+      "conferme": 0
     },
-    "XRP/USDT": {
-      "riferimento": 0.7619583677695515,
-      "livello": 3,
-      "qta": 23.599714578419746,
-      "spesa": 18.0,
+    "XRP/EUR": {
+      "riferimento": 0.68861,
+      "livello": 0,
+      "qta": 0.0,
+      "spesa": 0.0,
       "in_caccia": false,
-      "estremo": 0.77359,
-      "conferme": 2
+      "estremo": null,
+      "ultimo_check": null,
+      "conferme": 0
     },
-    "XLM/USD": {
-      "riferimento": 0.11275691870732182,
-      "livello": 3,
-      "qta": 159.47580162841348,
-      "spesa": 18.0,
+    "XLM/EUR": {
+      "riferimento": 0.103157,
+      "livello": 0,
+      "qta": 0.0,
+      "spesa": 0.0,
       "in_caccia": false,
-      "estremo": 0.114428,
-      "conferme": 3
+      "estremo": null,
+      "ultimo_check": null,
+      "conferme": 0
     },
-    "DOGE/USDT": {
-      "riferimento": 0.04772672206549244,
-      "livello": 3,
-      "qta": 376.7700613363811,
-      "spesa": 18.0,
-      "in_caccia": true,
-      "estremo": 0.04816,
-      "conferme": 11
-    },
-    "SOL/USDT": {
-      "riferimento": 58.154807114003745,
-      "livello": 3,
-      "qta": 0.3092091762035939,
-      "spesa": 18.0,
+    "DOGE/EUR": {
+      "riferimento": 0.0442126,
+      "livello": 0,
+      "qta": 0.0,
+      "spesa": 0.0,
       "in_caccia": false,
-      "estremo": 58.92,
-      "conferme": 4
+      "estremo": null,
+      "ultimo_check": null,
+      "conferme": 0
     },
-    "PAXG/USD": {
-      "riferimento": 3605.52,
-      "livello": 1,
-      "qta": 0.0016624509086068029,
-      "spesa": 6.0,
+    "SOL/EUR": {
+      "riferimento": 53.34,
+      "livello": 0,
+      "qta": 0.0,
+      "spesa": 0.0,
       "in_caccia": false,
-      "estremo": 3590.87,
-      "conferme": 2
+      "estremo": null,
+      "ultimo_check": null,
+      "conferme": 0
     },
-    "SUI/USD": {
-      "riferimento": 0.5729135035913667,
-      "livello": 3,
-      "qta": 31.386936923772957,
-      "spesa": 18.0,
+    "PAXG/EUR": {
+      "riferimento": 3335.24,
+      "livello": 0,
+      "qta": 0.0,
+      "spesa": 0.0,
       "in_caccia": false,
-      "estremo": 0.5808,
-      "conferme": 3
+      "estremo": null,
+      "ultimo_check": null,
+      "conferme": 0
     },
-    "AVAX/USDT": {
-      "riferimento": 5.847058773348848,
-      "livello": 3,
-      "qta": 3.075392380518347,
-      "spesa": 18.0,
+    "SUI/EUR": {
+      "riferimento": 0.5104,
+      "livello": 0,
+      "qta": 0.0,
+      "spesa": 0.0,
       "in_caccia": false,
-      "estremo": 5.922,
-      "conferme": 5
+      "estremo": null,
+      "ultimo_check": null,
+      "conferme": 0
     },
-    "LTC/USDT": {
-      "riferimento": 42.17868172690736,
-      "livello": 3,
-      "qta": 0.42632911375531707,
-      "spesa": 18.0,
+    "AVAX/EUR": {
+      "riferimento": 5.187,
+      "livello": 0,
+      "qta": 0.0,
+      "spesa": 0.0,
       "in_caccia": false,
-      "estremo": 43.13228,
-      "conferme": 3
+      "estremo": null,
+      "ultimo_check": null,
+      "conferme": 0
+    },
+    "LTC/EUR": {
+      "riferimento": 38.71,
+      "livello": 0,
+      "qta": 0.0,
+      "spesa": 0.0,
+      "in_caccia": false,
+      "estremo": null,
+      "ultimo_check": null,
+      "conferme": 0
     }
   },
-  "ultimo_aggiornamento": "2026-12-22 17:15:26"
+  "ultimo_aggiornamento": "2026-12-22 17:45:35"
 }
