@@ -47,9 +47,9 @@
       "livello": 0,
       "qta": 0.0,
       "spesa": 0.0,
-      "in_caccia": false,
-      "estremo": 45888.7,
-      "conferme": 3
+      "in_caccia": true,
+      "estremo": 44821.7,
+      "conferme": 0
     },
     "XRP/USDT": {
       "riferimento": 0.7619583677695515,
@@ -76,7 +76,7 @@
       "spesa": 18.0,
       "in_caccia": true,
       "estremo": 0.04816,
-      "conferme": 0
+      "conferme": 15
     },
     "SOL/USDT": {
       "riferimento": 58.154807114003745,
@@ -124,5 +124,5 @@
       "conferme": 3
     }
   },
-  "ultimo_aggiornamento": "2026-12-22 05:13:09"
+  "ultimo_aggiornamento": "2026-12-22 06:00:09"
 }
