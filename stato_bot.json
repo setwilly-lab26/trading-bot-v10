@@ -57,9 +57,9 @@
       "livello": 0,
       "qta": 0.0,
       "spesa": 0.0,
-      "in_caccia": false,
-      "estremo": null,
-      "ultimo_check": null,
+      "in_caccia": true,
+      "estremo": 0.73459,
+      "ultimo_check": 0.73459,
       "conferme": 0
     },
     "XLM/EUR": {
@@ -67,9 +67,9 @@
       "livello": 0,
       "qta": 0.0,
       "spesa": 0.0,
-      "in_caccia": false,
-      "estremo": null,
-      "ultimo_check": null,
+      "in_caccia": true,
+      "estremo": 0.108571,
+      "ultimo_check": 0.108571,
       "conferme": 0
     },
     "DOGE/EUR": {
@@ -77,9 +77,9 @@
       "livello": 0,
       "qta": 0.0,
       "spesa": 0.0,
-      "in_caccia": false,
-      "estremo": null,
-      "ultimo_check": null,
+      "in_caccia": true,
+      "estremo": 0.0480956,
+      "ultimo_check": 0.0480956,
       "conferme": 0
     },
     "SOL/EUR": {
@@ -107,9 +107,9 @@
       "livello": 0,
       "qta": 0.0,
       "spesa": 0.0,
-      "in_caccia": false,
-      "estremo": null,
-      "ultimo_check": null,
+      "in_caccia": true,
+      "estremo": 0.5467,
+      "ultimo_check": 0.5467,
       "conferme": 0
     },
     "AVAX/EUR": {
@@ -117,9 +117,9 @@
       "livello": 0,
       "qta": 0.0,
       "spesa": 0.0,
-      "in_caccia": false,
-      "estremo": null,
-      "ultimo_check": null,
+      "in_caccia": true,
+      "estremo": 5.511,
+      "ultimo_check": 5.511,
       "conferme": 0
     },
     "LTC/EUR": {
@@ -133,5 +133,5 @@
       "conferme": 0
     }
   },
-  "ultimo_aggiornamento": "2026-12-22 22:25:52"
+  "ultimo_aggiornamento": "2026-12-22 23:02:18"
 }
