@@ -76,7 +76,7 @@
       "spesa": 18.0,
       "in_caccia": true,
       "estremo": 0.04816,
-      "conferme": 18
+      "conferme": 16
     },
     "SOL/USDT": {
       "riferimento": 58.154807114003745,
@@ -124,5 +124,5 @@
       "conferme": 3
     }
   },
-  "ultimo_aggiornamento": "2026-12-22 07:00:04"
+  "ultimo_aggiornamento": "2026-12-22 08:06:10"
 }
