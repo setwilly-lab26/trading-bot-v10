@@ -1,10 +1,10 @@
 {
   "attivo": true,
   "saldo_iniziale": 180.0,
-  "saldo_dollari": 36.0,
-  "op_chiuse": 0,
+  "saldo_dollari": 48.02484418990055,
+  "op_chiuse": 1,
   "profitti_moneta": {
-    "BTC": 0.0,
+    "BTC": 0.02484418990055204,
     "XRP": 0.0,
     "XLM": 0.0,
     "DOGE": 0.0,
@@ -15,6 +15,7 @@
     "LTC": 0.0
   },
   "diario": [
+    "[2026-12-22 05:13:01] \ud83d\udcc8 VENDITA BTC [2/3]: Incassati 12.02$ (Profitto: +0.02$) | CASSA: 48.02$",
     "[2026-12-21 23:52:04] \ud83d\udcc9 1\u00b0 ACQUISTO PAXG: Spesi 6.00$ a 3605.5200$ | Cassa: 36.00$",
     "[2026-12-21 20:32:52] \ud83d\udee1\ufe0f 3\u00b0 ACQUISTO DOGE: Mediato a 0.0471$ (Nuovo P.Medio: 0.0477$)",
     "[2026-12-21 19:56:06] \ud83d\udee1\ufe0f 2\u00b0 ACQUISTO DOGE: Mediato a 0.0474$ (Nuovo P.Medio: 0.0481$)",
@@ -42,13 +43,13 @@
   ],
   "monete": {
     "BTC/USDT": {
-      "riferimento": 45434.839438507384,
-      "livello": 2,
-      "qta": 0.0002638503876793677,
-      "spesa": 12.0,
-      "in_caccia": true,
+      "riferimento": 45620.1,
+      "livello": 0,
+      "qta": 0.0,
+      "spesa": 0.0,
+      "in_caccia": false,
       "estremo": 45888.7,
-      "conferme": 0
+      "conferme": 3
     },
     "XRP/USDT": {
       "riferimento": 0.7619583677695515,
@@ -123,5 +124,5 @@
       "conferme": 3
     }
   },
-  "ultimo_aggiornamento": "2026-12-22 04:18:47"
+  "ultimo_aggiornamento": "2026-12-22 05:13:09"
 }
