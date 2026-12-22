@@ -4,26 +4,31 @@ import os
 from datetime import datetime
 
 FILE_MEMORIA = "stato_bot.json"
-VALUTE = ['BTC/USDT', 'XRP/USDT', 'XLM/USD', 'DOGE/USDT', 'SOL/USDT', 'PAXG/USD', 'SUI/USD', 'AVAX/USDT', 'LTC/USDT']
-IMPORTO_STEP = 6.0
-MAX_LIVELLI = 3
-SOGLIA_MEDIATA = -2.00
-COMM = 0.001
-SOGLIA_ATT = 0.60
-GUADAGNO_MIN = 0.35
-MICRO_PASSO = 0.15
-CONFERME_REQ = 2
-AGGIORNA_RIF = 1.00
+VALUTE = ['BTC/EUR', 'XRP/EUR', 'XLM/EUR', 'DOGE/EUR', 'SOL/EUR', 'PAXG/EUR', 'SUI/EUR', 'AVAX/EUR', 'LTC/EUR']
+
+IMPORTO_STEP = 6.0      # 6 € a livello
+MAX_LIVELLI = 3         # Massimo 3 livelli (18 € per moneta)
+SOGLIA_MEDIATA = -2.20  # Media al -2.20% dal prezzo medio
+COMM = 0.0025           # 0.25% commissione reale Kraken Maker
+SOGLIA_ATT = 1.00       # Entra in caccia dopo -1.00% (evita micro-oscillazioni)
+GUADAGNO_MIN = 0.80     # Vende solo con almeno +0.80% lordo (copre le commissioni)
+MICRO_PASSO = 0.20      # +0.20% per ogni conferma
+CONFERME_REQ = 2        # Servono 2 conferme consecutive (totale +0.40% dal minimo)
+AGGIORNA_RIF = 1.00     # Aggiorna riferimento al rialzo dopo +1.00%
 
 def crea_stato_iniziale():
     monete = {
-        v: {'riferimento': None, 'livello': 0, 'qta': 0.0, 'spesa': 0.0, 'in_caccia': False, 'estremo': None, 'conferme': 0}
+        v: {
+            'riferimento': None, 'livello': 0, 'qta': 0.0, 'spesa': 0.0,
+            'in_caccia': False, 'estremo': None, 'ultimo_check': None, 'conferme': 0
+        }
         for v in VALUTE
     }
     return {
         'attivo': True,
+        'valuta': 'EUR',
         'saldo_iniziale': 180.0,
-        'saldo_dollari': 180.0,
+        'saldo_euro': 180.0,
         'op_chiuse': 0,
         'profitti_moneta': {v.split('/')[0]: 0.0 for v in VALUTE},
         'diario': [],
@@ -34,7 +39,10 @@ def carica_stato():
     if os.path.exists(FILE_MEMORIA):
         try:
             with open(FILE_MEMORIA, "r", encoding="utf-8") as f:
-                return json.load(f)
+                dati = json.load(f)
+                # Se il vecchio file era in dollari, resetta pulito in Euro
+                if dati.get('valuta') == 'EUR':
+                    return dati
         except Exception:
             pass
     return crea_stato_iniziale()
@@ -78,62 +86,71 @@ def esegui_ciclo():
                 if not dati['in_caccia']:
                     if var >= AGGIORNA_RIF:
                         dati['riferimento'] = prezzo
-                        aggiungi_log(stato, f"⬆️ {nome}: Riferimento aggiornato al rialzo a {prezzo:.4f}$")
+                        aggiungi_log(stato, f"⬆️ {nome}: Riferimento aggiornato al rialzo a {prezzo:.4f}€")
                     elif var <= -SOGLIA_ATT:
                         dati['in_caccia'] = True
                         dati['estremo'] = prezzo
+                        dati['ultimo_check'] = prezzo
                         dati['conferme'] = 0
                 else:
                     if prezzo < dati['estremo']:
                         dati['estremo'] = prezzo
+                        dati['ultimo_check'] = prezzo
                         dati['conferme'] = 0
                     else:
                         rimbalzo = ((prezzo - dati['estremo']) / dati['estremo']) * 100
-                        if rimbalzo >= MICRO_PASSO:
-                            dati['conferme'] = int(rimbalzo // MICRO_PASSO)
+                        ult = dati.get('ultimo_check') or dati['estremo']
+                        # Conferma solo se il prezzo continua a salire rispetto al controllo precedente
+                        if rimbalzo >= MICRO_PASSO and prezzo > ult:
+                            dati['conferme'] += 1
+                            dati['ultimo_check'] = prezzo
                     
-                    if dati['conferme'] >= CONFERME_REQ and stato['saldo_dollari'] >= IMPORTO_STEP:
+                    if dati['conferme'] >= CONFERME_REQ and stato['saldo_euro'] >= IMPORTO_STEP:
                         qta_acq = (IMPORTO_STEP * (1 - COMM)) / prezzo
-                        stato['saldo_dollari'] -= IMPORTO_STEP
+                        stato['saldo_euro'] -= IMPORTO_STEP
                         dati['qta'] = qta_acq
                         dati['spesa'] = IMPORTO_STEP
                         dati['riferimento'] = prezzo
                         dati['livello'] = 1
                         dati['in_caccia'] = False
-                        aggiungi_log(stato, f"📉 1° ACQUISTO {nome}: Spesi {IMPORTO_STEP:.2f}$ a {prezzo:.4f}$ | Cassa: {stato['saldo_dollari']:.2f}$")
+                        aggiungi_log(stato, f"📉 1° ACQUISTO {nome}: Spesi {IMPORTO_STEP:.2f}€ a {prezzo:.4f}€ | Cassa: {stato['saldo_euro']:.2f}€")
 
             # FASE 2: DENTRO IL MERCATO
             else:
-                if dati['livello'] < MAX_LIVELLI and var <= SOGLIA_MEDIATA and stato['saldo_dollari'] >= IMPORTO_STEP:
+                if dati['livello'] < MAX_LIVELLI and var <= SOGLIA_MEDIATA and stato['saldo_euro'] >= IMPORTO_STEP:
                     qta_extra = (IMPORTO_STEP * (1 - COMM)) / prezzo
                     tot_qta = dati['qta'] + qta_extra
                     nuovo_pm = ((rif * dati['qta']) + (prezzo * qta_extra)) / tot_qta
-                    stato['saldo_dollari'] -= IMPORTO_STEP
+                    stato['saldo_euro'] -= IMPORTO_STEP
                     dati['qta'] = tot_qta
                     dati['spesa'] += IMPORTO_STEP
                     dati['riferimento'] = nuovo_pm
                     dati['livello'] += 1
                     dati['in_caccia'] = False
-                    aggiungi_log(stato, f"🛡️ {dati['livello']}° ACQUISTO {nome}: Mediato a {prezzo:.4f}$ (Nuovo P.Medio: {nuovo_pm:.4f}$)")
+                    aggiungi_log(stato, f"🛡️ {dati['livello']}° ACQUISTO {nome}: Mediato a {prezzo:.4f}€ (Nuovo P.Medio: {nuovo_pm:.4f}€)")
                 
                 elif not dati['in_caccia']:
                     if var >= SOGLIA_ATT:
                         dati['in_caccia'] = True
                         dati['estremo'] = prezzo
+                        dati['ultimo_check'] = prezzo
                         dati['conferme'] = 0
                 else:
                     if prezzo > dati['estremo']:
                         dati['estremo'] = prezzo
+                        dati['ultimo_check'] = prezzo
                         dati['conferme'] = 0
                     else:
                         ritraccio = ((prezzo - dati['estremo']) / dati['estremo']) * 100
-                        if ritraccio <= -MICRO_PASSO:
-                            dati['conferme'] = int(abs(ritraccio) // MICRO_PASSO)
+                        ult = dati.get('ultimo_check') or dati['estremo']
+                        if ritraccio <= -MICRO_PASSO and prezzo < ult:
+                            dati['conferme'] += 1
+                            dati['ultimo_check'] = prezzo
                     
                     if dati['conferme'] >= CONFERME_REQ and var >= GUADAGNO_MIN:
                         incasso = (dati['qta'] * prezzo) * (1 - COMM)
                         prof = incasso - dati['spesa']
-                        stato['saldo_dollari'] += incasso
+                        stato['saldo_euro'] += incasso
                         stato['op_chiuse'] += 1
                         stato['profitti_moneta'][nome] += prof
                         
@@ -143,11 +160,11 @@ def esegui_ciclo():
                         dati['riferimento'] = prezzo
                         dati['livello'] = 0
                         dati['in_caccia'] = False
-                        aggiungi_log(stato, f"📈 VENDITA {nome} [{liv_chiuso}/3]: Incassati {incasso:.2f}$ (Profitto: {prof:+.2f}$) | CASSA: {stato['saldo_dollari']:.2f}$")
+                        aggiungi_log(stato, f"📈 VENDITA {nome} [{liv_chiuso}/3]: Incassati {incasso:.2f}€ (Profitto: {prof:+.2f}€) | CASSA: {stato['saldo_euro']:.2f}€")
 
     stato['ultimo_aggiornamento'] = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
     salva_stato(stato)
-    print(f"Ciclo completato alle {stato['ultimo_aggiornamento']}")
+    print(f"Ciclo EUR completato alle {stato['ultimo_aggiornamento']}")
 
 if __name__ == "__main__":
     esegui_ciclo()
