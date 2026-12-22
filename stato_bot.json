@@ -16,6 +16,9 @@
     "LTC": 0.0
   },
   "diario": [
+    "[2026-12-22 21:47:52] \u2b06\ufe0f SUI: Riferimento aggiornato al rialzo a 0.5400\u20ac",
+    "[2026-12-22 21:47:50] \u2b06\ufe0f SOL: Riferimento aggiornato al rialzo a 56.8400\u20ac",
+    "[2026-12-22 21:47:47] \u2b06\ufe0f XRP: Riferimento aggiornato al rialzo a 0.7290\u20ac",
     "[2026-12-22 21:09:46] \u2b06\ufe0f LTC: Riferimento aggiornato al rialzo a 40.3100\u20ac",
     "[2026-12-22 21:09:45] \u2b06\ufe0f AVAX: Riferimento aggiornato al rialzo a 5.3800\u20ac",
     "[2026-12-22 21:09:44] \u2b06\ufe0f SUI: Riferimento aggiornato al rialzo a 0.5316\u20ac",
@@ -43,7 +46,7 @@
       "conferme": 0
     },
     "XRP/EUR": {
-      "riferimento": 0.72168,
+      "riferimento": 0.72896,
       "livello": 0,
       "qta": 0.0,
       "spesa": 0.0,
@@ -73,7 +76,7 @@
       "conferme": 0
     },
     "SOL/EUR": {
-      "riferimento": 56.09,
+      "riferimento": 56.84,
       "livello": 0,
       "qta": 0.0,
       "spesa": 0.0,
@@ -93,7 +96,7 @@
       "conferme": 0
     },
     "SUI/EUR": {
-      "riferimento": 0.5316,
+      "riferimento": 0.54,
       "livello": 0,
       "qta": 0.0,
       "spesa": 0.0,
@@ -123,5 +126,5 @@
       "conferme": 0
     }
   },
-  "ultimo_aggiornamento": "2026-12-22 21:09:46"
+  "ultimo_aggiornamento": "2026-12-22 21:47:54"
 }
