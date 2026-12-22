@@ -15,10 +15,17 @@
     "AVAX": 0.0,
     "LTC": 0.0
   },
-  "diario": [],
+  "diario": [
+    "[2026-12-22 20:23:55] \u2b06\ufe0f LTC: Riferimento aggiornato al rialzo a 39.2700\u20ac",
+    "[2026-12-22 20:23:53] \u2b06\ufe0f SUI: Riferimento aggiornato al rialzo a 0.5163\u20ac",
+    "[2026-12-22 20:23:51] \u2b06\ufe0f SOL: Riferimento aggiornato al rialzo a 54.1000\u20ac",
+    "[2026-12-22 20:23:50] \u2b06\ufe0f DOGE: Riferimento aggiornato al rialzo a 0.0452\u20ac",
+    "[2026-12-22 20:23:48] \u2b06\ufe0f XRP: Riferimento aggiornato al rialzo a 0.6973\u20ac",
+    "[2026-12-22 20:23:47] \u2b06\ufe0f BTC: Riferimento aggiornato al rialzo a 42519.7000\u20ac"
+  ],
   "monete": {
     "BTC/EUR": {
-      "riferimento": 42096.5,
+      "riferimento": 42519.7,
       "livello": 0,
       "qta": 0.0,
       "spesa": 0.0,
@@ -28,7 +35,7 @@
       "conferme": 0
     },
     "XRP/EUR": {
-      "riferimento": 0.68861,
+      "riferimento": 0.69728,
       "livello": 0,
       "qta": 0.0,
       "spesa": 0.0,
@@ -48,7 +55,7 @@
       "conferme": 0
     },
     "DOGE/EUR": {
-      "riferimento": 0.0442126,
+      "riferimento": 0.045185,
       "livello": 0,
       "qta": 0.0,
       "spesa": 0.0,
@@ -58,7 +65,7 @@
       "conferme": 0
     },
     "SOL/EUR": {
-      "riferimento": 53.34,
+      "riferimento": 54.1,
       "livello": 0,
       "qta": 0.0,
       "spesa": 0.0,
@@ -78,7 +85,7 @@
       "conferme": 0
     },
     "SUI/EUR": {
-      "riferimento": 0.5104,
+      "riferimento": 0.5163,
       "livello": 0,
       "qta": 0.0,
       "spesa": 0.0,
@@ -98,7 +105,7 @@
       "conferme": 0
     },
     "LTC/EUR": {
-      "riferimento": 38.71,
+      "riferimento": 39.27,
       "livello": 0,
       "qta": 0.0,
       "spesa": 0.0,
@@ -108,5 +115,5 @@
       "conferme": 0
     }
   },
-  "ultimo_aggiornamento": "2026-12-22 19:36:39"
+  "ultimo_aggiornamento": "2026-12-22 20:23:55"
 }
