@@ -58,9 +58,9 @@
       "qta": 0.0,
       "spesa": 0.0,
       "in_caccia": true,
-      "estremo": 0.71442,
-      "ultimo_check": 0.71597,
-      "conferme": 1
+      "estremo": 0.71301,
+      "ultimo_check": 0.71301,
+      "conferme": 0
     },
     "XLM/EUR": {
       "riferimento": 0.110091,
@@ -68,8 +68,8 @@
       "qta": 0.0,
       "spesa": 0.0,
       "in_caccia": true,
-      "estremo": 0.106041,
-      "ultimo_check": 0.106041,
+      "estremo": 0.105686,
+      "ultimo_check": 0.105686,
       "conferme": 0
     },
     "DOGE/EUR": {
@@ -78,8 +78,8 @@
       "qta": 0.0,
       "spesa": 0.0,
       "in_caccia": true,
-      "estremo": 0.0463295,
-      "ultimo_check": 0.0463295,
+      "estremo": 0.0460787,
+      "ultimo_check": 0.0460787,
       "conferme": 0
     },
     "SOL/EUR": {
@@ -88,9 +88,9 @@
       "qta": 0.0,
       "spesa": 0.0,
       "in_caccia": true,
-      "estremo": 54.6,
-      "ultimo_check": 54.94,
-      "conferme": 1
+      "estremo": 54.59,
+      "ultimo_check": 54.59,
+      "conferme": 0
     },
     "PAXG/EUR": {
       "riferimento": 3335.24,
@@ -108,9 +108,9 @@
       "qta": 0.0,
       "spesa": 0.0,
       "in_caccia": true,
-      "estremo": 0.5238,
-      "ultimo_check": 0.5253,
-      "conferme": 1
+      "estremo": 0.5209,
+      "ultimo_check": 0.5209,
+      "conferme": 0
     },
     "AVAX/EUR": {
       "riferimento": 5.569,
@@ -118,9 +118,9 @@
       "qta": 0.0,
       "spesa": 0.0,
       "in_caccia": true,
-      "estremo": 5.332,
-      "ultimo_check": 5.35,
-      "conferme": 1
+      "estremo": 5.309,
+      "ultimo_check": 5.309,
+      "conferme": 0
     },
     "LTC/EUR": {
       "riferimento": 40.31,
@@ -128,10 +128,10 @@
       "qta": 0.0,
       "spesa": 0.0,
       "in_caccia": true,
-      "estremo": 38.95,
-      "ultimo_check": 39.05,
-      "conferme": 1
+      "estremo": 38.72,
+      "ultimo_check": 38.72,
+      "conferme": 0
     }
   },
-  "ultimo_aggiornamento": "2026-12-23 03:11:23"
+  "ultimo_aggiornamento": "2026-12-23 04:01:56"
 }
