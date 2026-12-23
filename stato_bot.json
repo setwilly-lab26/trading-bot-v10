@@ -59,8 +59,8 @@
       "spesa": 0.0,
       "in_caccia": true,
       "estremo": 0.71301,
-      "ultimo_check": 0.71301,
-      "conferme": 0
+      "ultimo_check": 0.71802,
+      "conferme": 1
     },
     "XLM/EUR": {
       "riferimento": 0.110091,
@@ -69,8 +69,8 @@
       "spesa": 0.0,
       "in_caccia": true,
       "estremo": 0.105686,
-      "ultimo_check": 0.105686,
-      "conferme": 0
+      "ultimo_check": 0.105993,
+      "conferme": 1
     },
     "DOGE/EUR": {
       "riferimento": 0.0489508,
@@ -79,8 +79,8 @@
       "spesa": 0.0,
       "in_caccia": true,
       "estremo": 0.0460787,
-      "ultimo_check": 0.0460787,
-      "conferme": 0
+      "ultimo_check": 0.0464264,
+      "conferme": 1
     },
     "SOL/EUR": {
       "riferimento": 58.0,
@@ -89,8 +89,8 @@
       "spesa": 0.0,
       "in_caccia": true,
       "estremo": 54.59,
-      "ultimo_check": 54.59,
-      "conferme": 0
+      "ultimo_check": 54.9,
+      "conferme": 1
     },
     "PAXG/EUR": {
       "riferimento": 3335.24,
@@ -109,8 +109,8 @@
       "spesa": 0.0,
       "in_caccia": true,
       "estremo": 0.5209,
-      "ultimo_check": 0.5209,
-      "conferme": 0
+      "ultimo_check": 0.5256,
+      "conferme": 1
     },
     "AVAX/EUR": {
       "riferimento": 5.569,
@@ -119,8 +119,8 @@
       "spesa": 0.0,
       "in_caccia": true,
       "estremo": 5.309,
-      "ultimo_check": 5.309,
-      "conferme": 0
+      "ultimo_check": 5.33,
+      "conferme": 1
     },
     "LTC/EUR": {
       "riferimento": 40.31,
@@ -129,9 +129,9 @@
       "spesa": 0.0,
       "in_caccia": true,
       "estremo": 38.72,
-      "ultimo_check": 38.72,
-      "conferme": 0
+      "ultimo_check": 38.81,
+      "conferme": 1
     }
   },
-  "ultimo_aggiornamento": "2026-12-23 04:01:56"
+  "ultimo_aggiornamento": "2026-12-23 04:54:51"
 }
