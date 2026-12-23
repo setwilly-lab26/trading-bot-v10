@@ -6,14 +6,14 @@ from datetime import datetime
 FILE_MEMORIA = "stato_bot.json"
 VALUTE = ['BTC/EUR', 'XRP/EUR', 'XLM/EUR', 'DOGE/EUR', 'SOL/EUR', 'PAXG/EUR', 'SUI/EUR', 'AVAX/EUR', 'LTC/EUR']
 
-IMPORTO_STEP = 6.0      # 6 € a livello
-MAX_LIVELLI = 3         # Massimo 3 livelli (18 € per moneta)
+IMPORTO_STEP = 6.0      # 6 € a livello base
+MAX_LIVELLI = 3         # Massimo 3 livelli
 SOGLIA_MEDIATA = -2.20  # Media al -2.20% dal prezzo medio
 COMM = 0.0025           # 0.25% commissione reale Kraken Maker
-SOGLIA_ATT = 1.00       # Entra in caccia dopo -1.00% (evita micro-oscillazioni)
-GUADAGNO_MIN = 0.80     # Vende solo con almeno +0.80% lordo (copre le commissioni)
+SOGLIA_ATT = 1.00       # Entra in caccia dopo -1.00%
+GUADAGNO_MIN = 0.80     # Vende solo con almeno +0.80% lordo
 MICRO_PASSO = 0.20      # +0.20% per ogni conferma
-CONFERME_REQ = 2        # Servono 2 conferme consecutive (totale +0.40% dal minimo)
+CONFERME_REQ = 2        # 2 conferme consecutive
 AGGIORNA_RIF = 1.00     # Aggiorna riferimento al rialzo dopo +1.00%
 
 def crea_stato_iniziale():
@@ -29,6 +29,9 @@ def crea_stato_iniziale():
         'valuta': 'EUR',
         'saldo_iniziale': 180.0,
         'saldo_euro': 180.0,
+        'cassetto_tasse': 0.0,      # 33% dei profitti
+        'cassetto_recupero': 0.0,   # 17% dei profitti (per recuperare i 180€)
+        'cassetto_reinvestito': 0.0,# 50% dei profitti (aggiunto a saldo_euro)
         'op_chiuse': 0,
         'profitti_moneta': {v.split('/')[0]: 0.0 for v in VALUTE},
         'diario': [],
@@ -40,8 +43,11 @@ def carica_stato():
         try:
             with open(FILE_MEMORIA, "r", encoding="utf-8") as f:
                 dati = json.load(f)
-                # Se il vecchio file era in dollari, resetta pulito in Euro
                 if dati.get('valuta') == 'EUR':
+                    # Assicura che i 3 cassetti esistano anche su file già avviati
+                    dati.setdefault('cassetto_tasse', 0.0)
+                    dati.setdefault('cassetto_recupero', 0.0)
+                    dati.setdefault('cassetto_reinvestito', 0.0)
                     return dati
         except Exception:
             pass
@@ -100,7 +106,6 @@ def esegui_ciclo():
                     else:
                         rimbalzo = ((prezzo - dati['estremo']) / dati['estremo']) * 100
                         ult = dati.get('ultimo_check') or dati['estremo']
-                        # Conferma solo se il prezzo continua a salire rispetto al controllo precedente
                         if rimbalzo >= MICRO_PASSO and prezzo > ult:
                             dati['conferme'] += 1
                             dati['ultimo_check'] = prezzo
@@ -150,7 +155,20 @@ def esegui_ciclo():
                     if dati['conferme'] >= CONFERME_REQ and var >= GUADAGNO_MIN:
                         incasso = (dati['qta'] * prezzo) * (1 - COMM)
                         prof = incasso - dati['spesa']
-                        stato['saldo_euro'] += incasso
+                        
+                        # Ripartizione nei 3 cassetti se c'è profitto positivo
+                        if prof > 0:
+                            quota_tasse = round(prof * 0.33, 4)
+                            quota_recupero = round(prof * 0.17, 4)
+                            quota_reinvesti = prof - quota_tasse - quota_recupero
+                            stato['cassetto_tasse'] += quota_tasse
+                            stato['cassetto_recupero'] += quota_recupero
+                            stato['cassetto_reinvestito'] += quota_reinvesti
+                            # Restituisce il capitale speso + la sola quota reinvestita (50%) in cassa operativa
+                            stato['saldo_euro'] += dati['spesa'] + quota_reinvesti
+                        else:
+                            stato['saldo_euro'] += incasso
+
                         stato['op_chiuse'] += 1
                         stato['profitti_moneta'][nome] += prof
                         
@@ -160,7 +178,11 @@ def esegui_ciclo():
                         dati['riferimento'] = prezzo
                         dati['livello'] = 0
                         dati['in_caccia'] = False
-                        aggiungi_log(stato, f"📈 VENDITA {nome} [{liv_chiuso}/3]: Incassati {incasso:.2f}€ (Profitto: {prof:+.2f}€) | CASSA: {stato['saldo_euro']:.2f}€")
+                        aggiungi_log(
+                            stato,
+                            f"📈 VENDITA {nome} [{liv_chiuso}/3]: Profitto {prof:+.3f}€ "
+                            f"(Tasse: {prof*0.33:.3f}€ | Rec: {prof*0.17:.3f}€ | Reinv: {prof*0.50:.3f}€)"
+                        )
 
     stato['ultimo_aggiornamento'] = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
     salva_stato(stato)
