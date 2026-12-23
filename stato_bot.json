@@ -68,9 +68,9 @@
       "qta": 0.0,
       "spesa": 0.0,
       "in_caccia": true,
-      "estremo": 0.105686,
-      "ultimo_check": 0.105993,
-      "conferme": 1
+      "estremo": 0.105332,
+      "ultimo_check": 0.105332,
+      "conferme": 0
     },
     "DOGE/EUR": {
       "riferimento": 0.0489508,
@@ -128,10 +128,10 @@
       "qta": 0.0,
       "spesa": 0.0,
       "in_caccia": true,
-      "estremo": 38.72,
-      "ultimo_check": 38.81,
-      "conferme": 1
+      "estremo": 38.7,
+      "ultimo_check": 38.7,
+      "conferme": 0
     }
   },
-  "ultimo_aggiornamento": "2026-12-23 04:54:51"
+  "ultimo_aggiornamento": "2026-12-23 05:41:58"
 }
