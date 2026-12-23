@@ -120,7 +120,11 @@ m1.metric("💶 Cassa Liquida", f"{stato['saldo_euro']:.2f} €")
 m2.metric("🪙 Valore Monete", f"{valore_monete:.2f} €")
 m3.metric("🏆 Patrimonio Totale", f"{patrimonio:.2f} €", delta=f"{bilancio:+.2f} €")
 m4.metric("📊 Op. Chiuse", f"{stato['op_chiuse']}", delta=f"Top: {top_moneta} ({top_val:+.2f}€)" if stato['op_chiuse'] > 0 else "In attesa")
-
+st.subheader("🗄️ Ripartizione Profitti (Regola 33% / 17% / 50%)")
+c1, c2, c3 = st.columns(3)
+c1.metric("🏛️ Cassetto Tasse (33%)", f"{stato.get('cassetto_tasse', 0.0):.2f} €")
+c2.metric("🏠 Recupero Capitale (17%)", f"{stato.get('cassetto_recupero', 0.0):.2f} €", delta=f"Mancano {max(0.0, 180.0 - stato.get('cassetto_recupero', 0.0)):.2f} €")
+c3.metric("🚀 Reinvestito in Cassa (50%)", f"{stato.get('cassetto_reinvestito', 0.0):.2f} €")
 st.subheader("📊 Stato Mercato in Tempo Reale (EUR)")
 st.dataframe(dati_tabella, use_container_width=True, hide_index=True)
 
