@@ -2,7 +2,7 @@
   "attivo": true,
   "valuta": "EUR",
   "saldo_iniziale": 180.0,
-  "saldo_euro": 132.0,
+  "saldo_euro": 126.0,
   "op_chiuse": 0,
   "profitti_moneta": {
     "BTC": 0.0,
@@ -16,6 +16,7 @@
     "LTC": 0.0
   },
   "diario": [
+    "[2026-12-23 15:25:14] \ud83d\udee1\ufe0f 2\u00b0 ACQUISTO DOGE: Mediato a 0.0453\u20ac (Nuovo P.Medio: 0.0459\u20ac)",
     "[2026-12-23 08:39:00] \ud83d\udcc9 1\u00b0 ACQUISTO SUI: Spesi 6.00\u20ac a 0.5276\u20ac | Cassa: 132.00\u20ac",
     "[2026-12-23 08:38:57] \ud83d\udcc9 1\u00b0 ACQUISTO DOGE: Spesi 6.00\u20ac a 0.0464\u20ac | Cassa: 138.00\u20ac",
     "[2026-12-23 07:45:42] \ud83d\udcc9 1\u00b0 ACQUISTO LTC: Spesi 6.00\u20ac a 39.1400\u20ac | Cassa: 144.00\u20ac",
@@ -77,14 +78,14 @@
       "spesa": 6.0,
       "in_caccia": true,
       "estremo": 0.107221,
-      "ultimo_check": 0.105889,
-      "conferme": 3
+      "ultimo_check": 0.105541,
+      "conferme": 4
     },
     "DOGE/EUR": {
-      "riferimento": 0.046445,
-      "livello": 1,
-      "qta": 128.86209495101733,
-      "spesa": 6.0,
+      "riferimento": 0.04585915228887346,
+      "livello": 2,
+      "qta": 261.0165997966825,
+      "spesa": 12.0,
       "in_caccia": false,
       "estremo": 0.0460787,
       "ultimo_check": 0.046445,
@@ -141,5 +142,5 @@
       "conferme": 2
     }
   },
-  "ultimo_aggiornamento": "2026-12-23 14:32:46"
+  "ultimo_aggiornamento": "2026-12-23 15:25:19"
 }
