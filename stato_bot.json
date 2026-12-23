@@ -48,8 +48,8 @@
       "qta": 0.0,
       "spesa": 0.0,
       "in_caccia": true,
-      "estremo": 44684.3,
-      "ultimo_check": 44684.3,
+      "estremo": 44344.9,
+      "ultimo_check": 44344.9,
       "conferme": 0
     },
     "XRP/EUR": {
@@ -58,8 +58,8 @@
       "qta": 0.0,
       "spesa": 0.0,
       "in_caccia": true,
-      "estremo": 0.72703,
-      "ultimo_check": 0.72703,
+      "estremo": 0.72096,
+      "ultimo_check": 0.72096,
       "conferme": 0
     },
     "XLM/EUR": {
@@ -68,8 +68,8 @@
       "qta": 0.0,
       "spesa": 0.0,
       "in_caccia": true,
-      "estremo": 0.107591,
-      "ultimo_check": 0.107591,
+      "estremo": 0.106449,
+      "ultimo_check": 0.106449,
       "conferme": 0
     },
     "DOGE/EUR": {
@@ -78,8 +78,8 @@
       "qta": 0.0,
       "spesa": 0.0,
       "in_caccia": true,
-      "estremo": 0.0474865,
-      "ultimo_check": 0.0474865,
+      "estremo": 0.046896,
+      "ultimo_check": 0.046896,
       "conferme": 0
     },
     "SOL/EUR": {
@@ -88,8 +88,8 @@
       "qta": 0.0,
       "spesa": 0.0,
       "in_caccia": true,
-      "estremo": 56.4,
-      "ultimo_check": 56.4,
+      "estremo": 55.33,
+      "ultimo_check": 55.33,
       "conferme": 0
     },
     "PAXG/EUR": {
@@ -108,8 +108,8 @@
       "qta": 0.0,
       "spesa": 0.0,
       "in_caccia": true,
-      "estremo": 0.537,
-      "ultimo_check": 0.537,
+      "estremo": 0.5269,
+      "ultimo_check": 0.5269,
       "conferme": 0
     },
     "AVAX/EUR": {
@@ -118,8 +118,8 @@
       "qta": 0.0,
       "spesa": 0.0,
       "in_caccia": true,
-      "estremo": 5.427,
-      "ultimo_check": 5.427,
+      "estremo": 5.381,
+      "ultimo_check": 5.381,
       "conferme": 0
     },
     "LTC/EUR": {
@@ -128,10 +128,10 @@
       "qta": 0.0,
       "spesa": 0.0,
       "in_caccia": true,
-      "estremo": 39.58,
-      "ultimo_check": 39.58,
+      "estremo": 39.03,
+      "ultimo_check": 39.03,
       "conferme": 0
     }
   },
-  "ultimo_aggiornamento": "2026-12-23 00:14:01"
+  "ultimo_aggiornamento": "2026-12-23 01:27:03"
 }
