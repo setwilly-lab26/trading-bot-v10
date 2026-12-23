@@ -48,8 +48,8 @@
       "qta": 0.0,
       "spesa": 0.0,
       "in_caccia": true,
-      "estremo": 44900.3,
-      "ultimo_check": 44900.3,
+      "estremo": 44684.3,
+      "ultimo_check": 44684.3,
       "conferme": 0
     },
     "XRP/EUR": {
@@ -58,8 +58,8 @@
       "qta": 0.0,
       "spesa": 0.0,
       "in_caccia": true,
-      "estremo": 0.72878,
-      "ultimo_check": 0.72878,
+      "estremo": 0.72703,
+      "ultimo_check": 0.72703,
       "conferme": 0
     },
     "XLM/EUR": {
@@ -68,8 +68,8 @@
       "qta": 0.0,
       "spesa": 0.0,
       "in_caccia": true,
-      "estremo": 0.107681,
-      "ultimo_check": 0.107681,
+      "estremo": 0.107591,
+      "ultimo_check": 0.107591,
       "conferme": 0
     },
     "DOGE/EUR": {
@@ -78,8 +78,8 @@
       "qta": 0.0,
       "spesa": 0.0,
       "in_caccia": true,
-      "estremo": 0.0475738,
-      "ultimo_check": 0.0475738,
+      "estremo": 0.0474865,
+      "ultimo_check": 0.0474865,
       "conferme": 0
     },
     "SOL/EUR": {
@@ -88,8 +88,8 @@
       "qta": 0.0,
       "spesa": 0.0,
       "in_caccia": true,
-      "estremo": 56.65,
-      "ultimo_check": 56.65,
+      "estremo": 56.4,
+      "ultimo_check": 56.4,
       "conferme": 0
     },
     "PAXG/EUR": {
@@ -108,8 +108,8 @@
       "qta": 0.0,
       "spesa": 0.0,
       "in_caccia": true,
-      "estremo": 0.5397,
-      "ultimo_check": 0.5397,
+      "estremo": 0.537,
+      "ultimo_check": 0.537,
       "conferme": 0
     },
     "AVAX/EUR": {
@@ -118,8 +118,8 @@
       "qta": 0.0,
       "spesa": 0.0,
       "in_caccia": true,
-      "estremo": 5.445,
-      "ultimo_check": 5.445,
+      "estremo": 5.427,
+      "ultimo_check": 5.427,
       "conferme": 0
     },
     "LTC/EUR": {
@@ -127,11 +127,11 @@
       "livello": 0,
       "qta": 0.0,
       "spesa": 0.0,
-      "in_caccia": false,
-      "estremo": null,
-      "ultimo_check": null,
+      "in_caccia": true,
+      "estremo": 39.58,
+      "ultimo_check": 39.58,
       "conferme": 0
     }
   },
-  "ultimo_aggiornamento": "2026-12-22 23:38:49"
+  "ultimo_aggiornamento": "2026-12-23 00:14:01"
 }
