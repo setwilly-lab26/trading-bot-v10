@@ -77,8 +77,8 @@
       "spesa": 6.0,
       "in_caccia": true,
       "estremo": 0.107221,
-      "ultimo_check": 0.107221,
-      "conferme": 0
+      "ultimo_check": 0.106519,
+      "conferme": 1
     },
     "DOGE/EUR": {
       "riferimento": 0.046445,
@@ -141,5 +141,5 @@
       "conferme": 2
     }
   },
-  "ultimo_aggiornamento": "2026-12-23 10:22:47"
+  "ultimo_aggiornamento": "2026-12-23 11:09:45"
 }
