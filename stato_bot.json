@@ -48,8 +48,8 @@
       "qta": 0.0,
       "spesa": 0.0,
       "in_caccia": true,
-      "estremo": 44344.9,
-      "ultimo_check": 44344.9,
+      "estremo": 43842.5,
+      "ultimo_check": 43842.5,
       "conferme": 0
     },
     "XRP/EUR": {
@@ -58,8 +58,8 @@
       "qta": 0.0,
       "spesa": 0.0,
       "in_caccia": true,
-      "estremo": 0.72096,
-      "ultimo_check": 0.72096,
+      "estremo": 0.71442,
+      "ultimo_check": 0.71442,
       "conferme": 0
     },
     "XLM/EUR": {
@@ -68,8 +68,8 @@
       "qta": 0.0,
       "spesa": 0.0,
       "in_caccia": true,
-      "estremo": 0.106449,
-      "ultimo_check": 0.106449,
+      "estremo": 0.106169,
+      "ultimo_check": 0.106169,
       "conferme": 0
     },
     "DOGE/EUR": {
@@ -78,8 +78,8 @@
       "qta": 0.0,
       "spesa": 0.0,
       "in_caccia": true,
-      "estremo": 0.046896,
-      "ultimo_check": 0.046896,
+      "estremo": 0.0463295,
+      "ultimo_check": 0.0463295,
       "conferme": 0
     },
     "SOL/EUR": {
@@ -88,8 +88,8 @@
       "qta": 0.0,
       "spesa": 0.0,
       "in_caccia": true,
-      "estremo": 55.33,
-      "ultimo_check": 55.33,
+      "estremo": 54.6,
+      "ultimo_check": 54.6,
       "conferme": 0
     },
     "PAXG/EUR": {
@@ -108,8 +108,8 @@
       "qta": 0.0,
       "spesa": 0.0,
       "in_caccia": true,
-      "estremo": 0.5269,
-      "ultimo_check": 0.5269,
+      "estremo": 0.5238,
+      "ultimo_check": 0.5238,
       "conferme": 0
     },
     "AVAX/EUR": {
@@ -118,8 +118,8 @@
       "qta": 0.0,
       "spesa": 0.0,
       "in_caccia": true,
-      "estremo": 5.381,
-      "ultimo_check": 5.381,
+      "estremo": 5.332,
+      "ultimo_check": 5.332,
       "conferme": 0
     },
     "LTC/EUR": {
@@ -128,10 +128,10 @@
       "qta": 0.0,
       "spesa": 0.0,
       "in_caccia": true,
-      "estremo": 39.03,
-      "ultimo_check": 39.03,
+      "estremo": 38.95,
+      "ultimo_check": 38.95,
       "conferme": 0
     }
   },
-  "ultimo_aggiornamento": "2026-12-23 01:27:03"
+  "ultimo_aggiornamento": "2026-12-23 02:21:15"
 }
