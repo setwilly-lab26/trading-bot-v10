@@ -74,8 +74,8 @@
       "qta": 8.282361407101934,
       "spesa": 6.0,
       "in_caccia": true,
-      "estremo": 0.73052,
-      "ultimo_check": 0.73052,
+      "estremo": 0.73272,
+      "ultimo_check": 0.73272,
       "conferme": 0
     },
     "XLM/EUR": {
@@ -149,7 +149,7 @@
       "conferme": 1
     }
   },
-  "ultimo_aggiornamento": "2026-12-24 04:35:13",
+  "ultimo_aggiornamento": "2026-12-24 05:29:26",
   "cassetto_tasse": 0.0864,
   "cassetto_recupero": 0.0444,
   "cassetto_reinvestito": 0.13104785036725258
