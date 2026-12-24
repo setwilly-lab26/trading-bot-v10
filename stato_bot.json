@@ -82,8 +82,8 @@
       "spesa": 6.0,
       "in_caccia": true,
       "estremo": 46551.0,
-      "ultimo_check": 46551.0,
-      "conferme": 0
+      "ultimo_check": 46390.1,
+      "conferme": 1
     },
     "XRP/EUR": {
       "riferimento": 0.76837,
@@ -120,10 +120,10 @@
       "livello": 0,
       "qta": 0.0,
       "spesa": 0.0,
-      "in_caccia": false,
-      "estremo": 55.87,
-      "ultimo_check": 54.99,
-      "conferme": 3
+      "in_caccia": true,
+      "estremo": 57.18,
+      "ultimo_check": 57.18,
+      "conferme": 0
     },
     "PAXG/EUR": {
       "riferimento": 3370.06,
@@ -151,8 +151,8 @@
       "qta": 0.0,
       "spesa": 0.0,
       "in_caccia": true,
-      "estremo": 5.635,
-      "ultimo_check": 5.635,
+      "estremo": 5.623,
+      "ultimo_check": 5.623,
       "conferme": 0
     },
     "LTC/EUR": {
@@ -166,7 +166,7 @@
       "conferme": 2
     }
   },
-  "ultimo_aggiornamento": "2026-12-24 17:08:55",
+  "ultimo_aggiornamento": "2026-12-24 17:49:54",
   "cassetto_tasse": 0.122,
   "cassetto_recupero": 0.0627,
   "cassetto_reinvestito": 0.18512862468587465
