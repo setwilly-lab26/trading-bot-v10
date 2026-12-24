@@ -77,8 +77,8 @@
       "spesa": 6.0,
       "in_caccia": true,
       "estremo": 45405.0,
-      "ultimo_check": 45405.0,
-      "conferme": 0
+      "ultimo_check": 45200.0,
+      "conferme": 1
     },
     "XRP/EUR": {
       "riferimento": 0.73575,
@@ -135,10 +135,10 @@
       "livello": 0,
       "qta": 0.0,
       "spesa": 0.0,
-      "in_caccia": false,
-      "estremo": 0.5369,
-      "ultimo_check": 0.5309,
-      "conferme": 2
+      "in_caccia": true,
+      "estremo": 0.5372,
+      "ultimo_check": 0.5372,
+      "conferme": 0
     },
     "AVAX/EUR": {
       "riferimento": 5.574,
@@ -161,7 +161,7 @@
       "conferme": 2
     }
   },
-  "ultimo_aggiornamento": "2026-12-24 13:51:41",
+  "ultimo_aggiornamento": "2026-12-24 14:38:03",
   "cassetto_tasse": 0.122,
   "cassetto_recupero": 0.0627,
   "cassetto_reinvestito": 0.18512862468587465
