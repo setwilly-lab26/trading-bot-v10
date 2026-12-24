@@ -2,7 +2,7 @@
   "attivo": true,
   "valuta": "EUR",
   "saldo_iniziale": 180.0,
-  "saldo_euro": 132.24906392208854,
+  "saldo_euro": 120.24906392208854,
   "op_chiuse": 8,
   "profitti_moneta": {
     "BTC": 0.12803529740267727,
@@ -16,6 +16,9 @@
     "LTC": 0.0554544902912637
   },
   "diario": [
+    "[2026-12-24 22:34:21] \ud83d\udcc9 1\u00b0 ACQUISTO XLM: Spesi 6.00\u20ac a 0.1114\u20ac | Cassa: 120.25\u20ac",
+    "[2026-12-24 22:34:20] \ud83d\udcc9 1\u00b0 ACQUISTO XRP: Spesi 6.00\u20ac a 0.7560\u20ac | Cassa: 126.25\u20ac",
+    "[2026-12-24 22:34:19] \u2b06\ufe0f BTC: Riferimento aggiornato al rialzo a 46039.6000\u20ac",
     "[2026-12-24 21:57:01] \ud83d\udcc9 1\u00b0 ACQUISTO AVAX: Spesi 6.00\u20ac a 5.5240\u20ac | Cassa: 132.25\u20ac",
     "[2026-12-24 21:17:22] \ud83d\udcc9 1\u00b0 ACQUISTO SOL: Spesi 6.00\u20ac a 56.2800\u20ac | Cassa: 138.25\u20ac",
     "[2026-12-24 20:39:32] \ud83d\udee1\ufe0f 2\u00b0 ACQUISTO DOGE: Mediato a 0.0459\u20ac (Nuovo P.Medio: 0.0465\u20ac)",
@@ -82,7 +85,7 @@
   ],
   "monete": {
     "BTC/EUR": {
-      "riferimento": 45491.6,
+      "riferimento": 46039.6,
       "livello": 0,
       "qta": 0.0,
       "spesa": 0.0,
@@ -92,44 +95,44 @@
       "conferme": 2
     },
     "XRP/EUR": {
-      "riferimento": 0.76837,
-      "livello": 0,
-      "qta": 0.0,
-      "spesa": 0.0,
-      "in_caccia": true,
+      "riferimento": 0.75601,
+      "livello": 1,
+      "qta": 7.916561950238754,
+      "spesa": 6.0,
+      "in_caccia": false,
       "estremo": 0.74214,
-      "ultimo_check": 0.74591,
-      "conferme": 1
+      "ultimo_check": 0.75601,
+      "conferme": 2
     },
     "XLM/EUR": {
-      "riferimento": 0.112483,
-      "livello": 0,
-      "qta": 0.0,
-      "spesa": 0.0,
-      "in_caccia": true,
+      "riferimento": 0.111396,
+      "livello": 1,
+      "qta": 53.72724334805559,
+      "spesa": 6.0,
+      "in_caccia": false,
       "estremo": 0.109455,
-      "ultimo_check": 0.110483,
-      "conferme": 1
+      "ultimo_check": 0.111396,
+      "conferme": 2
     },
     "DOGE/EUR": {
       "riferimento": 0.04646671570267674,
       "livello": 2,
       "qta": 257.6037453688698,
       "spesa": 12.0,
-      "in_caccia": false,
-      "estremo": 0.0478359,
-      "ultimo_check": 0.0460687,
-      "conferme": 5
+      "in_caccia": true,
+      "estremo": 0.0470586,
+      "ultimo_check": 0.0470586,
+      "conferme": 0
     },
     "SOL/EUR": {
       "riferimento": 56.28,
       "livello": 1,
       "qta": 0.10634328358208955,
       "spesa": 6.0,
-      "in_caccia": false,
-      "estremo": 55.84,
-      "ultimo_check": 56.28,
-      "conferme": 2
+      "in_caccia": true,
+      "estremo": 57.25,
+      "ultimo_check": 57.25,
+      "conferme": 0
     },
     "PAXG/EUR": {
       "riferimento": 3370.06,
@@ -172,7 +175,7 @@
       "conferme": 2
     }
   },
-  "ultimo_aggiornamento": "2026-12-24 21:57:02",
+  "ultimo_aggiornamento": "2026-12-24 22:34:27",
   "cassetto_tasse": 0.1643,
   "cassetto_recupero": 0.0845,
   "cassetto_reinvestito": 0.24906392208855194
