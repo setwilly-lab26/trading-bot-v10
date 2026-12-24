@@ -2,7 +2,7 @@
   "attivo": true,
   "valuta": "EUR",
   "saldo_iniziale": 180.0,
-  "saldo_euro": 150.24906392208854,
+  "saldo_euro": 144.24906392208854,
   "op_chiuse": 8,
   "profitti_moneta": {
     "BTC": 0.12803529740267727,
@@ -16,6 +16,7 @@
     "LTC": 0.0554544902912637
   },
   "diario": [
+    "[2026-12-24 20:39:32] \ud83d\udee1\ufe0f 2\u00b0 ACQUISTO DOGE: Mediato a 0.0459\u20ac (Nuovo P.Medio: 0.0465\u20ac)",
     "[2026-12-24 19:19:03] \ud83d\udee1\ufe0f 3\u00b0 ACQUISTO SUI: Mediato a 0.5346\u20ac (Nuovo P.Medio: 0.5430\u20ac)",
     "[2026-12-24 18:23:57] \ud83d\udee1\ufe0f 2\u00b0 ACQUISTO SUI: Mediato a 0.5401\u20ac (Nuovo P.Medio: 0.5474\u20ac)",
     "[2026-12-24 18:23:51] \ud83d\udcc8 VENDITA BTC [1/3]: Profitto +0.128\u20ac (Tasse: 0.042\u20ac | Rec: 0.022\u20ac | Reinv: 0.064\u20ac)",
@@ -94,8 +95,8 @@
       "qta": 0.0,
       "spesa": 0.0,
       "in_caccia": true,
-      "estremo": 0.74474,
-      "ultimo_check": 0.74474,
+      "estremo": 0.74214,
+      "ultimo_check": 0.74214,
       "conferme": 0
     },
     "XLM/EUR": {
@@ -109,11 +110,11 @@
       "conferme": 0
     },
     "DOGE/EUR": {
-      "riferimento": 0.0469978,
-      "livello": 1,
-      "qta": 127.3463864265987,
-      "spesa": 6.0,
-      "in_caccia": true,
+      "riferimento": 0.04646671570267674,
+      "livello": 2,
+      "qta": 257.6037453688698,
+      "spesa": 12.0,
+      "in_caccia": false,
       "estremo": 0.0478359,
       "ultimo_check": 0.0460687,
       "conferme": 5
@@ -125,8 +126,8 @@
       "spesa": 0.0,
       "in_caccia": true,
       "estremo": 55.84,
-      "ultimo_check": 55.84,
-      "conferme": 0
+      "ultimo_check": 56.11,
+      "conferme": 1
     },
     "PAXG/EUR": {
       "riferimento": 3370.06,
@@ -154,8 +155,8 @@
       "qta": 0.0,
       "spesa": 0.0,
       "in_caccia": true,
-      "estremo": 5.504,
-      "ultimo_check": 5.504,
+      "estremo": 5.495,
+      "ultimo_check": 5.495,
       "conferme": 0
     },
     "LTC/EUR": {
@@ -169,7 +170,7 @@
       "conferme": 2
     }
   },
-  "ultimo_aggiornamento": "2026-12-24 19:59:26",
+  "ultimo_aggiornamento": "2026-12-24 20:39:37",
   "cassetto_tasse": 0.1643,
   "cassetto_recupero": 0.0845,
   "cassetto_reinvestito": 0.24906392208855194
