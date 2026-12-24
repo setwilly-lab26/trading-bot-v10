@@ -2,7 +2,7 @@
   "attivo": true,
   "valuta": "EUR",
   "saldo_iniziale": 180.0,
-  "saldo_euro": 168.18512862468586,
+  "saldo_euro": 162.18512862468586,
   "op_chiuse": 7,
   "profitti_moneta": {
     "BTC": 0.0,
@@ -16,6 +16,8 @@
     "LTC": 0.0554544902912637
   },
   "diario": [
+    "[2026-12-24 13:51:36] \ud83d\udcc9 1\u00b0 ACQUISTO DOGE: Spesi 6.00\u20ac a 0.0470\u20ac | Cassa: 162.19\u20ac",
+    "[2026-12-24 13:51:35] \u2b06\ufe0f XLM: Riferimento aggiornato al rialzo a 0.1096\u20ac",
     "[2026-12-24 11:15:29] \ud83d\udcc8 VENDITA XRP [1/3]: Profitto +0.079\u20ac (Tasse: 0.026\u20ac | Rec: 0.013\u20ac | Reinv: 0.039\u20ac)",
     "[2026-12-24 08:37:58] \u2b06\ufe0f AVAX: Riferimento aggiornato al rialzo a 5.5740\u20ac",
     "[2026-12-24 08:37:57] \u2b06\ufe0f SUI: Riferimento aggiornato al rialzo a 0.5443\u20ac",
@@ -74,8 +76,8 @@
       "qta": 0.00013504457486343237,
       "spesa": 6.0,
       "in_caccia": true,
-      "estremo": 45289.0,
-      "ultimo_check": 45289.0,
+      "estremo": 45405.0,
+      "ultimo_check": 45405.0,
       "conferme": 0
     },
     "XRP/EUR": {
@@ -89,7 +91,7 @@
       "conferme": 2
     },
     "XLM/EUR": {
-      "riferimento": 0.108369,
+      "riferimento": 0.109634,
       "livello": 0,
       "qta": 0.0,
       "spesa": 0.0,
@@ -99,14 +101,14 @@
       "conferme": 4
     },
     "DOGE/EUR": {
-      "riferimento": 0.0473836,
-      "livello": 0,
-      "qta": 0.0,
-      "spesa": 0.0,
-      "in_caccia": true,
+      "riferimento": 0.0469978,
+      "livello": 1,
+      "qta": 127.3463864265987,
+      "spesa": 6.0,
+      "in_caccia": false,
       "estremo": 0.0468295,
-      "ultimo_check": 0.0469271,
-      "conferme": 1
+      "ultimo_check": 0.0469978,
+      "conferme": 2
     },
     "SOL/EUR": {
       "riferimento": 56.53,
@@ -159,7 +161,7 @@
       "conferme": 2
     }
   },
-  "ultimo_aggiornamento": "2026-12-24 12:54:39",
+  "ultimo_aggiornamento": "2026-12-24 13:51:41",
   "cassetto_tasse": 0.122,
   "cassetto_recupero": 0.0627,
   "cassetto_reinvestito": 0.18512862468587465
