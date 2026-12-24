@@ -121,8 +121,8 @@
       "spesa": 12.0,
       "in_caccia": true,
       "estremo": 0.0470586,
-      "ultimo_check": 0.0470586,
-      "conferme": 0
+      "ultimo_check": 0.0467979,
+      "conferme": 1
     },
     "SOL/EUR": {
       "riferimento": 56.28,
@@ -131,8 +131,8 @@
       "spesa": 6.0,
       "in_caccia": true,
       "estremo": 57.25,
-      "ultimo_check": 57.25,
-      "conferme": 0
+      "ultimo_check": 57.13,
+      "conferme": 1
     },
     "PAXG/EUR": {
       "riferimento": 3370.06,
@@ -175,7 +175,7 @@
       "conferme": 2
     }
   },
-  "ultimo_aggiornamento": "2026-12-24 22:34:27",
+  "ultimo_aggiornamento": "2026-12-24 23:19:21",
   "cassetto_tasse": 0.1643,
   "cassetto_recupero": 0.0845,
   "cassetto_reinvestito": 0.24906392208855194
