@@ -16,6 +16,7 @@
     "LTC": 0.0554544902912637
   },
   "diario": [
+    "[2026-12-24 07:39:35] \u2b06\ufe0f SUI: Riferimento aggiornato al rialzo a 0.5379\u20ac",
     "[2026-12-24 06:21:52] \ud83d\udcc9 1\u00b0 ACQUISTO LTC: Spesi 6.00\u20ac a 39.7100\u20ac | Cassa: 162.15\u20ac",
     "[2026-12-24 06:21:51] \u2b06\ufe0f AVAX: Riferimento aggiornato al rialzo a 5.5050\u20ac",
     "[2026-12-24 06:21:48] \ud83d\udcc8 VENDITA SOL [1/3]: Profitto +0.029\u20ac (Tasse: 0.010\u20ac | Rec: 0.005\u20ac | Reinv: 0.015\u20ac)",
@@ -78,8 +79,8 @@
       "qta": 8.282361407101934,
       "spesa": 6.0,
       "in_caccia": true,
-      "estremo": 0.73619,
-      "ultimo_check": 0.73619,
+      "estremo": 0.73779,
+      "ultimo_check": 0.73779,
       "conferme": 0
     },
     "XLM/EUR": {
@@ -123,7 +124,7 @@
       "conferme": 0
     },
     "SUI/EUR": {
-      "riferimento": 0.5325,
+      "riferimento": 0.5379,
       "livello": 0,
       "qta": 0.0,
       "spesa": 0.0,
@@ -153,7 +154,7 @@
       "conferme": 2
     }
   },
-  "ultimo_aggiornamento": "2026-12-24 06:21:52",
+  "ultimo_aggiornamento": "2026-12-24 07:39:37",
   "cassetto_tasse": 0.0961,
   "cassetto_recupero": 0.0494,
   "cassetto_reinvestito": 0.14581558792381366
