@@ -16,6 +16,10 @@
     "LTC": 0.0554544902912637
   },
   "diario": [
+    "[2026-12-24 08:37:58] \u2b06\ufe0f AVAX: Riferimento aggiornato al rialzo a 5.5740\u20ac",
+    "[2026-12-24 08:37:57] \u2b06\ufe0f SUI: Riferimento aggiornato al rialzo a 0.5443\u20ac",
+    "[2026-12-24 08:37:55] \u2b06\ufe0f SOL: Riferimento aggiornato al rialzo a 56.5300\u20ac",
+    "[2026-12-24 08:37:54] \u2b06\ufe0f DOGE: Riferimento aggiornato al rialzo a 0.0474\u20ac",
     "[2026-12-24 07:39:35] \u2b06\ufe0f SUI: Riferimento aggiornato al rialzo a 0.5379\u20ac",
     "[2026-12-24 06:21:52] \ud83d\udcc9 1\u00b0 ACQUISTO LTC: Spesi 6.00\u20ac a 39.7100\u20ac | Cassa: 162.15\u20ac",
     "[2026-12-24 06:21:51] \u2b06\ufe0f AVAX: Riferimento aggiornato al rialzo a 5.5050\u20ac",
@@ -68,10 +72,10 @@
       "livello": 1,
       "qta": 0.00013504457486343237,
       "spesa": 6.0,
-      "in_caccia": false,
-      "estremo": 43842.5,
-      "ultimo_check": 44318.7,
-      "conferme": 2
+      "in_caccia": true,
+      "estremo": 45149.9,
+      "ultimo_check": 45149.9,
+      "conferme": 0
     },
     "XRP/EUR": {
       "riferimento": 0.72262,
@@ -79,8 +83,8 @@
       "qta": 8.282361407101934,
       "spesa": 6.0,
       "in_caccia": true,
-      "estremo": 0.73779,
-      "ultimo_check": 0.73779,
+      "estremo": 0.74257,
+      "ultimo_check": 0.74257,
       "conferme": 0
     },
     "XLM/EUR": {
@@ -94,7 +98,7 @@
       "conferme": 4
     },
     "DOGE/EUR": {
-      "riferimento": 0.0468254,
+      "riferimento": 0.0473836,
       "livello": 0,
       "qta": 0.0,
       "spesa": 0.0,
@@ -104,7 +108,7 @@
       "conferme": 2
     },
     "SOL/EUR": {
-      "riferimento": 55.8,
+      "riferimento": 56.53,
       "livello": 0,
       "qta": 0.0,
       "spesa": 0.0,
@@ -124,7 +128,7 @@
       "conferme": 0
     },
     "SUI/EUR": {
-      "riferimento": 0.5379,
+      "riferimento": 0.5443,
       "livello": 0,
       "qta": 0.0,
       "spesa": 0.0,
@@ -134,7 +138,7 @@
       "conferme": 2
     },
     "AVAX/EUR": {
-      "riferimento": 5.505,
+      "riferimento": 5.574,
       "livello": 0,
       "qta": 0.0,
       "spesa": 0.0,
@@ -154,7 +158,7 @@
       "conferme": 2
     }
   },
-  "ultimo_aggiornamento": "2026-12-24 07:39:37",
+  "ultimo_aggiornamento": "2026-12-24 08:37:59",
   "cassetto_tasse": 0.0961,
   "cassetto_recupero": 0.0494,
   "cassetto_reinvestito": 0.14581558792381366
