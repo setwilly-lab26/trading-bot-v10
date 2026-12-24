@@ -16,6 +16,10 @@
     "LTC": 0.0554544902912637
   },
   "diario": [
+    "[2026-12-24 15:29:00] \u2b06\ufe0f AVAX: Riferimento aggiornato al rialzo a 5.7010\u20ac",
+    "[2026-12-24 15:28:57] \u2b06\ufe0f SOL: Riferimento aggiornato al rialzo a 57.7600\u20ac",
+    "[2026-12-24 15:28:55] \u2b06\ufe0f XLM: Riferimento aggiornato al rialzo a 0.1125\u20ac",
+    "[2026-12-24 15:28:54] \u2b06\ufe0f XRP: Riferimento aggiornato al rialzo a 0.7684\u20ac",
     "[2026-12-24 13:51:36] \ud83d\udcc9 1\u00b0 ACQUISTO DOGE: Spesi 6.00\u20ac a 0.0470\u20ac | Cassa: 162.19\u20ac",
     "[2026-12-24 13:51:35] \u2b06\ufe0f XLM: Riferimento aggiornato al rialzo a 0.1096\u20ac",
     "[2026-12-24 11:15:29] \ud83d\udcc8 VENDITA XRP [1/3]: Profitto +0.079\u20ac (Tasse: 0.026\u20ac | Rec: 0.013\u20ac | Reinv: 0.039\u20ac)",
@@ -76,12 +80,12 @@
       "qta": 0.00013504457486343237,
       "spesa": 6.0,
       "in_caccia": true,
-      "estremo": 45405.0,
-      "ultimo_check": 45200.0,
-      "conferme": 1
+      "estremo": 46256.0,
+      "ultimo_check": 46256.0,
+      "conferme": 0
     },
     "XRP/EUR": {
-      "riferimento": 0.73575,
+      "riferimento": 0.76837,
       "livello": 0,
       "qta": 0.0,
       "spesa": 0.0,
@@ -91,7 +95,7 @@
       "conferme": 2
     },
     "XLM/EUR": {
-      "riferimento": 0.109634,
+      "riferimento": 0.112483,
       "livello": 0,
       "qta": 0.0,
       "spesa": 0.0,
@@ -105,13 +109,13 @@
       "livello": 1,
       "qta": 127.3463864265987,
       "spesa": 6.0,
-      "in_caccia": false,
-      "estremo": 0.0468295,
-      "ultimo_check": 0.0469978,
-      "conferme": 2
+      "in_caccia": true,
+      "estremo": 0.0478359,
+      "ultimo_check": 0.0478359,
+      "conferme": 0
     },
     "SOL/EUR": {
-      "riferimento": 56.53,
+      "riferimento": 57.76,
       "livello": 0,
       "qta": 0.0,
       "spesa": 0.0,
@@ -137,11 +141,11 @@
       "spesa": 0.0,
       "in_caccia": true,
       "estremo": 0.5372,
-      "ultimo_check": 0.5372,
-      "conferme": 0
+      "ultimo_check": 0.553,
+      "conferme": 1
     },
     "AVAX/EUR": {
-      "riferimento": 5.574,
+      "riferimento": 5.701,
       "livello": 0,
       "qta": 0.0,
       "spesa": 0.0,
@@ -161,7 +165,7 @@
       "conferme": 2
     }
   },
-  "ultimo_aggiornamento": "2026-12-24 14:38:03",
+  "ultimo_aggiornamento": "2026-12-24 15:29:01",
   "cassetto_tasse": 0.122,
   "cassetto_recupero": 0.0627,
   "cassetto_reinvestito": 0.18512862468587465
