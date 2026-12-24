@@ -2,7 +2,7 @@
   "attivo": true,
   "valuta": "EUR",
   "saldo_iniziale": 180.0,
-  "saldo_euro": 162.18512862468586,
+  "saldo_euro": 156.18512862468586,
   "op_chiuse": 7,
   "profitti_moneta": {
     "BTC": 0.0,
@@ -16,6 +16,7 @@
     "LTC": 0.0554544902912637
   },
   "diario": [
+    "[2026-12-24 16:19:44] \ud83d\udcc9 1\u00b0 ACQUISTO SUI: Spesi 6.00\u20ac a 0.5548\u20ac | Cassa: 156.19\u20ac",
     "[2026-12-24 15:29:00] \u2b06\ufe0f AVAX: Riferimento aggiornato al rialzo a 5.7010\u20ac",
     "[2026-12-24 15:28:57] \u2b06\ufe0f SOL: Riferimento aggiornato al rialzo a 57.7600\u20ac",
     "[2026-12-24 15:28:55] \u2b06\ufe0f XLM: Riferimento aggiornato al rialzo a 0.1125\u20ac",
@@ -80,8 +81,8 @@
       "qta": 0.00013504457486343237,
       "spesa": 6.0,
       "in_caccia": true,
-      "estremo": 46256.0,
-      "ultimo_check": 46256.0,
+      "estremo": 46551.0,
+      "ultimo_check": 46551.0,
       "conferme": 0
     },
     "XRP/EUR": {
@@ -111,8 +112,8 @@
       "spesa": 6.0,
       "in_caccia": true,
       "estremo": 0.0478359,
-      "ultimo_check": 0.0478359,
-      "conferme": 0
+      "ultimo_check": 0.0476395,
+      "conferme": 1
     },
     "SOL/EUR": {
       "riferimento": 57.76,
@@ -135,14 +136,14 @@
       "conferme": 0
     },
     "SUI/EUR": {
-      "riferimento": 0.5443,
-      "livello": 0,
-      "qta": 0.0,
-      "spesa": 0.0,
-      "in_caccia": true,
+      "riferimento": 0.5548,
+      "livello": 1,
+      "qta": 10.787671232876713,
+      "spesa": 6.0,
+      "in_caccia": false,
       "estremo": 0.5372,
-      "ultimo_check": 0.553,
-      "conferme": 1
+      "ultimo_check": 0.5548,
+      "conferme": 2
     },
     "AVAX/EUR": {
       "riferimento": 5.701,
@@ -165,7 +166,7 @@
       "conferme": 2
     }
   },
-  "ultimo_aggiornamento": "2026-12-24 15:29:01",
+  "ultimo_aggiornamento": "2026-12-24 16:19:45",
   "cassetto_tasse": 0.122,
   "cassetto_recupero": 0.0627,
   "cassetto_reinvestito": 0.18512862468587465
