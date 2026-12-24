@@ -2,11 +2,11 @@
   "attivo": true,
   "valuta": "EUR",
   "saldo_iniziale": 180.0,
-  "saldo_euro": 162.1458155879238,
-  "op_chiuse": 6,
+  "saldo_euro": 168.18512862468586,
+  "op_chiuse": 7,
   "profitti_moneta": {
     "BTC": 0.0,
-    "XRP": 0.0,
+    "XRP": 0.078513036762061,
     "XLM": 0.033532939926324445,
     "DOGE": 0.06790013848062237,
     "SOL": 0.02946773755656107,
@@ -16,6 +16,7 @@
     "LTC": 0.0554544902912637
   },
   "diario": [
+    "[2026-12-24 11:15:29] \ud83d\udcc8 VENDITA XRP [1/3]: Profitto +0.079\u20ac (Tasse: 0.026\u20ac | Rec: 0.013\u20ac | Reinv: 0.039\u20ac)",
     "[2026-12-24 08:37:58] \u2b06\ufe0f AVAX: Riferimento aggiornato al rialzo a 5.5740\u20ac",
     "[2026-12-24 08:37:57] \u2b06\ufe0f SUI: Riferimento aggiornato al rialzo a 0.5443\u20ac",
     "[2026-12-24 08:37:55] \u2b06\ufe0f SOL: Riferimento aggiornato al rialzo a 56.5300\u20ac",
@@ -78,14 +79,14 @@
       "conferme": 0
     },
     "XRP/EUR": {
-      "riferimento": 0.72262,
-      "livello": 1,
-      "qta": 8.282361407101934,
-      "spesa": 6.0,
-      "in_caccia": true,
+      "riferimento": 0.73575,
+      "livello": 0,
+      "qta": 0.0,
+      "spesa": 0.0,
+      "in_caccia": false,
       "estremo": 0.74257,
-      "ultimo_check": 0.7373,
-      "conferme": 1
+      "ultimo_check": 0.73575,
+      "conferme": 2
     },
     "XLM/EUR": {
       "riferimento": 0.108369,
@@ -102,10 +103,10 @@
       "livello": 0,
       "qta": 0.0,
       "spesa": 0.0,
-      "in_caccia": false,
-      "estremo": 0.0467044,
-      "ultimo_check": 0.0463501,
-      "conferme": 2
+      "in_caccia": true,
+      "estremo": 0.0468295,
+      "ultimo_check": 0.0468295,
+      "conferme": 0
     },
     "SOL/EUR": {
       "riferimento": 56.53,
@@ -158,8 +159,8 @@
       "conferme": 2
     }
   },
-  "ultimo_aggiornamento": "2026-12-24 10:21:08",
-  "cassetto_tasse": 0.0961,
-  "cassetto_recupero": 0.0494,
-  "cassetto_reinvestito": 0.14581558792381366
+  "ultimo_aggiornamento": "2026-12-24 11:15:36",
+  "cassetto_tasse": 0.122,
+  "cassetto_recupero": 0.0627,
+  "cassetto_reinvestito": 0.18512862468587465
 }
