@@ -2,7 +2,7 @@
   "attivo": true,
   "valuta": "EUR",
   "saldo_iniziale": 180.0,
-  "saldo_euro": 156.50755241081458,
+  "saldo_euro": 150.50755241081458,
   "op_chiuse": 14,
   "profitti_moneta": {
     "BTC": 0.12803529740267727,
@@ -16,6 +16,7 @@
     "LTC": 0.0554544902912637
   },
   "diario": [
+    "[2026-12-25 20:53:45] \ud83d\udee1\ufe0f 2\u00b0 ACQUISTO LTC: Mediato a 38.7900\u20ac (Nuovo P.Medio: 39.2446\u20ac)",
     "[2026-12-25 19:32:52] \ud83d\udcc9 1\u00b0 ACQUISTO SUI: Spesi 6.00\u20ac a 0.5449\u20ac | Cassa: 156.51\u20ac",
     "[2026-12-25 19:32:49] \ud83d\udcc9 1\u00b0 ACQUISTO DOGE: Spesi 6.00\u20ac a 0.0467\u20ac | Cassa: 162.51\u20ac",
     "[2026-12-25 18:50:45] \ud83d\udcc9 1\u00b0 ACQUISTO XRP: Spesi 6.00\u20ac a 0.7615\u20ac | Cassa: 168.51\u20ac",
@@ -178,17 +179,17 @@
       "conferme": 0
     },
     "LTC/EUR": {
-      "riferimento": 39.71,
-      "livello": 1,
-      "qta": 0.1507177033492823,
-      "spesa": 6.0,
+      "riferimento": 39.24460891719745,
+      "livello": 2,
+      "qta": 0.3050100467367533,
+      "spesa": 12.0,
       "in_caccia": false,
       "estremo": 39.3,
       "ultimo_check": 39.71,
       "conferme": 2
     }
   },
-  "ultimo_aggiornamento": "2026-12-25 20:13:44",
+  "ultimo_aggiornamento": "2026-12-25 20:53:45",
   "cassetto_tasse": 0.3348,
   "cassetto_recupero": 0.1724,
   "cassetto_reinvestito": 0.5075524108145998
