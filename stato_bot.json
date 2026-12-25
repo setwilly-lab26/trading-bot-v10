@@ -107,9 +107,9 @@
       "qta": 7.916561950238754,
       "spesa": 6.0,
       "in_caccia": true,
-      "estremo": 0.77445,
-      "ultimo_check": 0.77196,
-      "conferme": 1
+      "estremo": 0.77589,
+      "ultimo_check": 0.77589,
+      "conferme": 0
     },
     "XLM/EUR": {
       "riferimento": 0.112678,
@@ -157,9 +157,9 @@
       "qta": 33.064238672376945,
       "spesa": 18.0,
       "in_caccia": true,
-      "estremo": 0.5611,
-      "ultimo_check": 0.5578,
-      "conferme": 1
+      "estremo": 0.5615,
+      "ultimo_check": 0.5615,
+      "conferme": 0
     },
     "AVAX/EUR": {
       "riferimento": 5.636,
@@ -182,7 +182,7 @@
       "conferme": 2
     }
   },
-  "ultimo_aggiornamento": "2026-12-25 11:32:22",
+  "ultimo_aggiornamento": "2026-12-25 12:13:01",
   "cassetto_tasse": 0.20980000000000001,
   "cassetto_recupero": 0.108,
   "cassetto_reinvestito": 0.31811107863290833
