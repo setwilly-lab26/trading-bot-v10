@@ -16,6 +16,7 @@
     "LTC": 0.0554544902912637
   },
   "diario": [
+    "[2026-12-25 10:54:26] \u2b06\ufe0f BTC: Riferimento aggiornato al rialzo a 47205.9000\u20ac",
     "[2026-12-25 10:09:53] \u2b06\ufe0f AVAX: Riferimento aggiornato al rialzo a 5.6360\u20ac",
     "[2026-12-25 10:09:49] \u2b06\ufe0f DOGE: Riferimento aggiornato al rialzo a 0.0475\u20ac",
     "[2026-12-25 08:32:20] \u2b06\ufe0f BTC: Riferimento aggiornato al rialzo a 46636.1000\u20ac",
@@ -91,7 +92,7 @@
   ],
   "monete": {
     "BTC/EUR": {
-      "riferimento": 46636.1,
+      "riferimento": 47205.9,
       "livello": 0,
       "qta": 0.0,
       "spesa": 0.0,
@@ -106,8 +107,8 @@
       "qta": 7.916561950238754,
       "spesa": 6.0,
       "in_caccia": true,
-      "estremo": 0.76939,
-      "ultimo_check": 0.76939,
+      "estremo": 0.77445,
+      "ultimo_check": 0.77445,
       "conferme": 0
     },
     "XLM/EUR": {
@@ -136,8 +137,8 @@
       "qta": 0.10634328358208955,
       "spesa": 6.0,
       "in_caccia": true,
-      "estremo": 57.98,
-      "ultimo_check": 57.98,
+      "estremo": 58.38,
+      "ultimo_check": 58.38,
       "conferme": 0
     },
     "PAXG/EUR": {
@@ -156,8 +157,8 @@
       "qta": 33.064238672376945,
       "spesa": 18.0,
       "in_caccia": true,
-      "estremo": 0.5587,
-      "ultimo_check": 0.5587,
+      "estremo": 0.5611,
+      "ultimo_check": 0.5611,
       "conferme": 0
     },
     "AVAX/EUR": {
@@ -181,7 +182,7 @@
       "conferme": 2
     }
   },
-  "ultimo_aggiornamento": "2026-12-25 10:09:54",
+  "ultimo_aggiornamento": "2026-12-25 10:54:34",
   "cassetto_tasse": 0.20980000000000001,
   "cassetto_recupero": 0.108,
   "cassetto_reinvestito": 0.31811107863290833
