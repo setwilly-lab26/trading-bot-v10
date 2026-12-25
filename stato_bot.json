@@ -2,20 +2,22 @@
   "attivo": true,
   "valuta": "EUR",
   "saldo_iniziale": 180.0,
-  "saldo_euro": 150.38210394243885,
-  "op_chiuse": 12,
+  "saldo_euro": 174.50755241081458,
+  "op_chiuse": 14,
   "profitti_moneta": {
     "BTC": 0.12803529740267727,
-    "XRP": 0.078513036762061,
+    "XRP": 0.12672856516115694,
     "XLM": 0.07227657008360211,
     "DOGE": 0.14529038644626624,
     "SOL": 0.15756060136253236,
     "PAXG": 0.0,
-    "SUI": 0.025483261467020846,
+    "SUI": 0.2280162014436451,
     "AVAX": 0.10139029862345605,
     "LTC": 0.0554544902912637
   },
   "diario": [
+    "[2026-12-25 13:57:50] \ud83d\udcc8 VENDITA SUI [3/3]: Profitto +0.203\u20ac (Tasse: 0.067\u20ac | Rec: 0.034\u20ac | Reinv: 0.101\u20ac)",
+    "[2026-12-25 13:57:45] \ud83d\udcc8 VENDITA XRP [1/3]: Profitto +0.048\u20ac (Tasse: 0.016\u20ac | Rec: 0.008\u20ac | Reinv: 0.024\u20ac)",
     "[2026-12-25 13:08:08] \ud83d\udcc8 VENDITA SOL [1/3]: Profitto +0.128\u20ac (Tasse: 0.042\u20ac | Rec: 0.022\u20ac | Reinv: 0.064\u20ac)",
     "[2026-12-25 10:54:26] \u2b06\ufe0f BTC: Riferimento aggiornato al rialzo a 47205.9000\u20ac",
     "[2026-12-25 10:09:53] \u2b06\ufe0f AVAX: Riferimento aggiornato al rialzo a 5.6360\u20ac",
@@ -98,19 +100,19 @@
       "qta": 0.0,
       "spesa": 0.0,
       "in_caccia": true,
-      "estremo": 46558.9,
-      "ultimo_check": 46558.9,
+      "estremo": 46528.6,
+      "ultimo_check": 46528.6,
       "conferme": 0
     },
     "XRP/EUR": {
-      "riferimento": 0.75601,
-      "livello": 1,
-      "qta": 7.916561950238754,
-      "spesa": 6.0,
-      "in_caccia": true,
+      "riferimento": 0.76591,
+      "livello": 0,
+      "qta": 0.0,
+      "spesa": 0.0,
+      "in_caccia": false,
       "estremo": 0.77589,
-      "ultimo_check": 0.76811,
-      "conferme": 1
+      "ultimo_check": 0.76591,
+      "conferme": 2
     },
     "XLM/EUR": {
       "riferimento": 0.112678,
@@ -118,8 +120,8 @@
       "qta": 0.0,
       "spesa": 0.0,
       "in_caccia": true,
-      "estremo": 0.111409,
-      "ultimo_check": 0.111409,
+      "estremo": 0.111117,
+      "ultimo_check": 0.111117,
       "conferme": 0
     },
     "DOGE/EUR": {
@@ -153,14 +155,14 @@
       "conferme": 0
     },
     "SUI/EUR": {
-      "riferimento": 0.5430338250915258,
-      "livello": 3,
-      "qta": 33.064238672376945,
-      "spesa": 18.0,
-      "in_caccia": true,
+      "riferimento": 0.5519,
+      "livello": 0,
+      "qta": 0.0,
+      "spesa": 0.0,
+      "in_caccia": false,
       "estremo": 0.5615,
-      "ultimo_check": 0.5538,
-      "conferme": 1
+      "ultimo_check": 0.5519,
+      "conferme": 2
     },
     "AVAX/EUR": {
       "riferimento": 5.636,
@@ -183,8 +185,8 @@
       "conferme": 2
     }
   },
-  "ultimo_aggiornamento": "2026-12-25 13:08:13",
-  "cassetto_tasse": 0.2521,
-  "cassetto_recupero": 0.1298,
-  "cassetto_reinvestito": 0.38210394243887963
+  "ultimo_aggiornamento": "2026-12-25 13:57:52",
+  "cassetto_tasse": 0.3348,
+  "cassetto_recupero": 0.1724,
+  "cassetto_reinvestito": 0.5075524108145998
 }
