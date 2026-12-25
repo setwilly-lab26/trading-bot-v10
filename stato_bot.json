@@ -120,9 +120,9 @@
       "qta": 0.0,
       "spesa": 0.0,
       "in_caccia": true,
-      "estremo": 0.110167,
-      "ultimo_check": 0.110564,
-      "conferme": 1
+      "estremo": 0.110065,
+      "ultimo_check": 0.110065,
+      "conferme": 0
     },
     "DOGE/EUR": {
       "riferimento": 0.047527,
@@ -130,9 +130,9 @@
       "qta": 0.0,
       "spesa": 0.0,
       "in_caccia": true,
-      "estremo": 0.0466049,
-      "ultimo_check": 0.0467984,
-      "conferme": 1
+      "estremo": 0.0465631,
+      "ultimo_check": 0.0465631,
+      "conferme": 0
     },
     "SOL/EUR": {
       "riferimento": 57.77,
@@ -140,8 +140,8 @@
       "qta": 0.0,
       "spesa": 0.0,
       "in_caccia": true,
-      "estremo": 56.94,
-      "ultimo_check": 56.94,
+      "estremo": 56.93,
+      "ultimo_check": 56.93,
       "conferme": 0
     },
     "PAXG/EUR": {
@@ -160,9 +160,9 @@
       "qta": 0.0,
       "spesa": 0.0,
       "in_caccia": true,
-      "estremo": 0.5439,
-      "ultimo_check": 0.5451,
-      "conferme": 1
+      "estremo": 0.5423,
+      "ultimo_check": 0.5423,
+      "conferme": 0
     },
     "AVAX/EUR": {
       "riferimento": 5.636,
@@ -170,8 +170,8 @@
       "qta": 0.0,
       "spesa": 0.0,
       "in_caccia": true,
-      "estremo": 5.518,
-      "ultimo_check": 5.518,
+      "estremo": 5.514,
+      "ultimo_check": 5.514,
       "conferme": 0
     },
     "LTC/EUR": {
@@ -185,7 +185,7 @@
       "conferme": 2
     }
   },
-  "ultimo_aggiornamento": "2026-12-25 17:28:41",
+  "ultimo_aggiornamento": "2026-12-25 18:05:28",
   "cassetto_tasse": 0.3348,
   "cassetto_recupero": 0.1724,
   "cassetto_reinvestito": 0.5075524108145998
