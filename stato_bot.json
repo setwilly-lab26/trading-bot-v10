@@ -16,6 +16,8 @@
     "LTC": 0.0554544902912637
   },
   "diario": [
+    "[2026-12-25 10:09:53] \u2b06\ufe0f AVAX: Riferimento aggiornato al rialzo a 5.6360\u20ac",
+    "[2026-12-25 10:09:49] \u2b06\ufe0f DOGE: Riferimento aggiornato al rialzo a 0.0475\u20ac",
     "[2026-12-25 08:32:20] \u2b06\ufe0f BTC: Riferimento aggiornato al rialzo a 46636.1000\u20ac",
     "[2026-12-25 06:19:49] \ud83d\udcc8 VENDITA XLM [1/3]: Profitto +0.039\u20ac (Tasse: 0.013\u20ac | Rec: 0.007\u20ac | Reinv: 0.019\u20ac)",
     "[2026-12-25 05:25:58] \ud83d\udcc8 VENDITA AVAX [1/3]: Profitto +0.022\u20ac (Tasse: 0.007\u20ac | Rec: 0.004\u20ac | Reinv: 0.011\u20ac)",
@@ -104,8 +106,8 @@
       "qta": 7.916561950238754,
       "spesa": 6.0,
       "in_caccia": true,
-      "estremo": 0.76586,
-      "ultimo_check": 0.76586,
+      "estremo": 0.76939,
+      "ultimo_check": 0.76939,
       "conferme": 0
     },
     "XLM/EUR": {
@@ -119,7 +121,7 @@
       "conferme": 2
     },
     "DOGE/EUR": {
-      "riferimento": 0.0470011,
+      "riferimento": 0.047527,
       "livello": 0,
       "qta": 0.0,
       "spesa": 0.0,
@@ -134,9 +136,9 @@
       "qta": 0.10634328358208955,
       "spesa": 6.0,
       "in_caccia": true,
-      "estremo": 57.9,
-      "ultimo_check": 57.77,
-      "conferme": 1
+      "estremo": 57.98,
+      "ultimo_check": 57.98,
+      "conferme": 0
     },
     "PAXG/EUR": {
       "riferimento": 3370.06,
@@ -154,12 +156,12 @@
       "qta": 33.064238672376945,
       "spesa": 18.0,
       "in_caccia": true,
-      "estremo": 0.5552,
-      "ultimo_check": 0.5552,
+      "estremo": 0.5587,
+      "ultimo_check": 0.5587,
       "conferme": 0
     },
     "AVAX/EUR": {
-      "riferimento": 5.572,
+      "riferimento": 5.636,
       "livello": 0,
       "qta": 0.0,
       "spesa": 0.0,
@@ -179,7 +181,7 @@
       "conferme": 2
     }
   },
-  "ultimo_aggiornamento": "2026-12-25 09:20:48",
+  "ultimo_aggiornamento": "2026-12-25 10:09:54",
   "cassetto_tasse": 0.20980000000000001,
   "cassetto_recupero": 0.108,
   "cassetto_reinvestito": 0.31811107863290833
