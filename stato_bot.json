@@ -16,6 +16,7 @@
     "LTC": 0.0554544902912637
   },
   "diario": [
+    "[2026-12-25 08:32:20] \u2b06\ufe0f BTC: Riferimento aggiornato al rialzo a 46636.1000\u20ac",
     "[2026-12-25 06:19:49] \ud83d\udcc8 VENDITA XLM [1/3]: Profitto +0.039\u20ac (Tasse: 0.013\u20ac | Rec: 0.007\u20ac | Reinv: 0.019\u20ac)",
     "[2026-12-25 05:25:58] \ud83d\udcc8 VENDITA AVAX [1/3]: Profitto +0.022\u20ac (Tasse: 0.007\u20ac | Rec: 0.004\u20ac | Reinv: 0.011\u20ac)",
     "[2026-12-25 02:34:09] \ud83d\udcc8 VENDITA DOGE [2/3]: Profitto +0.077\u20ac (Tasse: 0.026\u20ac | Rec: 0.013\u20ac | Reinv: 0.039\u20ac)",
@@ -88,7 +89,7 @@
   ],
   "monete": {
     "BTC/EUR": {
-      "riferimento": 46039.6,
+      "riferimento": 46636.1,
       "livello": 0,
       "qta": 0.0,
       "spesa": 0.0,
@@ -103,9 +104,9 @@
       "qta": 7.916561950238754,
       "spesa": 6.0,
       "in_caccia": true,
-      "estremo": 0.76441,
-      "ultimo_check": 0.76164,
-      "conferme": 1
+      "estremo": 0.76586,
+      "ultimo_check": 0.76586,
+      "conferme": 0
     },
     "XLM/EUR": {
       "riferimento": 0.112678,
@@ -133,9 +134,9 @@
       "qta": 0.10634328358208955,
       "spesa": 6.0,
       "in_caccia": true,
-      "estremo": 57.65,
-      "ultimo_check": 57.48,
-      "conferme": 1
+      "estremo": 57.9,
+      "ultimo_check": 57.9,
+      "conferme": 0
     },
     "PAXG/EUR": {
       "riferimento": 3370.06,
@@ -153,9 +154,9 @@
       "qta": 33.064238672376945,
       "spesa": 18.0,
       "in_caccia": true,
-      "estremo": 0.5514,
-      "ultimo_check": 0.549,
-      "conferme": 1
+      "estremo": 0.5552,
+      "ultimo_check": 0.5552,
+      "conferme": 0
     },
     "AVAX/EUR": {
       "riferimento": 5.572,
@@ -178,7 +179,7 @@
       "conferme": 2
     }
   },
-  "ultimo_aggiornamento": "2026-12-25 07:37:36",
+  "ultimo_aggiornamento": "2026-12-25 08:32:28",
   "cassetto_tasse": 0.20980000000000001,
   "cassetto_recupero": 0.108,
   "cassetto_reinvestito": 0.31811107863290833
