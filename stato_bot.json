@@ -138,8 +138,8 @@
       "spesa": 6.0,
       "in_caccia": true,
       "estremo": 0.047148,
-      "ultimo_check": 0.047148,
-      "conferme": 0
+      "ultimo_check": 0.0469521,
+      "conferme": 1
     },
     "SOL/EUR": {
       "riferimento": 57.5,
@@ -168,8 +168,8 @@
       "spesa": 6.0,
       "in_caccia": true,
       "estremo": 0.5521,
-      "ultimo_check": 0.5521,
-      "conferme": 0
+      "ultimo_check": 0.5475,
+      "conferme": 1
     },
     "AVAX/EUR": {
       "riferimento": 5.636,
@@ -192,7 +192,7 @@
       "conferme": 2
     }
   },
-  "ultimo_aggiornamento": "2026-12-25 22:05:38",
+  "ultimo_aggiornamento": "2026-12-25 22:43:33",
   "cassetto_tasse": 0.3348,
   "cassetto_recupero": 0.1724,
   "cassetto_reinvestito": 0.5075524108145998
