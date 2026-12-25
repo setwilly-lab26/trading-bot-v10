@@ -112,8 +112,8 @@
       "spesa": 6.0,
       "in_caccia": true,
       "estremo": 0.112813,
-      "ultimo_check": 0.112148,
-      "conferme": 1
+      "ultimo_check": 0.111662,
+      "conferme": 2
     },
     "DOGE/EUR": {
       "riferimento": 0.0470011,
@@ -132,8 +132,8 @@
       "spesa": 6.0,
       "in_caccia": true,
       "estremo": 57.55,
-      "ultimo_check": 57.55,
-      "conferme": 0
+      "ultimo_check": 57.36,
+      "conferme": 1
     },
     "PAXG/EUR": {
       "riferimento": 3370.06,
@@ -162,8 +162,8 @@
       "spesa": 6.0,
       "in_caccia": true,
       "estremo": 5.587,
-      "ultimo_check": 5.552,
-      "conferme": 2
+      "ultimo_check": 5.55,
+      "conferme": 3
     },
     "LTC/EUR": {
       "riferimento": 39.71,
@@ -176,7 +176,7 @@
       "conferme": 2
     }
   },
-  "ultimo_aggiornamento": "2026-12-25 02:34:14",
+  "ultimo_aggiornamento": "2026-12-25 03:26:07",
   "cassetto_tasse": 0.1898,
   "cassetto_recupero": 0.09770000000000001,
   "cassetto_reinvestito": 0.2877541700541958
