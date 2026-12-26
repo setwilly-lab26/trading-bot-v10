@@ -2,7 +2,7 @@
   "attivo": true,
   "valuta": "EUR",
   "saldo_iniziale": 180.0,
-  "saldo_euro": 120.50755241081458,
+  "saldo_euro": 114.50755241081458,
   "op_chiuse": 14,
   "profitti_moneta": {
     "BTC": 0.12803529740267727,
@@ -16,6 +16,7 @@
     "LTC": 0.0554544902912637
   },
   "diario": [
+    "[2026-12-26 09:56:06] \ud83d\udee1\ufe0f 2\u00b0 ACQUISTO BTC: Mediato a 45633.9000\u20ac (Nuovo P.Medio: 46190.4290\u20ac)",
     "[2026-12-26 04:44:21] \ud83d\udee1\ufe0f 2\u00b0 ACQUISTO XLM: Mediato a 0.1080\u20ac (Nuovo P.Medio: 0.1094\u20ac)",
     "[2026-12-26 03:58:26] \ud83d\udee1\ufe0f 2\u00b0 ACQUISTO SOL: Mediato a 56.1100\u20ac (Nuovo P.Medio: 56.7965\u20ac)",
     "[2026-12-25 22:05:34] \ud83d\udcc9 1\u00b0 ACQUISTO SOL: Spesi 6.00\u20ac a 57.5000\u20ac | Cassa: 132.51\u20ac",
@@ -104,10 +105,10 @@
   ],
   "monete": {
     "BTC/EUR": {
-      "riferimento": 46760.7,
-      "livello": 1,
-      "qta": 0.0001279920959267077,
-      "spesa": 6.0,
+      "riferimento": 46190.429045203935,
+      "livello": 2,
+      "qta": 0.00025914459439823874,
+      "spesa": 12.0,
       "in_caccia": false,
       "estremo": 46170.7,
       "ultimo_check": 46760.7,
@@ -179,8 +180,8 @@
       "qta": 0.0,
       "spesa": 0.0,
       "in_caccia": true,
-      "estremo": 5.367,
-      "ultimo_check": 5.367,
+      "estremo": 5.325,
+      "ultimo_check": 5.325,
       "conferme": 0
     },
     "LTC/EUR": {
@@ -194,7 +195,7 @@
       "conferme": 5
     }
   },
-  "ultimo_aggiornamento": "2026-12-26 09:16:53",
+  "ultimo_aggiornamento": "2026-12-26 09:56:15",
   "cassetto_tasse": 0.3348,
   "cassetto_recupero": 0.1724,
   "cassetto_reinvestito": 0.5075524108145998
