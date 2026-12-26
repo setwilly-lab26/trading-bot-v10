@@ -2,7 +2,7 @@
   "attivo": true,
   "valuta": "EUR",
   "saldo_iniziale": 180.0,
-  "saldo_euro": 108.50755241081458,
+  "saldo_euro": 102.50755241081458,
   "op_chiuse": 14,
   "profitti_moneta": {
     "BTC": 0.12803529740267727,
@@ -16,6 +16,7 @@
     "LTC": 0.0554544902912637
   },
   "diario": [
+    "[2026-12-26 15:25:21] \ud83d\udcc9 1\u00b0 ACQUISTO AVAX: Spesi 6.00\u20ac a 5.3690\u20ac | Cassa: 102.51\u20ac",
     "[2026-12-26 12:58:19] \ud83d\udee1\ufe0f 2\u00b0 ACQUISTO SUI: Mediato a 0.5317\u20ac (Nuovo P.Medio: 0.5382\u20ac)",
     "[2026-12-26 09:56:06] \ud83d\udee1\ufe0f 2\u00b0 ACQUISTO BTC: Mediato a 45633.9000\u20ac (Nuovo P.Medio: 46190.4290\u20ac)",
     "[2026-12-26 04:44:21] \ud83d\udee1\ufe0f 2\u00b0 ACQUISTO XLM: Mediato a 0.1080\u20ac (Nuovo P.Medio: 0.1094\u20ac)",
@@ -176,14 +177,14 @@
       "conferme": 7
     },
     "AVAX/EUR": {
-      "riferimento": 5.636,
-      "livello": 0,
-      "qta": 0.0,
-      "spesa": 0.0,
-      "in_caccia": true,
+      "riferimento": 5.369,
+      "livello": 1,
+      "qta": 1.1147327249022165,
+      "spesa": 6.0,
+      "in_caccia": false,
       "estremo": 5.325,
-      "ultimo_check": 5.361,
-      "conferme": 1
+      "ultimo_check": 5.369,
+      "conferme": 2
     },
     "LTC/EUR": {
       "riferimento": 39.24460891719745,
@@ -196,7 +197,7 @@
       "conferme": 5
     }
   },
-  "ultimo_aggiornamento": "2026-12-26 14:54:33",
+  "ultimo_aggiornamento": "2026-12-26 15:25:22",
   "cassetto_tasse": 0.3348,
   "cassetto_recupero": 0.1724,
   "cassetto_reinvestito": 0.5075524108145998
