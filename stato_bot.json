@@ -2,7 +2,7 @@
   "attivo": true,
   "valuta": "EUR",
   "saldo_iniziale": 180.0,
-  "saldo_euro": 126.50755241081458,
+  "saldo_euro": 120.50755241081458,
   "op_chiuse": 14,
   "profitti_moneta": {
     "BTC": 0.12803529740267727,
@@ -16,6 +16,7 @@
     "LTC": 0.0554544902912637
   },
   "diario": [
+    "[2026-12-26 04:44:21] \ud83d\udee1\ufe0f 2\u00b0 ACQUISTO XLM: Mediato a 0.1080\u20ac (Nuovo P.Medio: 0.1094\u20ac)",
     "[2026-12-26 03:58:26] \ud83d\udee1\ufe0f 2\u00b0 ACQUISTO SOL: Mediato a 56.1100\u20ac (Nuovo P.Medio: 56.7965\u20ac)",
     "[2026-12-25 22:05:34] \ud83d\udcc9 1\u00b0 ACQUISTO SOL: Spesi 6.00\u20ac a 57.5000\u20ac | Cassa: 132.51\u20ac",
     "[2026-12-25 22:05:32] \ud83d\udcc9 1\u00b0 ACQUISTO XLM: Spesi 6.00\u20ac a 0.1109\u20ac | Cassa: 138.51\u20ac",
@@ -123,10 +124,10 @@
       "conferme": 2
     },
     "XLM/EUR": {
-      "riferimento": 0.110899,
-      "livello": 1,
-      "qta": 53.96802495964797,
-      "spesa": 6.0,
+      "riferimento": 0.10943030347329134,
+      "livello": 2,
+      "qta": 109.38469162631463,
+      "spesa": 12.0,
       "in_caccia": false,
       "estremo": 0.110065,
       "ultimo_check": 0.110899,
@@ -139,8 +140,8 @@
       "spesa": 6.0,
       "in_caccia": true,
       "estremo": 0.047148,
-      "ultimo_check": 0.046139,
-      "conferme": 4
+      "ultimo_check": 0.0457411,
+      "conferme": 5
     },
     "SOL/EUR": {
       "riferimento": 56.79649678725465,
@@ -169,8 +170,8 @@
       "spesa": 6.0,
       "in_caccia": true,
       "estremo": 0.5529,
-      "ultimo_check": 0.5417,
-      "conferme": 3
+      "ultimo_check": 0.5376,
+      "conferme": 4
     },
     "AVAX/EUR": {
       "riferimento": 5.636,
@@ -178,8 +179,8 @@
       "qta": 0.0,
       "spesa": 0.0,
       "in_caccia": true,
-      "estremo": 5.42,
-      "ultimo_check": 5.42,
+      "estremo": 5.392,
+      "ultimo_check": 5.392,
       "conferme": 0
     },
     "LTC/EUR": {
@@ -189,11 +190,11 @@
       "spesa": 12.0,
       "in_caccia": true,
       "estremo": 39.66,
-      "ultimo_check": 38.93,
-      "conferme": 3
+      "ultimo_check": 38.87,
+      "conferme": 4
     }
   },
-  "ultimo_aggiornamento": "2026-12-26 03:58:30",
+  "ultimo_aggiornamento": "2026-12-26 04:44:27",
   "cassetto_tasse": 0.3348,
   "cassetto_recupero": 0.1724,
   "cassetto_reinvestito": 0.5075524108145998
