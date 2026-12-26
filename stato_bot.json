@@ -171,8 +171,8 @@
       "spesa": 6.0,
       "in_caccia": true,
       "estremo": 0.5529,
-      "ultimo_check": 0.5376,
-      "conferme": 4
+      "ultimo_check": 0.5358,
+      "conferme": 5
     },
     "AVAX/EUR": {
       "riferimento": 5.636,
@@ -195,7 +195,7 @@
       "conferme": 5
     }
   },
-  "ultimo_aggiornamento": "2026-12-26 09:56:15",
+  "ultimo_aggiornamento": "2026-12-26 10:28:37",
   "cassetto_tasse": 0.3348,
   "cassetto_recupero": 0.1724,
   "cassetto_reinvestito": 0.5075524108145998
