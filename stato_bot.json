@@ -167,9 +167,9 @@
       "qta": 10.983666727839971,
       "spesa": 6.0,
       "in_caccia": true,
-      "estremo": 0.5521,
-      "ultimo_check": 0.5463,
-      "conferme": 2
+      "estremo": 0.5529,
+      "ultimo_check": 0.5529,
+      "conferme": 0
     },
     "AVAX/EUR": {
       "riferimento": 5.636,
@@ -192,7 +192,7 @@
       "conferme": 1
     }
   },
-  "ultimo_aggiornamento": "2026-12-26 00:32:12",
+  "ultimo_aggiornamento": "2026-12-26 01:38:08",
   "cassetto_tasse": 0.3348,
   "cassetto_recupero": 0.1724,
   "cassetto_reinvestito": 0.5075524108145998
