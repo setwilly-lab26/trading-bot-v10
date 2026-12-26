@@ -190,11 +190,11 @@
       "spesa": 12.0,
       "in_caccia": true,
       "estremo": 39.66,
-      "ultimo_check": 38.87,
-      "conferme": 4
+      "ultimo_check": 38.86,
+      "conferme": 5
     }
   },
-  "ultimo_aggiornamento": "2026-12-26 07:04:26",
+  "ultimo_aggiornamento": "2026-12-26 07:57:04",
   "cassetto_tasse": 0.3348,
   "cassetto_recupero": 0.1724,
   "cassetto_reinvestito": 0.5075524108145998
