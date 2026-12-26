@@ -181,8 +181,8 @@
       "spesa": 0.0,
       "in_caccia": true,
       "estremo": 5.325,
-      "ultimo_check": 5.325,
-      "conferme": 0
+      "ultimo_check": 5.361,
+      "conferme": 1
     },
     "LTC/EUR": {
       "riferimento": 39.24460891719745,
@@ -195,7 +195,7 @@
       "conferme": 5
     }
   },
-  "ultimo_aggiornamento": "2026-12-26 10:28:37",
+  "ultimo_aggiornamento": "2026-12-26 11:02:20",
   "cassetto_tasse": 0.3348,
   "cassetto_recupero": 0.1724,
   "cassetto_reinvestito": 0.5075524108145998
