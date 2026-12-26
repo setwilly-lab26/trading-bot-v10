@@ -138,8 +138,8 @@
       "spesa": 6.0,
       "in_caccia": true,
       "estremo": 0.047148,
-      "ultimo_check": 0.0469521,
-      "conferme": 1
+      "ultimo_check": 0.0468608,
+      "conferme": 2
     },
     "SOL/EUR": {
       "riferimento": 57.5,
@@ -192,7 +192,7 @@
       "conferme": 1
     }
   },
-  "ultimo_aggiornamento": "2026-12-25 23:52:50",
+  "ultimo_aggiornamento": "2026-12-26 00:32:12",
   "cassetto_tasse": 0.3348,
   "cassetto_recupero": 0.1724,
   "cassetto_reinvestito": 0.5075524108145998
