@@ -178,8 +178,8 @@
       "spesa": 18.0,
       "in_caccia": true,
       "estremo": 0.542,
-      "ultimo_check": 0.538,
-      "conferme": 1
+      "ultimo_check": 0.5367,
+      "conferme": 2
     },
     "AVAX/EUR": {
       "riferimento": 5.369,
@@ -187,8 +187,8 @@
       "qta": 1.1147327249022165,
       "spesa": 6.0,
       "in_caccia": true,
-      "estremo": 5.425,
-      "ultimo_check": 5.425,
+      "estremo": 5.432,
+      "ultimo_check": 5.432,
       "conferme": 0
     },
     "LTC/EUR": {
@@ -202,7 +202,7 @@
       "conferme": 5
     }
   },
-  "ultimo_aggiornamento": "2026-12-27 19:03:54",
+  "ultimo_aggiornamento": "2026-12-27 19:40:54",
   "cassetto_tasse": 0.3527,
   "cassetto_recupero": 0.18159999999999998,
   "cassetto_reinvestito": 0.5347392173954901
