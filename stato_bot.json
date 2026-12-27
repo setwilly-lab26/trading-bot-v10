@@ -2,10 +2,10 @@
   "attivo": true,
   "valuta": "EUR",
   "saldo_iniziale": 180.0,
-  "saldo_euro": 90.53473921739547,
-  "op_chiuse": 15,
+  "saldo_euro": 96.55688089266877,
+  "op_chiuse": 16,
   "profitti_moneta": {
-    "BTC": 0.12803529740267727,
+    "BTC": 0.17227697267598785,
     "XRP": 0.12672856516115694,
     "XLM": 0.07227657008360211,
     "DOGE": 0.14529038644626624,
@@ -16,6 +16,8 @@
     "LTC": 0.10974129687215406
   },
   "diario": [
+    "[2026-12-27 20:49:10] \ud83d\udee1\ufe0f 3\u00b0 ACQUISTO XLM: Mediato a 0.1068\u20ac (Nuovo P.Medio: 0.1085\u20ac)",
+    "[2026-12-27 20:49:08] \ud83d\udcc8 VENDITA BTC [2/3]: Profitto +0.044\u20ac (Tasse: 0.015\u20ac | Rec: 0.008\u20ac | Reinv: 0.022\u20ac)",
     "[2026-12-27 13:40:25] \ud83d\udee1\ufe0f 3\u00b0 ACQUISTO DOGE: Mediato a 0.0450\u20ac (Nuovo P.Medio: 0.0458\u20ac)",
     "[2026-12-27 09:42:12] \ud83d\udcc8 VENDITA LTC [2/3]: Profitto +0.054\u20ac (Tasse: 0.018\u20ac | Rec: 0.009\u20ac | Reinv: 0.027\u20ac)",
     "[2026-12-27 02:30:47] \ud83d\udee1\ufe0f 3\u00b0 ACQUISTO SUI: Mediato a 0.5260\u20ac (Nuovo P.Medio: 0.5341\u20ac)",
@@ -112,14 +114,14 @@
   ],
   "monete": {
     "BTC/EUR": {
-      "riferimento": 46190.429045203935,
-      "livello": 2,
-      "qta": 0.00025914459439823874,
-      "spesa": 12.0,
-      "in_caccia": true,
+      "riferimento": 46593.4,
+      "livello": 0,
+      "qta": 0.0,
+      "spesa": 0.0,
+      "in_caccia": false,
       "estremo": 46891.9,
-      "ultimo_check": 46773.9,
-      "conferme": 1
+      "ultimo_check": 46593.4,
+      "conferme": 2
     },
     "XRP/EUR": {
       "riferimento": 0.76152,
@@ -132,10 +134,10 @@
       "conferme": 2
     },
     "XLM/EUR": {
-      "riferimento": 0.10943030347329134,
-      "livello": 2,
-      "qta": 109.38469162631463,
-      "spesa": 12.0,
+      "riferimento": 0.10853684727207115,
+      "livello": 3,
+      "qta": 165.42769069928758,
+      "spesa": 18.0,
       "in_caccia": false,
       "estremo": 0.110065,
       "ultimo_check": 0.110899,
@@ -158,8 +160,8 @@
       "spesa": 18.0,
       "in_caccia": true,
       "estremo": 57.13,
-      "ultimo_check": 56.9,
-      "conferme": 1
+      "ultimo_check": 56.55,
+      "conferme": 2
     },
     "PAXG/EUR": {
       "riferimento": 3370.06,
@@ -178,8 +180,8 @@
       "spesa": 18.0,
       "in_caccia": true,
       "estremo": 0.542,
-      "ultimo_check": 0.5351,
-      "conferme": 3
+      "ultimo_check": 0.5323,
+      "conferme": 4
     },
     "AVAX/EUR": {
       "riferimento": 5.369,
@@ -188,8 +190,8 @@
       "spesa": 6.0,
       "in_caccia": true,
       "estremo": 5.432,
-      "ultimo_check": 5.432,
-      "conferme": 0
+      "ultimo_check": 5.389,
+      "conferme": 1
     },
     "LTC/EUR": {
       "riferimento": 39.62,
@@ -202,8 +204,8 @@
       "conferme": 5
     }
   },
-  "ultimo_aggiornamento": "2026-12-27 20:12:40",
-  "cassetto_tasse": 0.3527,
-  "cassetto_recupero": 0.18159999999999998,
-  "cassetto_reinvestito": 0.5347392173954901
+  "ultimo_aggiornamento": "2026-12-27 20:49:16",
+  "cassetto_tasse": 0.3673,
+  "cassetto_recupero": 0.1891,
+  "cassetto_reinvestito": 0.5568808926688007
 }
