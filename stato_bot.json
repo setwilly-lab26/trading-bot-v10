@@ -2,7 +2,7 @@
   "attivo": true,
   "valuta": "EUR",
   "saldo_iniziale": 180.0,
-  "saldo_euro": 96.53473921739547,
+  "saldo_euro": 90.53473921739547,
   "op_chiuse": 15,
   "profitti_moneta": {
     "BTC": 0.12803529740267727,
@@ -16,6 +16,7 @@
     "LTC": 0.10974129687215406
   },
   "diario": [
+    "[2026-12-27 13:40:25] \ud83d\udee1\ufe0f 3\u00b0 ACQUISTO DOGE: Mediato a 0.0450\u20ac (Nuovo P.Medio: 0.0458\u20ac)",
     "[2026-12-27 09:42:12] \ud83d\udcc8 VENDITA LTC [2/3]: Profitto +0.054\u20ac (Tasse: 0.018\u20ac | Rec: 0.009\u20ac | Reinv: 0.027\u20ac)",
     "[2026-12-27 02:30:47] \ud83d\udee1\ufe0f 3\u00b0 ACQUISTO SUI: Mediato a 0.5260\u20ac (Nuovo P.Medio: 0.5341\u20ac)",
     "[2026-12-27 02:30:45] \ud83d\udee1\ufe0f 3\u00b0 ACQUISTO SOL: Mediato a 55.5400\u20ac (Nuovo P.Medio: 56.3714\u20ac)",
@@ -141,10 +142,10 @@
       "conferme": 2
     },
     "DOGE/EUR": {
-      "riferimento": 0.04615529395789962,
-      "livello": 2,
-      "qta": 259.34186468227006,
-      "spesa": 12.0,
+      "riferimento": 0.04577041578147885,
+      "livello": 3,
+      "qta": 392.2839610136457,
+      "spesa": 18.0,
       "in_caccia": false,
       "estremo": 0.047148,
       "ultimo_check": 0.0457411,
@@ -177,8 +178,8 @@
       "spesa": 18.0,
       "in_caccia": true,
       "estremo": 0.5395,
-      "ultimo_check": 0.5366,
-      "conferme": 1
+      "ultimo_check": 0.5333,
+      "conferme": 2
     },
     "AVAX/EUR": {
       "riferimento": 5.369,
@@ -201,7 +202,7 @@
       "conferme": 5
     }
   },
-  "ultimo_aggiornamento": "2026-12-27 12:54:46",
+  "ultimo_aggiornamento": "2026-12-27 13:40:30",
   "cassetto_tasse": 0.3527,
   "cassetto_recupero": 0.18159999999999998,
   "cassetto_reinvestito": 0.5347392173954901
