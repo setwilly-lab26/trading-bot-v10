@@ -125,8 +125,8 @@
       "spesa": 6.0,
       "in_caccia": true,
       "estremo": 45768.5,
-      "ultimo_check": 45768.5,
-      "conferme": 0
+      "ultimo_check": 45505.2,
+      "conferme": 1
     },
     "XRP/EUR": {
       "riferimento": 0.741298750626697,
@@ -209,7 +209,7 @@
       "conferme": 2
     }
   },
-  "ultimo_aggiornamento": "2026-12-28 13:40:08",
+  "ultimo_aggiornamento": "2026-12-28 14:33:03",
   "cassetto_tasse": 0.3673,
   "cassetto_recupero": 0.1891,
   "cassetto_reinvestito": 0.5568808926688007
