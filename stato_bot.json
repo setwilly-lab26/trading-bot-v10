@@ -2,7 +2,7 @@
   "attivo": true,
   "valuta": "EUR",
   "saldo_iniziale": 180.0,
-  "saldo_euro": 60.55688089266877,
+  "saldo_euro": 54.55688089266877,
   "op_chiuse": 16,
   "profitti_moneta": {
     "BTC": 0.17227697267598785,
@@ -16,6 +16,7 @@
     "LTC": 0.10974129687215406
   },
   "diario": [
+    "[2026-12-28 12:26:07] \ud83d\udee1\ufe0f 3\u00b0 ACQUISTO LTC: Mediato a 37.5500\u20ac (Nuovo P.Medio: 38.2030\u20ac)",
     "[2026-12-28 09:55:54] \ud83d\udcc9 1\u00b0 ACQUISTO BTC: Spesi 6.00\u20ac a 45249.8000\u20ac | Cassa: 60.56\u20ac",
     "[2026-12-28 07:57:38] \ud83d\udee1\ufe0f 2\u00b0 ACQUISTO LTC: Mediato a 38.0300\u20ac (Nuovo P.Medio: 38.5381\u20ac)",
     "[2026-12-28 07:57:37] \ud83d\udee1\ufe0f 2\u00b0 ACQUISTO AVAX: Mediato a 5.1780\u20ac (Nuovo P.Medio: 5.2718\u20ac)",
@@ -114,8 +115,7 @@
     "[2026-12-22 20:23:55] \u2b06\ufe0f LTC: Riferimento aggiornato al rialzo a 39.2700\u20ac",
     "[2026-12-22 20:23:53] \u2b06\ufe0f SUI: Riferimento aggiornato al rialzo a 0.5163\u20ac",
     "[2026-12-22 20:23:51] \u2b06\ufe0f SOL: Riferimento aggiornato al rialzo a 54.1000\u20ac",
-    "[2026-12-22 20:23:50] \u2b06\ufe0f DOGE: Riferimento aggiornato al rialzo a 0.0452\u20ac",
-    "[2026-12-22 20:23:48] \u2b06\ufe0f XRP: Riferimento aggiornato al rialzo a 0.6973\u20ac"
+    "[2026-12-22 20:23:50] \u2b06\ufe0f DOGE: Riferimento aggiornato al rialzo a 0.0452\u20ac"
   ],
   "monete": {
     "BTC/EUR": {
@@ -199,17 +199,17 @@
       "conferme": 8
     },
     "LTC/EUR": {
-      "riferimento": 38.538119081592946,
-      "livello": 2,
-      "qta": 0.31060156243373227,
-      "spesa": 12.0,
+      "riferimento": 38.20301805087383,
+      "livello": 3,
+      "qta": 0.46998904578925826,
+      "spesa": 18.0,
       "in_caccia": false,
       "estremo": 38.74,
       "ultimo_check": 39.06,
       "conferme": 2
     }
   },
-  "ultimo_aggiornamento": "2026-12-28 11:33:46",
+  "ultimo_aggiornamento": "2026-12-28 12:26:07",
   "cassetto_tasse": 0.3673,
   "cassetto_recupero": 0.1891,
   "cassetto_reinvestito": 0.5568808926688007
