@@ -2,7 +2,7 @@
   "attivo": true,
   "valuta": "EUR",
   "saldo_iniziale": 180.0,
-  "saldo_euro": 90.55688089266877,
+  "saldo_euro": 84.55688089266877,
   "op_chiuse": 16,
   "profitti_moneta": {
     "BTC": 0.17227697267598785,
@@ -16,6 +16,7 @@
     "LTC": 0.10974129687215406
   },
   "diario": [
+    "[2026-12-28 03:12:35] \ud83d\udee1\ufe0f 3\u00b0 ACQUISTO XRP: Mediato a 0.7284\u20ac (Nuovo P.Medio: 0.7413\u20ac)",
     "[2026-12-27 23:35:33] \ud83d\udee1\ufe0f 2\u00b0 ACQUISTO XRP: Mediato a 0.7349\u20ac (Nuovo P.Medio: 0.7479\u20ac)",
     "[2026-12-27 20:49:10] \ud83d\udee1\ufe0f 3\u00b0 ACQUISTO XLM: Mediato a 0.1068\u20ac (Nuovo P.Medio: 0.1085\u20ac)",
     "[2026-12-27 20:49:08] \ud83d\udcc8 VENDITA BTC [2/3]: Profitto +0.044\u20ac (Tasse: 0.015\u20ac | Rec: 0.008\u20ac | Reinv: 0.022\u20ac)",
@@ -120,15 +121,15 @@
       "qta": 0.0,
       "spesa": 0.0,
       "in_caccia": true,
-      "estremo": 45500.9,
-      "ultimo_check": 45500.9,
+      "estremo": 45379.7,
+      "ultimo_check": 45379.7,
       "conferme": 0
     },
     "XRP/EUR": {
-      "riferimento": 0.7479473285350547,
-      "livello": 2,
-      "qta": 16.0038007267767,
-      "spesa": 12.0,
+      "riferimento": 0.741298750626697,
+      "livello": 3,
+      "qta": 24.22100399443648,
+      "spesa": 18.0,
       "in_caccia": false,
       "estremo": 0.75658,
       "ultimo_check": 0.76152,
@@ -161,8 +162,8 @@
       "spesa": 18.0,
       "in_caccia": true,
       "estremo": 57.13,
-      "ultimo_check": 55.44,
-      "conferme": 5
+      "ultimo_check": 55.3,
+      "conferme": 6
     },
     "PAXG/EUR": {
       "riferimento": 3370.06,
@@ -181,8 +182,8 @@
       "spesa": 18.0,
       "in_caccia": true,
       "estremo": 0.542,
-      "ultimo_check": 0.5228,
-      "conferme": 6
+      "ultimo_check": 0.5223,
+      "conferme": 7
     },
     "AVAX/EUR": {
       "riferimento": 5.369,
@@ -191,8 +192,8 @@
       "spesa": 6.0,
       "in_caccia": true,
       "estremo": 5.432,
-      "ultimo_check": 5.302,
-      "conferme": 6
+      "ultimo_check": 5.271,
+      "conferme": 7
     },
     "LTC/EUR": {
       "riferimento": 39.62,
@@ -205,7 +206,7 @@
       "conferme": 1
     }
   },
-  "ultimo_aggiornamento": "2026-12-28 02:20:03",
+  "ultimo_aggiornamento": "2026-12-28 03:12:42",
   "cassetto_tasse": 0.3673,
   "cassetto_recupero": 0.1891,
   "cassetto_reinvestito": 0.5568808926688007
