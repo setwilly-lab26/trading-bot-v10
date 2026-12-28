@@ -2,7 +2,7 @@
   "attivo": true,
   "valuta": "EUR",
   "saldo_iniziale": 180.0,
-  "saldo_euro": 78.55688089266877,
+  "saldo_euro": 66.55688089266877,
   "op_chiuse": 16,
   "profitti_moneta": {
     "BTC": 0.17227697267598785,
@@ -16,6 +16,8 @@
     "LTC": 0.10974129687215406
   },
   "diario": [
+    "[2026-12-28 07:57:38] \ud83d\udee1\ufe0f 2\u00b0 ACQUISTO LTC: Mediato a 38.0300\u20ac (Nuovo P.Medio: 38.5381\u20ac)",
+    "[2026-12-28 07:57:37] \ud83d\udee1\ufe0f 2\u00b0 ACQUISTO AVAX: Mediato a 5.1780\u20ac (Nuovo P.Medio: 5.2718\u20ac)",
     "[2026-12-28 05:27:56] \ud83d\udcc9 1\u00b0 ACQUISTO LTC: Spesi 6.00\u20ac a 39.0600\u20ac | Cassa: 78.56\u20ac",
     "[2026-12-28 03:12:35] \ud83d\udee1\ufe0f 3\u00b0 ACQUISTO XRP: Mediato a 0.7284\u20ac (Nuovo P.Medio: 0.7413\u20ac)",
     "[2026-12-27 23:35:33] \ud83d\udee1\ufe0f 2\u00b0 ACQUISTO XRP: Mediato a 0.7349\u20ac (Nuovo P.Medio: 0.7479\u20ac)",
@@ -122,8 +124,8 @@
       "qta": 0.0,
       "spesa": 0.0,
       "in_caccia": true,
-      "estremo": 45236.8,
-      "ultimo_check": 45236.8,
+      "estremo": 44904.7,
+      "ultimo_check": 44904.7,
       "conferme": 0
     },
     "XRP/EUR": {
@@ -163,8 +165,8 @@
       "spesa": 18.0,
       "in_caccia": true,
       "estremo": 57.13,
-      "ultimo_check": 55.3,
-      "conferme": 6
+      "ultimo_check": 54.73,
+      "conferme": 7
     },
     "PAXG/EUR": {
       "riferimento": 3370.06,
@@ -183,31 +185,31 @@
       "spesa": 18.0,
       "in_caccia": true,
       "estremo": 0.542,
-      "ultimo_check": 0.5204,
-      "conferme": 8
+      "ultimo_check": 0.5099,
+      "conferme": 9
     },
     "AVAX/EUR": {
-      "riferimento": 5.369,
-      "livello": 1,
-      "qta": 1.1147327249022165,
-      "spesa": 6.0,
-      "in_caccia": true,
+      "riferimento": 5.2717705508675445,
+      "livello": 2,
+      "qta": 2.2705844050876163,
+      "spesa": 12.0,
+      "in_caccia": false,
       "estremo": 5.432,
       "ultimo_check": 5.26,
       "conferme": 8
     },
     "LTC/EUR": {
-      "riferimento": 39.06,
-      "livello": 1,
-      "qta": 0.1532258064516129,
-      "spesa": 6.0,
+      "riferimento": 38.538119081592946,
+      "livello": 2,
+      "qta": 0.31060156243373227,
+      "spesa": 12.0,
       "in_caccia": false,
       "estremo": 38.74,
       "ultimo_check": 39.06,
       "conferme": 2
     }
   },
-  "ultimo_aggiornamento": "2026-12-28 06:26:52",
+  "ultimo_aggiornamento": "2026-12-28 07:57:38",
   "cassetto_tasse": 0.3673,
   "cassetto_recupero": 0.1891,
   "cassetto_reinvestito": 0.5568808926688007
