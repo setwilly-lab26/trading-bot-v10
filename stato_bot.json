@@ -124,8 +124,8 @@
       "qta": 0.0,
       "spesa": 0.0,
       "in_caccia": true,
-      "estremo": 45003.8,
-      "ultimo_check": 45003.8,
+      "estremo": 44958.1,
+      "ultimo_check": 44958.1,
       "conferme": 0
     },
     "XRP/EUR": {
@@ -174,8 +174,8 @@
       "qta": 0.0,
       "spesa": 0.0,
       "in_caccia": true,
-      "estremo": 3318.0,
-      "ultimo_check": 3318.0,
+      "estremo": 3313.6,
+      "ultimo_check": 3313.6,
       "conferme": 0
     },
     "SUI/EUR": {
@@ -209,7 +209,7 @@
       "conferme": 2
     }
   },
-  "ultimo_aggiornamento": "2026-12-29 18:50:12",
+  "ultimo_aggiornamento": "2026-12-29 19:38:01",
   "cassetto_tasse": 0.3768,
   "cassetto_recupero": 0.19399999999999998,
   "cassetto_reinvestito": 0.5714010338351712
