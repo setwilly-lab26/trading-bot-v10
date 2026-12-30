@@ -2,7 +2,7 @@
   "attivo": true,
   "valuta": "EUR",
   "saldo_iniziale": 180.0,
-  "saldo_euro": 84.7259352219498,
+  "saldo_euro": 78.7259352219498,
   "op_chiuse": 20,
   "profitti_moneta": {
     "BTC": 0.26352397553741813,
@@ -16,6 +16,7 @@
     "LTC": 0.10974129687215406
   },
   "diario": [
+    "[2026-12-30 21:57:50] \ud83d\udcc9 1\u00b0 ACQUISTO SOL: Spesi 6.00\u20ac a 55.7600\u20ac | Cassa: 78.73\u20ac",
     "[2026-12-30 13:14:44] \ud83d\udcc8 VENDITA AVAX [3/3]: Profitto +0.111\u20ac (Tasse: 0.037\u20ac | Rec: 0.019\u20ac | Reinv: 0.056\u20ac)",
     "[2026-12-30 13:14:37] \ud83d\udcc8 VENDITA BTC [1/3]: Profitto +0.062\u20ac (Tasse: 0.021\u20ac | Rec: 0.011\u20ac | Reinv: 0.031\u20ac)",
     "[2026-12-30 09:15:20] \ud83d\udcc8 VENDITA SOL [3/3]: Profitto +0.135\u20ac (Tasse: 0.045\u20ac | Rec: 0.023\u20ac | Reinv: 0.068\u20ac)",
@@ -114,8 +115,7 @@
     "[2026-12-22 21:09:46] \u2b06\ufe0f LTC: Riferimento aggiornato al rialzo a 40.3100\u20ac",
     "[2026-12-22 21:09:45] \u2b06\ufe0f AVAX: Riferimento aggiornato al rialzo a 5.3800\u20ac",
     "[2026-12-22 21:09:44] \u2b06\ufe0f SUI: Riferimento aggiornato al rialzo a 0.5316\u20ac",
-    "[2026-12-22 21:09:42] \u2b06\ufe0f SOL: Riferimento aggiornato al rialzo a 56.0900\u20ac",
-    "[2026-12-22 21:09:41] \u2b06\ufe0f DOGE: Riferimento aggiornato al rialzo a 0.0473\u20ac"
+    "[2026-12-22 21:09:42] \u2b06\ufe0f SOL: Riferimento aggiornato al rialzo a 56.0900\u20ac"
   ],
   "monete": {
     "BTC/EUR": {
@@ -159,14 +159,14 @@
       "conferme": 5
     },
     "SOL/EUR": {
-      "riferimento": 57.08,
-      "livello": 0,
-      "qta": 0.0,
-      "spesa": 0.0,
-      "in_caccia": true,
+      "riferimento": 55.76,
+      "livello": 1,
+      "qta": 0.10733500717360116,
+      "spesa": 6.0,
+      "in_caccia": false,
       "estremo": 55.39,
-      "ultimo_check": 55.61,
-      "conferme": 1
+      "ultimo_check": 55.76,
+      "conferme": 2
     },
     "PAXG/EUR": {
       "riferimento": 3334.37,
@@ -195,8 +195,8 @@
       "spesa": 0.0,
       "in_caccia": true,
       "estremo": 5.185,
-      "ultimo_check": 5.185,
-      "conferme": 0
+      "ultimo_check": 5.213,
+      "conferme": 1
     },
     "LTC/EUR": {
       "riferimento": 38.20301805087383,
@@ -209,7 +209,7 @@
       "conferme": 2
     }
   },
-  "ultimo_aggiornamento": "2026-12-30 21:15:05",
+  "ultimo_aggiornamento": "2026-12-30 21:57:54",
   "cassetto_tasse": 0.4788,
   "cassetto_recupero": 0.24649999999999997,
   "cassetto_reinvestito": 0.7259352219498306
