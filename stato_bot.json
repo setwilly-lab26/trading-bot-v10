@@ -164,8 +164,8 @@
       "qta": 0.10733500717360116,
       "spesa": 6.0,
       "in_caccia": true,
-      "estremo": 56.48,
-      "ultimo_check": 56.48,
+      "estremo": 56.67,
+      "ultimo_check": 56.67,
       "conferme": 0
     },
     "PAXG/EUR": {
@@ -209,7 +209,7 @@
       "conferme": 2
     }
   },
-  "ultimo_aggiornamento": "2026-12-30 22:37:48",
+  "ultimo_aggiornamento": "2026-12-30 23:15:23",
   "cassetto_tasse": 0.4788,
   "cassetto_recupero": 0.24649999999999997,
   "cassetto_reinvestito": 0.7259352219498306
