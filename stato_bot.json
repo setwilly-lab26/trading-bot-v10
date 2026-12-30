@@ -124,8 +124,8 @@
       "qta": 0.0001325510936295745,
       "spesa": 6.0,
       "in_caccia": true,
-      "estremo": 45909.3,
-      "ultimo_check": 45909.3,
+      "estremo": 46078.6,
+      "ultimo_check": 46078.6,
       "conferme": 0
     },
     "XRP/EUR": {
@@ -194,8 +194,8 @@
       "qta": 3.4329460287038525,
       "spesa": 18.0,
       "in_caccia": true,
-      "estremo": 5.295,
-      "ultimo_check": 5.295,
+      "estremo": 5.322,
+      "ultimo_check": 5.322,
       "conferme": 0
     },
     "LTC/EUR": {
@@ -209,7 +209,7 @@
       "conferme": 2
     }
   },
-  "ultimo_aggiornamento": "2026-12-30 10:50:45",
+  "ultimo_aggiornamento": "2026-12-30 11:28:57",
   "cassetto_tasse": 0.4214,
   "cassetto_recupero": 0.21699999999999997,
   "cassetto_reinvestito": 0.6390489433046306
