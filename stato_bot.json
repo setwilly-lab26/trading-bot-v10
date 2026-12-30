@@ -174,9 +174,9 @@
       "qta": 0.0,
       "spesa": 0.0,
       "in_caccia": true,
-      "estremo": 3313.6,
-      "ultimo_check": 3320.56,
-      "conferme": 1
+      "estremo": 3312.73,
+      "ultimo_check": 3312.73,
+      "conferme": 0
     },
     "SUI/EUR": {
       "riferimento": 0.5340834589649038,
@@ -209,7 +209,7 @@
       "conferme": 2
     }
   },
-  "ultimo_aggiornamento": "2026-12-30 00:17:27",
+  "ultimo_aggiornamento": "2026-12-30 01:28:49",
   "cassetto_tasse": 0.3768,
   "cassetto_recupero": 0.19399999999999998,
   "cassetto_reinvestito": 0.5714010338351712
