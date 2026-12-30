@@ -125,8 +125,8 @@
       "spesa": 6.0,
       "in_caccia": true,
       "estremo": 46078.6,
-      "ultimo_check": 46078.6,
-      "conferme": 0
+      "ultimo_check": 45978.1,
+      "conferme": 1
     },
     "XRP/EUR": {
       "riferimento": 0.741298750626697,
@@ -195,8 +195,8 @@
       "spesa": 18.0,
       "in_caccia": true,
       "estremo": 5.322,
-      "ultimo_check": 5.322,
-      "conferme": 0
+      "ultimo_check": 5.307,
+      "conferme": 1
     },
     "LTC/EUR": {
       "riferimento": 38.20301805087383,
@@ -209,7 +209,7 @@
       "conferme": 2
     }
   },
-  "ultimo_aggiornamento": "2026-12-30 11:28:57",
+  "ultimo_aggiornamento": "2026-12-30 12:13:13",
   "cassetto_tasse": 0.4214,
   "cassetto_recupero": 0.21699999999999997,
   "cassetto_reinvestito": 0.6390489433046306
