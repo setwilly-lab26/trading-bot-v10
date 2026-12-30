@@ -193,10 +193,10 @@
       "livello": 3,
       "qta": 3.4329460287038525,
       "spesa": 18.0,
-      "in_caccia": false,
-      "estremo": 5.432,
-      "ultimo_check": 5.26,
-      "conferme": 8
+      "in_caccia": true,
+      "estremo": 5.283,
+      "ultimo_check": 5.283,
+      "conferme": 0
     },
     "LTC/EUR": {
       "riferimento": 38.20301805087383,
@@ -209,7 +209,7 @@
       "conferme": 2
     }
   },
-  "ultimo_aggiornamento": "2026-12-30 09:15:24",
+  "ultimo_aggiornamento": "2026-12-30 10:05:34",
   "cassetto_tasse": 0.4214,
   "cassetto_recupero": 0.21699999999999997,
   "cassetto_reinvestito": 0.6390489433046306
