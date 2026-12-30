@@ -124,8 +124,8 @@
       "qta": 0.0001325510936295745,
       "spesa": 6.0,
       "in_caccia": true,
-      "estremo": 45768.1,
-      "ultimo_check": 45768.1,
+      "estremo": 45870.2,
+      "ultimo_check": 45870.2,
       "conferme": 0
     },
     "XRP/EUR": {
@@ -209,7 +209,7 @@
       "conferme": 2
     }
   },
-  "ultimo_aggiornamento": "2026-12-30 05:17:20",
+  "ultimo_aggiornamento": "2026-12-30 06:10:28",
   "cassetto_tasse": 0.3768,
   "cassetto_recupero": 0.19399999999999998,
   "cassetto_reinvestito": 0.5714010338351712
