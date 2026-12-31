@@ -164,8 +164,8 @@
       "qta": 0.10733500717360116,
       "spesa": 6.0,
       "in_caccia": true,
-      "estremo": 57.78,
-      "ultimo_check": 57.78,
+      "estremo": 57.83,
+      "ultimo_check": 57.83,
       "conferme": 0
     },
     "PAXG/EUR": {
@@ -195,8 +195,8 @@
       "spesa": 6.0,
       "in_caccia": true,
       "estremo": 5.457,
-      "ultimo_check": 5.457,
-      "conferme": 0
+      "ultimo_check": 5.437,
+      "conferme": 1
     },
     "LTC/EUR": {
       "riferimento": 38.20301805087383,
@@ -205,11 +205,11 @@
       "spesa": 18.0,
       "in_caccia": true,
       "estremo": 38.83,
-      "ultimo_check": 38.83,
-      "conferme": 0
+      "ultimo_check": 38.7,
+      "conferme": 1
     }
   },
-  "ultimo_aggiornamento": "2026-12-31 01:38:57",
+  "ultimo_aggiornamento": "2026-12-31 02:29:22",
   "cassetto_tasse": 0.4788,
   "cassetto_recupero": 0.24649999999999997,
   "cassetto_reinvestito": 0.7259352219498306
