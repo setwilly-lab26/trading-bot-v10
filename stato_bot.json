@@ -125,8 +125,8 @@
       "spesa": 0.0,
       "in_caccia": true,
       "estremo": 47858.9,
-      "ultimo_check": 47858.9,
-      "conferme": 0
+      "ultimo_check": 47972.8,
+      "conferme": 1
     },
     "XRP/EUR": {
       "riferimento": 0.741298750626697,
@@ -165,8 +165,8 @@
       "spesa": 0.0,
       "in_caccia": true,
       "estremo": 56.95,
-      "ultimo_check": 56.95,
-      "conferme": 0
+      "ultimo_check": 57.21,
+      "conferme": 1
     },
     "PAXG/EUR": {
       "riferimento": 3334.37,
@@ -185,8 +185,8 @@
       "spesa": 0.0,
       "in_caccia": true,
       "estremo": 0.5287,
-      "ultimo_check": 0.5287,
-      "conferme": 0
+      "ultimo_check": 0.5308,
+      "conferme": 1
     },
     "AVAX/EUR": {
       "riferimento": 5.405,
@@ -209,7 +209,7 @@
       "conferme": 2
     }
   },
-  "ultimo_aggiornamento": "2026-12-31 09:29:17",
+  "ultimo_aggiornamento": "2026-12-31 10:21:21",
   "cassetto_tasse": 0.6406,
   "cassetto_recupero": 0.3298,
   "cassetto_reinvestito": 0.9710186810700633
