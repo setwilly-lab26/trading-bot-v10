@@ -2,20 +2,21 @@
   "attivo": true,
   "valuta": "EUR",
   "saldo_iniziale": 180.0,
-  "saldo_euro": 48.97101868107002,
-  "op_chiuse": 24,
+  "saldo_euro": 54.98670457671898,
+  "op_chiuse": 25,
   "profitti_moneta": {
     "BTC": 0.26352397553741813,
     "XRP": 0.12672856516115694,
     "XLM": 0.07227657008360211,
     "DOGE": 0.14529038644626624,
     "SOL": 0.4609193496949775,
-    "PAXG": 0.0,
+    "PAXG": 0.0314858956489541,
     "SUI": 0.28623429331639105,
     "AVAX": 0.32422333063041453,
     "LTC": 0.2622222101998366
   },
   "diario": [
+    "[2026-12-31 21:17:40] \ud83d\udcc8 VENDITA PAXG [1/3]: Profitto +0.031\u20ac (Tasse: 0.010\u20ac | Rec: 0.005\u20ac | Reinv: 0.016\u20ac)",
     "[2026-12-31 19:17:07] \ud83d\udee1\ufe0f 2\u00b0 ACQUISTO SOL: Mediato a 56.1100\u20ac (Nuovo P.Medio: 56.7379\u20ac)",
     "[2026-12-31 18:25:49] \ud83d\udee1\ufe0f 3\u00b0 ACQUISTO LTC: Mediato a 37.8700\u20ac (Nuovo P.Medio: 38.4534\u20ac)",
     "[2026-12-31 17:01:54] \ud83d\udee1\ufe0f 3\u00b0 ACQUISTO SUI: Mediato a 0.5129\u20ac (Nuovo P.Medio: 0.5210\u20ac)",
@@ -114,8 +115,7 @@
     "[2026-12-23 20:54:36] \u2b06\ufe0f PAXG: Riferimento aggiornato al rialzo a 3370.0600\u20ac",
     "[2026-12-23 20:11:42] \ud83d\udcc8 VENDITA LTC [1/3]: Profitto +0.055\u20ac (Tasse: 0.018\u20ac | Rec: 0.009\u20ac | Reinv: 0.028\u20ac)",
     "[2026-12-23 17:53:00] \ud83d\udcc8 VENDITA XLM [1/3]: Profitto +0.034\u20ac (Tasse: 0.011\u20ac | Rec: 0.006\u20ac | Reinv: 0.017\u20ac)",
-    "[2026-12-23 15:25:14] \ud83d\udee1\ufe0f 2\u00b0 ACQUISTO DOGE: Mediato a 0.0453\u20ac (Nuovo P.Medio: 0.0459\u20ac)",
-    "[2026-12-23 08:39:00] \ud83d\udcc9 1\u00b0 ACQUISTO SUI: Spesi 6.00\u20ac a 0.5276\u20ac | Cassa: 132.00\u20ac"
+    "[2026-12-23 15:25:14] \ud83d\udee1\ufe0f 2\u00b0 ACQUISTO DOGE: Mediato a 0.0453\u20ac (Nuovo P.Medio: 0.0459\u20ac)"
   ],
   "monete": {
     "BTC/EUR": {
@@ -169,14 +169,14 @@
       "conferme": 3
     },
     "PAXG/EUR": {
-      "riferimento": 3334.37,
-      "livello": 1,
-      "qta": 0.0017949417731085635,
-      "spesa": 6.0,
-      "in_caccia": true,
+      "riferimento": 3368.69,
+      "livello": 0,
+      "qta": 0.0,
+      "spesa": 0.0,
+      "in_caccia": false,
       "estremo": 3378.32,
-      "ultimo_check": 3370.31,
-      "conferme": 1
+      "ultimo_check": 3368.69,
+      "conferme": 2
     },
     "SUI/EUR": {
       "riferimento": 0.5210438001310758,
@@ -209,8 +209,8 @@
       "conferme": 2
     }
   },
-  "ultimo_aggiornamento": "2026-12-31 20:38:26",
-  "cassetto_tasse": 0.6406,
-  "cassetto_recupero": 0.3298,
-  "cassetto_reinvestito": 0.9710186810700633
+  "ultimo_aggiornamento": "2026-12-31 21:17:43",
+  "cassetto_tasse": 0.6509999999999999,
+  "cassetto_recupero": 0.3352,
+  "cassetto_reinvestito": 0.9867045767190173
 }
