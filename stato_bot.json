@@ -165,8 +165,8 @@
       "spesa": 6.0,
       "in_caccia": true,
       "estremo": 57.83,
-      "ultimo_check": 57.83,
-      "conferme": 0
+      "ultimo_check": 57.69,
+      "conferme": 1
     },
     "PAXG/EUR": {
       "riferimento": 3334.37,
@@ -209,7 +209,7 @@
       "conferme": 2
     }
   },
-  "ultimo_aggiornamento": "2026-12-31 04:25:01",
+  "ultimo_aggiornamento": "2026-12-31 05:25:41",
   "cassetto_tasse": 0.5851,
   "cassetto_recupero": 0.30119999999999997,
   "cassetto_reinvestito": 0.8870078422070775
