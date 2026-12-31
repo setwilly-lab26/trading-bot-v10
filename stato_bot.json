@@ -2,8 +2,8 @@
   "attivo": true,
   "valuta": "EUR",
   "saldo_iniziale": 180.0,
-  "saldo_euro": 72.7259352219498,
-  "op_chiuse": 20,
+  "saldo_euro": 96.81072692887936,
+  "op_chiuse": 22,
   "profitti_moneta": {
     "BTC": 0.26352397553741813,
     "XRP": 0.12672856516115694,
@@ -11,11 +11,13 @@
     "DOGE": 0.14529038644626624,
     "SOL": 0.2928085108319918,
     "PAXG": 0.0,
-    "SUI": 0.2280162014436451,
-    "AVAX": 0.21284971557359622,
+    "SUI": 0.28623429331639105,
+    "AVAX": 0.32422333063041453,
     "LTC": 0.10974129687215406
   },
   "diario": [
+    "[2026-12-31 03:24:51] \ud83d\udcc8 VENDITA AVAX [1/3]: Profitto +0.111\u20ac (Tasse: 0.037\u20ac | Rec: 0.019\u20ac | Reinv: 0.056\u20ac)",
+    "[2026-12-31 03:24:50] \ud83d\udcc8 VENDITA SUI [3/3]: Profitto +0.058\u20ac (Tasse: 0.019\u20ac | Rec: 0.010\u20ac | Reinv: 0.029\u20ac)",
     "[2026-12-31 00:31:15] \u2b06\ufe0f BTC: Riferimento aggiornato al rialzo a 47857.9000\u20ac",
     "[2026-12-30 22:37:47] \ud83d\udcc9 1\u00b0 ACQUISTO AVAX: Spesi 6.00\u20ac a 5.2800\u20ac | Cassa: 72.73\u20ac",
     "[2026-12-30 22:37:40] \u2b06\ufe0f BTC: Riferimento aggiornato al rialzo a 46761.6000\u20ac",
@@ -113,9 +115,7 @@
     "[2026-12-22 22:25:45] \u2b06\ufe0f XRP: Riferimento aggiornato al rialzo a 0.7445\u20ac",
     "[2026-12-22 22:25:44] \u2b06\ufe0f BTC: Riferimento aggiornato al rialzo a 45840.6000\u20ac",
     "[2026-12-22 21:47:52] \u2b06\ufe0f SUI: Riferimento aggiornato al rialzo a 0.5400\u20ac",
-    "[2026-12-22 21:47:50] \u2b06\ufe0f SOL: Riferimento aggiornato al rialzo a 56.8400\u20ac",
-    "[2026-12-22 21:47:47] \u2b06\ufe0f XRP: Riferimento aggiornato al rialzo a 0.7290\u20ac",
-    "[2026-12-22 21:09:46] \u2b06\ufe0f LTC: Riferimento aggiornato al rialzo a 40.3100\u20ac"
+    "[2026-12-22 21:47:50] \u2b06\ufe0f SOL: Riferimento aggiornato al rialzo a 56.8400\u20ac"
   ],
   "monete": {
     "BTC/EUR": {
@@ -179,24 +179,24 @@
       "conferme": 2
     },
     "SUI/EUR": {
-      "riferimento": 0.5340834589649038,
-      "livello": 3,
-      "qta": 33.61834128845371,
-      "spesa": 18.0,
-      "in_caccia": true,
+      "riferimento": 0.5385,
+      "livello": 0,
+      "qta": 0.0,
+      "spesa": 0.0,
+      "in_caccia": false,
       "estremo": 0.542,
       "ultimo_check": 0.5019,
       "conferme": 11
     },
     "AVAX/EUR": {
-      "riferimento": 5.28,
-      "livello": 1,
-      "qta": 1.1335227272727273,
-      "spesa": 6.0,
-      "in_caccia": true,
+      "riferimento": 5.405,
+      "livello": 0,
+      "qta": 0.0,
+      "spesa": 0.0,
+      "in_caccia": false,
       "estremo": 5.457,
-      "ultimo_check": 5.437,
-      "conferme": 1
+      "ultimo_check": 5.405,
+      "conferme": 2
     },
     "LTC/EUR": {
       "riferimento": 38.20301805087383,
@@ -205,12 +205,12 @@
       "spesa": 18.0,
       "in_caccia": true,
       "estremo": 38.83,
-      "ultimo_check": 38.7,
-      "conferme": 1
+      "ultimo_check": 38.38,
+      "conferme": 2
     }
   },
-  "ultimo_aggiornamento": "2026-12-31 02:29:22",
-  "cassetto_tasse": 0.4788,
-  "cassetto_recupero": 0.24649999999999997,
-  "cassetto_reinvestito": 0.7259352219498306
+  "ultimo_aggiornamento": "2026-12-31 03:24:52",
+  "cassetto_tasse": 0.5347999999999999,
+  "cassetto_recupero": 0.2753,
+  "cassetto_reinvestito": 0.8107269288793949
 }
