@@ -164,8 +164,8 @@
       "qta": 0.10430463576158941,
       "spesa": 6.0,
       "in_caccia": true,
-      "estremo": 59.07,
-      "ultimo_check": 59.07,
+      "estremo": 59.37,
+      "ultimo_check": 59.37,
       "conferme": 0
     },
     "PAXG/EUR": {
@@ -173,10 +173,10 @@
       "livello": 1,
       "qta": 0.0017949417731085635,
       "spesa": 6.0,
-      "in_caccia": false,
-      "estremo": 3312.73,
-      "ultimo_check": 3334.37,
-      "conferme": 2
+      "in_caccia": true,
+      "estremo": 3370.0,
+      "ultimo_check": 3370.0,
+      "conferme": 0
     },
     "SUI/EUR": {
       "riferimento": 0.5353,
@@ -209,7 +209,7 @@
       "conferme": 2
     }
   },
-  "ultimo_aggiornamento": "2026-12-31 13:38:29",
+  "ultimo_aggiornamento": "2026-12-31 14:31:51",
   "cassetto_tasse": 0.6406,
   "cassetto_recupero": 0.3298,
   "cassetto_reinvestito": 0.9710186810700633
