@@ -2,7 +2,7 @@
   "attivo": true,
   "valuta": "EUR",
   "saldo_iniziale": 180.0,
-  "saldo_euro": 90.97101868107002,
+  "saldo_euro": 66.97101868107002,
   "op_chiuse": 24,
   "profitti_moneta": {
     "BTC": 0.26352397553741813,
@@ -16,6 +16,10 @@
     "LTC": 0.2622222101998366
   },
   "diario": [
+    "[2026-12-31 16:13:15] \ud83d\udee1\ufe0f 2\u00b0 ACQUISTO LTC: Mediato a 38.2000\u20ac (Nuovo P.Medio: 38.7519\u20ac)",
+    "[2026-12-31 16:13:14] \ud83d\udee1\ufe0f 2\u00b0 ACQUISTO AVAX: Mediato a 5.1920\u20ac (Nuovo P.Medio: 5.2761\u20ac)",
+    "[2026-12-31 16:13:13] \ud83d\udee1\ufe0f 2\u00b0 ACQUISTO SUI: Mediato a 0.5155\u20ac (Nuovo P.Medio: 0.5252\u20ac)",
+    "[2026-12-31 16:13:07] \ud83d\udee1\ufe0f 2\u00b0 ACQUISTO BTC: Mediato a 46885.5000\u20ac (Nuovo P.Medio: 47466.4122\u20ac)",
     "[2026-12-31 12:32:15] \ud83d\udcc9 1\u00b0 ACQUISTO LTC: Spesi 6.00\u20ac a 39.3200\u20ac | Cassa: 90.97\u20ac",
     "[2026-12-31 12:32:14] \ud83d\udcc9 1\u00b0 ACQUISTO AVAX: Spesi 6.00\u20ac a 5.3630\u20ac | Cassa: 96.97\u20ac",
     "[2026-12-31 11:50:16] \ud83d\udcc9 1\u00b0 ACQUISTO SUI: Spesi 6.00\u20ac a 0.5353\u20ac | Cassa: 102.97\u20ac",
@@ -111,18 +115,14 @@
     "[2026-12-23 08:39:00] \ud83d\udcc9 1\u00b0 ACQUISTO SUI: Spesi 6.00\u20ac a 0.5276\u20ac | Cassa: 132.00\u20ac",
     "[2026-12-23 08:38:57] \ud83d\udcc9 1\u00b0 ACQUISTO DOGE: Spesi 6.00\u20ac a 0.0464\u20ac | Cassa: 138.00\u20ac",
     "[2026-12-23 07:45:42] \ud83d\udcc9 1\u00b0 ACQUISTO LTC: Spesi 6.00\u20ac a 39.1400\u20ac | Cassa: 144.00\u20ac",
-    "[2026-12-23 07:45:41] \ud83d\udcc9 1\u00b0 ACQUISTO AVAX: Spesi 6.00\u20ac a 5.3460\u20ac | Cassa: 150.00\u20ac",
-    "[2026-12-23 07:45:38] \ud83d\udcc9 1\u00b0 ACQUISTO SOL: Spesi 6.00\u20ac a 55.2500\u20ac | Cassa: 156.00\u20ac",
-    "[2026-12-23 07:45:36] \ud83d\udcc9 1\u00b0 ACQUISTO XLM: Spesi 6.00\u20ac a 0.1059\u20ac | Cassa: 162.00\u20ac",
-    "[2026-12-23 07:45:35] \ud83d\udcc9 1\u00b0 ACQUISTO XRP: Spesi 6.00\u20ac a 0.7226\u20ac | Cassa: 168.00\u20ac",
-    "[2026-12-23 07:45:34] \ud83d\udcc9 1\u00b0 ACQUISTO BTC: Spesi 6.00\u20ac a 44318.7000\u20ac | Cassa: 174.00\u20ac"
+    "[2026-12-23 07:45:41] \ud83d\udcc9 1\u00b0 ACQUISTO AVAX: Spesi 6.00\u20ac a 5.3460\u20ac | Cassa: 150.00\u20ac"
   ],
   "monete": {
     "BTC/EUR": {
-      "riferimento": 48061.9,
-      "livello": 1,
-      "qta": 0.00012452691216951472,
-      "spesa": 6.0,
+      "riferimento": 47466.41219138176,
+      "livello": 2,
+      "qta": 0.00025217831825455166,
+      "spesa": 12.0,
       "in_caccia": false,
       "estremo": 47858.9,
       "ultimo_check": 48061.9,
@@ -165,8 +165,8 @@
       "spesa": 6.0,
       "in_caccia": true,
       "estremo": 59.37,
-      "ultimo_check": 57.45,
-      "conferme": 1
+      "ultimo_check": 56.44,
+      "conferme": 2
     },
     "PAXG/EUR": {
       "riferimento": 3334.37,
@@ -175,41 +175,41 @@
       "spesa": 6.0,
       "in_caccia": true,
       "estremo": 3370.0,
-      "ultimo_check": 3370.0,
-      "conferme": 0
+      "ultimo_check": 3356.96,
+      "conferme": 1
     },
     "SUI/EUR": {
-      "riferimento": 0.5353,
-      "livello": 1,
-      "qta": 11.180646366523446,
-      "spesa": 6.0,
-      "in_caccia": true,
+      "riferimento": 0.5252134564141606,
+      "livello": 2,
+      "qta": 22.790733660412876,
+      "spesa": 12.0,
+      "in_caccia": false,
       "estremo": 0.5415,
       "ultimo_check": 0.5248,
       "conferme": 1
     },
     "AVAX/EUR": {
-      "riferimento": 5.363,
-      "livello": 1,
-      "qta": 1.1159798620175274,
-      "spesa": 6.0,
+      "riferimento": 5.276114827096163,
+      "livello": 2,
+      "qta": 2.268714838905047,
+      "spesa": 12.0,
       "in_caccia": false,
       "estremo": 5.337,
       "ultimo_check": 5.363,
       "conferme": 2
     },
     "LTC/EUR": {
-      "riferimento": 39.32,
-      "livello": 1,
-      "qta": 0.15221261444557477,
-      "spesa": 6.0,
+      "riferimento": 38.75190918472652,
+      "livello": 2,
+      "qta": 0.30888800711573183,
+      "spesa": 12.0,
       "in_caccia": false,
       "estremo": 38.84,
       "ultimo_check": 39.32,
       "conferme": 2
     }
   },
-  "ultimo_aggiornamento": "2026-12-31 15:23:14",
+  "ultimo_aggiornamento": "2026-12-31 16:13:15",
   "cassetto_tasse": 0.6406,
   "cassetto_recupero": 0.3298,
   "cassetto_reinvestito": 0.9710186810700633
