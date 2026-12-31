@@ -164,8 +164,8 @@
       "qta": 0.10430463576158941,
       "spesa": 6.0,
       "in_caccia": true,
-      "estremo": 58.36,
-      "ultimo_check": 58.36,
+      "estremo": 59.07,
+      "ultimo_check": 59.07,
       "conferme": 0
     },
     "PAXG/EUR": {
@@ -183,10 +183,10 @@
       "livello": 1,
       "qta": 11.180646366523446,
       "spesa": 6.0,
-      "in_caccia": false,
-      "estremo": 0.5287,
-      "ultimo_check": 0.5353,
-      "conferme": 2
+      "in_caccia": true,
+      "estremo": 0.5415,
+      "ultimo_check": 0.5415,
+      "conferme": 0
     },
     "AVAX/EUR": {
       "riferimento": 5.363,
@@ -209,7 +209,7 @@
       "conferme": 2
     }
   },
-  "ultimo_aggiornamento": "2026-12-31 12:32:15",
+  "ultimo_aggiornamento": "2026-12-31 13:38:29",
   "cassetto_tasse": 0.6406,
   "cassetto_recupero": 0.3298,
   "cassetto_reinvestito": 0.9710186810700633
