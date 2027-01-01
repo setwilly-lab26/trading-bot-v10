@@ -163,10 +163,10 @@
       "livello": 0,
       "qta": 0.0,
       "spesa": 0.0,
-      "in_caccia": false,
-      "estremo": 57.97,
-      "ultimo_check": 57.29,
-      "conferme": 2
+      "in_caccia": true,
+      "estremo": 56.09,
+      "ultimo_check": 56.09,
+      "conferme": 0
     },
     "PAXG/EUR": {
       "riferimento": 3368.69,
@@ -183,20 +183,20 @@
       "livello": 0,
       "qta": 0.0,
       "spesa": 0.0,
-      "in_caccia": false,
-      "estremo": 0.5379,
-      "ultimo_check": 0.5323,
-      "conferme": 2
+      "in_caccia": true,
+      "estremo": 0.5146,
+      "ultimo_check": 0.5146,
+      "conferme": 0
     },
     "AVAX/EUR": {
       "riferimento": 5.347,
       "livello": 0,
       "qta": 0.0,
       "spesa": 0.0,
-      "in_caccia": false,
-      "estremo": 5.4,
-      "ultimo_check": 5.347,
-      "conferme": 2
+      "in_caccia": true,
+      "estremo": 5.21,
+      "ultimo_check": 5.21,
+      "conferme": 0
     },
     "LTC/EUR": {
       "riferimento": 38.45341067178306,
@@ -209,7 +209,7 @@
       "conferme": 2
     }
   },
-  "ultimo_aggiornamento": "2027-01-01 21:05:11",
+  "ultimo_aggiornamento": "2027-01-01 21:40:37",
   "cassetto_tasse": 0.8007999999999998,
   "cassetto_recupero": 0.4124,
   "cassetto_reinvestito": 1.2134852040157191
