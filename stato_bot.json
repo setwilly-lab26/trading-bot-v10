@@ -2,7 +2,7 @@
   "attivo": true,
   "valuta": "EUR",
   "saldo_iniziale": 180.0,
-  "saldo_euro": 73.21348520401568,
+  "saldo_euro": 67.21348520401568,
   "op_chiuse": 28,
   "profitti_moneta": {
     "BTC": 0.26352397553741813,
@@ -16,6 +16,7 @@
     "LTC": 0.2622222101998366
   },
   "diario": [
+    "[2027-01-02 17:31:51] \ud83d\udcc9 1\u00b0 ACQUISTO AVAX: Spesi 6.00\u20ac a 4.9990\u20ac | Cassa: 67.21\u20ac",
     "[2027-01-02 16:23:05] \ud83d\udee1\ufe0f 2\u00b0 ACQUISTO SOL: Mediato a 53.9100\u20ac (Nuovo P.Medio: 54.5230\u20ac)",
     "[2027-01-02 10:51:04] \ud83d\udcc9 1\u00b0 ACQUISTO SUI: Spesi 6.00\u20ac a 0.4957\u20ac | Cassa: 79.21\u20ac",
     "[2027-01-02 02:33:31] \ud83d\udcc9 1\u00b0 ACQUISTO SOL: Spesi 6.00\u20ac a 55.1500\u20ac | Cassa: 85.21\u20ac",
@@ -114,8 +115,7 @@
     "[2026-12-24 06:21:52] \ud83d\udcc9 1\u00b0 ACQUISTO LTC: Spesi 6.00\u20ac a 39.7100\u20ac | Cassa: 162.15\u20ac",
     "[2026-12-24 06:21:51] \u2b06\ufe0f AVAX: Riferimento aggiornato al rialzo a 5.5050\u20ac",
     "[2026-12-24 06:21:48] \ud83d\udcc8 VENDITA SOL [1/3]: Profitto +0.029\u20ac (Tasse: 0.010\u20ac | Rec: 0.005\u20ac | Reinv: 0.015\u20ac)",
-    "[2026-12-24 06:21:46] \u2b06\ufe0f XLM: Riferimento aggiornato al rialzo a 0.1084\u20ac",
-    "[2026-12-24 04:35:12] \ud83d\udcc8 VENDITA AVAX [1/3]: Profitto +0.079\u20ac (Tasse: 0.026\u20ac | Rec: 0.014\u20ac | Reinv: 0.040\u20ac)"
+    "[2026-12-24 06:21:46] \u2b06\ufe0f XLM: Riferimento aggiornato al rialzo a 0.1084\u20ac"
   ],
   "monete": {
     "BTC/EUR": {
@@ -189,14 +189,14 @@
       "conferme": 2
     },
     "AVAX/EUR": {
-      "riferimento": 5.347,
-      "livello": 0,
-      "qta": 0.0,
-      "spesa": 0.0,
-      "in_caccia": true,
+      "riferimento": 4.999,
+      "livello": 1,
+      "qta": 1.197239447889578,
+      "spesa": 6.0,
+      "in_caccia": false,
       "estremo": 4.964,
-      "ultimo_check": 4.995,
-      "conferme": 1
+      "ultimo_check": 4.999,
+      "conferme": 2
     },
     "LTC/EUR": {
       "riferimento": 38.45341067178306,
@@ -209,7 +209,7 @@
       "conferme": 2
     }
   },
-  "ultimo_aggiornamento": "2027-01-02 16:59:54",
+  "ultimo_aggiornamento": "2027-01-02 17:31:52",
   "cassetto_tasse": 0.8007999999999998,
   "cassetto_recupero": 0.4124,
   "cassetto_reinvestito": 1.2134852040157191
